@@ -1,4 +1,4 @@
-"""Rutas FastAPI de PassiBot (/health, /chat, /feedback y frontend estático)."""
+"""Rutas FastAPI de PassiBot (/health, /chat, /feedback)."""
 
 from __future__ import annotations
 
@@ -8,13 +8,11 @@ import json
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
 
 from src.config import (
     BRONZE_DIR,
     CANONICAL_ABSTENTION,
     FEEDBACK_FILE,
-    FRONTEND_DIR,
     GOLD_DIR,
     SILVER_DIR,
     configure_network,
@@ -35,9 +33,17 @@ def _read_manifest_summary(path: Path) -> dict | None:
 
 
 def create_app() -> FastAPI:
-    """Construye e inicializa la aplicación FastAPI de PassiBot."""
+    """Construye e inicializa la aplicación FastAPI de PassiBot (solo API)."""
     configure_network()
     application = FastAPI(title="PassiBot API")
+
+    @application.get("/")
+    def api_root():
+        return {
+            "service": "PassiBot API",
+            "status": "ok",
+            "endpoints": ["/health", "/chat", "/feedback", "/docs"],
+        }
 
     @application.get("/health")
     def api_health():
@@ -113,18 +119,6 @@ def create_app() -> FastAPI:
             return {"status": "success", "message": "Feedback registrado con éxito."}
         except Exception as exc:
             raise HTTPException(status_code=500, detail=f"Error al registrar feedback: {exc}")
-
-    @application.get("/")
-    def get_index():
-        return FileResponse(str(FRONTEND_DIR / "index.html"))
-
-    @application.get("/style.css")
-    def get_style():
-        return FileResponse(str(FRONTEND_DIR / "style.css"))
-
-    @application.get("/script.js")
-    def get_script():
-        return FileResponse(str(FRONTEND_DIR / "script.js"))
 
     return application
 

@@ -1,4 +1,4 @@
-"""Pruebas unitarias y de integración para la estructura modular de PassiBot y Medallion."""
+"""Pruebas unitarias y de integración para PassiBot API y Medallion."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ if str(PROJECT_DIR) not in sys.path:
 
 from pydantic import ValidationError
 
-from src.config import CANONICAL_ABSTENTION, FRONTEND_DIR
+from src.config import BASE_DIR, CANONICAL_ABSTENTION
 from src.llm import client as llm_client
 from src.llm.schemas import ChatRequest, ResolucionFitosanitaria
 from src.medallion.bronze import compute_sha256, run_bronze
@@ -81,9 +81,12 @@ class TestAppSecurityAndDatabricks(unittest.TestCase):
         cls.entrypoint_app = entrypoint_app
         cls.routes = routes
 
-    def test_frontend_assets_exist(self):
-        for asset in ("index.html", "style.css", "script.js"):
-            self.assertTrue((FRONTEND_DIR / asset).exists(), f"Falta frontend/{asset}")
+    def test_api_only_without_frontend(self):
+        self.assertFalse((BASE_DIR / "frontend").exists())
+        root_route = next(r.endpoint for r in self.routes.app.routes if getattr(r, "path", None) == "/")
+        payload = root_route()
+        self.assertEqual(payload["service"], "PassiBot API")
+        self.assertIn("/chat", payload["endpoints"])
 
     def test_chemical_typo_normalizer(self):
         q = "¿Qué dosis de mencozeb y difeno uso contra el tebuconasol?"

@@ -18,6 +18,8 @@ BRONZE_DIR = DATA_DIR / "bronze"
 SILVER_DIR = DATA_DIR / "silver"
 GOLD_DIR = DATA_DIR / "gold"
 LEGACY_ARTIFACT_DIR = BASE_DIR / "rag_artifacts"
+
+
 def _resolve_source_dir() -> Path:
     custom = (os.getenv("PASSIBOT_SOURCES_DIR") or "").strip()
     if custom:
@@ -32,7 +34,6 @@ def _resolve_source_dir() -> Path:
 
 
 SOURCE_DIR = _resolve_source_dir()
-FRONTEND_DIR = BASE_DIR / "frontend"
 FEEDBACK_FILE = BASE_DIR / "feedback_log.csv"
 
 load_dotenv(dotenv_path=BASE_DIR / ".env")
