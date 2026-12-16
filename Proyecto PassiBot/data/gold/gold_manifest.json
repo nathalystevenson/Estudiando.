@@ -1,0 +1,16 @@
+{
+  "layer": "gold",
+  "generated_at": "2026-12-02T15:18:30.811336+00:00",
+  "source_mode": "synced_from_rag_artifacts",
+  "total_chunks": 2350,
+  "chunking_config": {
+    "max_words": 700,
+    "overlap_words": 120,
+    "min_words": 40
+  },
+  "embedding_backend": "precomputed:intfloat/multilingual-e5-base",
+  "vector_dimension": 768,
+  "faiss_vectors": 2350,
+  "chunks_file": "C:\\Users\\Nat\\Downloads\\Proyecto_MIE 1\\Proyecto_MIE\\Proyecto PassiBot\\data\\gold\\chunks.json",
+  "faiss_file": "C:\\Users\\Nat\\Downloads\\Proyecto_MIE 1\\Proyecto_MIE\\Proyecto PassiBot\\data\\gold\\sources.faiss"
+}

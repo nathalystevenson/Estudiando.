@@ -1,0 +1,936 @@
+
+== page 1 ==
+Biota Colombiana
+ ISSN: 0124-5376
+ biotacol@humboldt.org.co
+ Instituto de Investigación de Recursos
+ Biológicos "Alexander von Humboldt"
+ Colombia
+
+ Hernández, Alexandra; Bernal, Rodrigo
+ Lista de Especies de Passifloraceae de Colombia
+ Biota Colombiana, vol. 1, núm. 3, diciembre, 2000, pp. 320-335
+ Instituto de Investigación de Recursos Biológicos "Alexander von Humboldt"
+ Bogotá, Colombia
+
+ Disponible en: http://www.redalyc.org/articulo.oa?id=49110302
+
+Cómo citar el artículo
+
+Número completo
+ Sistema de Información Científica
+Más información del artículo Red de Revistas Científicas de América Latina, el Caribe, España y Portugal
+Página de la revista en redalyc.org Proyecto académico sin fines de lucro, desarrollado bajo la iniciativa de acceso abierto
+
+== page 2 ==
+Biota320- ColombianaPasifloráceas1 (3) 320de Colombia- 335, 2000 Hernández & Bernal
+
+Lista de Especies de Passifloraceae de Colombia
+
+Alexandra Hernández y Rodrigo Bernal
+
+Instituto de Ciencias Naturales, Universidad Nacional de Colombia, Apartado Aéreo 7495, Bogotá D.C. - Colombia.
+alejahernan@yahoo.com; rbernal@ciencias.ciencias.unal.edu.co
+
+Palabras Clave: Colombia, Passifloraceae, Lista de Especies
+
+ as pasifloráceas son una familia muy llamativa des- Planchon, Sodiro y Harms. Pero el trabajo más conocido y L
+de varios puntos de vista, entre los que se cuentan el eco- extenso sobre las especies americanas es el de Killip (1938).
+nómico y el ornamental. Algunas especies, como Passiflora En Colombia, Uribe (1955b, 1957, 1958) describió varias esedulis (maracuyá), P. ligularis (granadilla) y P. mollissima pecies nuevas y Escobar (1988a) realizó la revisión para el
+(curuba), son de importancia económica por sus frutos co- país de los subgéneros Tacsonia, Rathea, Manicata y
+mestibles. Otras son cultivadas por la vistosidad de sus Distephana, además de numerosos artículos, especialmenflores y la curiosa forma de sus hojas, lo que ha propiciado te de pasifloras andinas. Su última publicación (Escobar
+la aparición de numerosos híbridos. 1994) fue una clave para las especies del subgénero
+ Astrophea (las pasifloras arbóreas). Al momento de su
+Las pasifloráceas son lianas o enredaderas que trepan por muerte, tenía casi terminada la revisión del subgénero
+medio de zarcillos, aunque existen especies arbóreas o Astrophea, que aún permanece inédita.
+arbustivas. Sus hojas son alternas y con estipulas. Los
+pecíolos pueden o no llevar glándulas, las cuales pueden La presente lista anotada registra en Colombia 141 especies
+ser sésiles o estipitadas y casi siempre pareadas. Las lámi- pertenecientes a 3 géneros: Passiflora con el 97% y Dilkea
+nas foliares generalmente son enteras o 2-3 lobadas. Algu- y Ancistrothyrsus con el 3% restante (Cuadro 1). Dilkea y
+nas especies de Passiflora presentan en la lámina unas Ancistrothyrsus son géneros amazónicos, mientras que
+glándulas llamadas ocelos, que cumplen la función de en- Passiflora se encuentra en las cinco regiones, con una gran
+gañar a las mariposas de la subfamilia Heliconiinae que se diversificación en la Región Andina. Esta última región alalimentan de ellas, y evitar así que pongan sus huevos berga el mayor número de especies (72% del total), sobre
+sobre la planta. Las flores tienen un androginóforo promi- todo en alturas mayores a los 1500 m (Cuadro 2), de las
+nente, con menos frecuencia solamente ginóforo, y en po- cuales 81 son exclusivas y 25 se comparten con alguna de
+cas especies el ovario es sésil. Poseen una corona las demás regiones. El Cuadro 3 muestra el número de espeextraestaminal bien desarrollada, que ayuda a atraer cies que son compartidas por cada una de las cinco regiopolinizadores, aunque en algunas especies se reduce a una nes biogreográficas. Además, hemos incluido en la lista
+fila de pequeños tubérculos o dientecillos. Los frutos son cuatro especies conocidas en zonas fronterizas y cuya prebayas o raramente cápsulas. sencia en el país es casi segura. Sin embargo, estas cuatro
+ especies no se tuvieron en cuenta para los porcentajes y
+Las pasifloráceas tienen distribución pantropical y com- totales de especies.
+prenden 17 géneros y ca. 660 especies (Jørgensen, com.
+pers.). En América se encuentran representadas por cuatro Colombia posee 48 especies de Passifloraceae endémicas,
+géneros (Ancistrothyrsus, Dilkea, Mitostemma y Passiflora) 45 de ellas exclusivamente andinas y una compartida con la
+y alrededor de 500 especies, la mayoría de ellas del género región Pacífica (Cuadro 2); esto implica un alto riesgo para
+Passiflora (Escobar 1988a). estas especies si se tiene en cuenta que esta región es la
+ más alterada del país. Según el Instituto Alexander von
+El primer trabajo sobre el grupo fue realizado por Linneo, Humboldt (Calderón 2000) aproximadamente 20 especies
+quien creó el género Passiflora y en 1753 describió 24 es- de pasifloráceas andinas presentan algún grado de amenapecies en su Species Plantarum. A él siguieron autores za, y cinco especies (P. mutisii, P. cremastantha, P.
+como Jussieu, De Candolle, Roemer, Masters, Triana y mariquitensis, P. pamplonensis y P. purdiei) ya se consi-
+
+Biota Colombiana 1 (3), 2000
+
+== page 3 ==
+Hernández & Bernal Passifloras of Colombia - 321
+
+deran extintas, pues son conocidas únicamente a partir de mente el caso de P. mutisii y P. cremastantha cuyas localisus especímenes tipo y no han sido coleccionadas de nue- dades originales han sido bien exploradas; segundo, puevo durante más de 70 años. Dos de ellas, P. mariquitensis y de tratarse de especies que no son realmente distintas, como
+P. mutisii solo se conocen a partir de dibujos realizados es el caso de P. mariquitensis descrita por Uribe (1955a),
+durante la Real Expedición Botánica del Nuevo Reino de con base en una lámina de la Expedición Botánica, pero
+Granada, es decir, de ejemplares coleccionados hace más tratada por Escobar (inéd.) como sinónimo de P. pittieri; y
+de doscientos años. La falta de colecciones más recientes tercero, puede ser un simple reflejo del desconocimiento
+de esas especies puede deberse a tres situaciones: primero, florístico de ciertas zonas del país.
+que efectivamente se hayan extinguido, como es probable-
+
+A Species List of Passifloraceae of Colombia
+
+Alexandra Hernández and Rodrigo Bernal
+
+Key Words: Colombia, Passifloraceae, List of Species
+
+ is an interesting family from several work about the group. He was followed by authors like Pasifloraceae
+points of view, such as the economic and the ornamental. Jussieu, De Candolle, Roemer, Masters, Triana &
+Some species like Passiflora edulis (passion fruit), P. ligularis Planchon, Sodiro & Harms. But Killip (1938) made the
+(granadilla) and P. mollissima (curuba), are of economic most extensive and widely known work about the American
+importance because of their edible fruits. Others are species. In Colombia, Uribe (1955b, 1957, 1958) described
+cultivated for their striking flowers and the curious shape several new species, and Escobar (1988a) reviewed for
+of their leaves, propitiating the apparition of numerous Colombia the subgenera Tacsonia, Rathea, Manicata and
+hybrids. Distephana and wrote many articles, mainly about Andean
+ passifloras. Her last contribution (1994) was a species
+Passifloras are lianas or vines that climb by tendrils, key of the subgenus Astrophea (arboreous passifloras).
+although some arboreous or shrub-like species can be At the moment of her death, she had almost finished the
+found. Their leaves are alternated, and stipulate petiols review of the subgenus Astrophea, that remains
+may have glands or not; if glands are present, they can be unpublished.
+sessile or stipitate. Leaf blades usually are entire or 2-3
+lobed. Some species of Passiflora exhibit glands (called 141 species are recorded in this list, belonging to 3 geneocelli) in their blades, whose function is to deceive ra in Colombia: Passiflora with 97% and Dilkea and
+Heliconninae butterflies, avoiding by this way the adult Ancistrothyrsus with the remaining 3% (Box 1). Dilkea
+egg laying over the plant and the posterior leaf attack by and Ancistrothyrsus are Amazonian, while Passiflora can
+their caterpillars. The flowers have a prominent be found in all the biogeographic regions with a great
+androgynophorum (a gynophorum alone is less frequent), diversification in the Andean region, which holds most of
+and few species present sessile ovary. They have a well the species (72%), especially over 1500 m (Box 2); of these
+developed extrastaminal crown that helps to attract species, 81 are exclusive, and 25 are shared with any of
+pollinators, although in some species it is reduced to a the other regions. The numbers of shared species between
+line of little tubers or teeth. Fruits are berries or -less each one of the five biogeographic regions of the country,
+frequently- capsules. are presented in Box 3. Other four species have been
+ included because they are known in neighboring zones of
+The passifloras are pantropical, including 17 genera and the country and its presence in Colombia is almost sure.
+near to 660 species (Jørgensen, pers. com.). In America However, these four species were not considered for the
+they are represented by four genera (Ancistrothyrsus, percentages and total of species.
+Dilkea, Mitostemma, and Passiflora) and almost 500
+species, most of them belonging to the genus Passiflora Colombia has 48 endemic Passifloraceae species, 45 of
+(Escobar 1988a). them exclusively Andean (Box 2), implying a high
+ extinction risk because it is the most altered region of the
+Linneo, who created the genus Passiflora, and in 1753 country. According to the Instituto Humboldt (Calderón
+described 24 species in his Species Plantarum, did the first 2000) approximately 20 species of Andean passifloras
+
+ Biota Colombiana 1 (3), 2000
+
+== page 4 ==
+322- Pasifloráceas de Colombia Hernández & Bernal
+
+present some threat degree, and five species are considered of these species: First, the species effectively are extinct,
+extinct (P. mutisii, P. cremastantha, P. mariquitensis, P. as P. mutisii and P. cremastantha whose original localities
+pamplonensis and P. purdie) because they are known only have been well explored. Second, species are not different
+by their type specimens, and have not been collected again from others, as in the case of P. mariquitensis described by
+for more than 70 years. Two of them, P. mariquitensis and P. Uribe (1955), based on a drawing of the Botanical
+mutisii are known by the illustrations of the Botanical Expedition but treated by Escobar (unpublished) as a
+Expedition of the ‘Nuevo Reino de Granada’, it is, from synonym of P. pittierii. And third, it can be a result of the
+specimens collected more than two hundred years ago. lack of floristic information in many regions of the country.
+Three situations can explain the lack of recent collections
+
+ Cuadro 1. Número comparativo de especies de Cuadro 3. Número de especies de Passifloraceae
+ Passifloraceae presentes en Colombia y el compartidas por región biogeográfica.
+ Neotrópico.
+
+ Box 1. Comparative number of Passifloraceae Box 3. Number of shared species of Passifloraceae
+ species present in Colombia and the Neotropics. by biogeographic region.
+
+ Género Número de Especies Especies Compartidas por Región /
+ Genus Species Number Shared Species by Region
+
+ Colombia Neotrópico
+ Colombia Neotropics amz and car ori pac
+ amz 18 7 1 4 8
+ Ancistrothyrsus 1 2 and 81 8 5 12
+ Dilkea 3 5
+ car 6 3 1 Passiflora 137 ca. 480
+ ori 2 2
+ Total 141 ca. 490 pac 10
+
+ Cuadro 2. Número de especies de Passifloraceae en las regiones biogeográficas de Colombia.
+
+ Box 2. Number of species of Passifloraceae in biogeographic regions of Colombia.
+
+ Especies por Región / Species by Region
+ Región
+ Region Número % Endémicas % de Endémicas
+ Number Endemics % of Endemics
+
+ Amazónica / Amazonian 29 20.5 - -
+ Andina / Andean 101 72 46 33
+ Caribe / Caribbe 14 10 1 0,7
+ Orinoquía / Orinoquia 9 6 - -
+ Pacífica / Pacific 24 17 2 1,4
+
+ Total para Colombia / Total for Colombia 141 - 48 34
+
+Biota Colombiana 1 (3), 2000
+
+== page 5 ==
+Hernández & Bernal Passifloras of Colombia - 323
+
+Listado Taxonómico / Taxonomic List
+
+El presente listado está basado en el estudio de los especímenes depositados en los herbarios COL, HUA, JAUM y MEDEL,
+la revisión de la base de datos TROPICOS del Missouri Botanical Garden (www.mobot.mobot.org/Pick/search/pick.html.),
+el Index Kewensis, y los tratamientos de la familia para las floras o listas anotadas de Colombia y de países vecinos (Killip
+1938, Woodson & Schery 1958, Croat 1978, Escobar 1988a, Holm-Nielsen et al. 1988, Brako & Zarucchi 1993, Jorgensen &
+León 1999).
+
+En este listado no se ha utilizado ninguna clasificación infragenérica para Passiflora, debido a que ésta se encuentra en
+proceso de cambio (Feuillet & MacDougal, inéd.). Las especies cuya presencia es incierta se señalan con paréntesis
+cuadrado ([]), y las endémicas con un asterisco (*). En la columna de Observaciones, las abreviaturas en negrilla corresponden al hábito de la planta: Arbusto (Ab), árbol (Ar), trepadora (Tr). (N.V.) corresponde a los nombres vulgares. Los acrónimos
+de los hebarios siguen a Holmgren et al. (1993).
+
+The present list is based on the study of specimens of the COL, HUA, JAUM and MEDEL herbaria; the review of the
+TROPICS database of the Missouri Botanical Garden (www.mobot.mobot.org/Pick/search/pick.html); the Index Kewensis
+and the review of the family for the floral or noted lists of Colombia and neighboring countries (Killip 1938, Woodson &
+Schery 1958, Croat 1978, Escobar 1988a, Holm-Nielsen et al. 1988, Brako & Zarucchi 1993, Jorgensen & León 1999).
+
+In this list has not been used any infrageneric classification for Passiflora, because it is being changed (Feuillet &
+MacDougal, unpublished). Species probably present in the country are indicated by a square parenthesis ([]); endemic
+species are marked by an asterisk symbol (*). Abbreviations in bold letters in the observations column, correspond to the
+plant habits: Shrub (Ab), tree (Ar), and climber (Tr). (N.V.) corresponds to the vulgar names. Acronyms of the herbaria
+follow Holmgren et al. (1993).
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Ancistrothyrsus Harms, 1931
+ [Ancistrothyrsus hirtellus amz 0-500 Colector n.v. Gentry 1992 Tr
+ A. H. Gentry, 1992] Reportada en la
+ Amazonia de
+ Perú, Ecuador y
+ Venezuela.
+ Ancistrothyrsus tessmannii amz pu 0-500 (JAUM) Holm-Nielsen Tr
+ Harms, 1931 et al. 1988
+
+ Dilkea Mast., 1871
+ Dilkea johannesii Barb. amz va 100-500 Soejarto 2461 Killip 1938 Tr
+ Rodr., 1885 (HUA)
+ Dilkea parviflora Killip, 1938 amz ama cq va 100-500 Gentry 64981 Holm-Nielsen Tr
+ (MO) n.v. et al. 1988
+ Dilkea retusa Mast., 1871 amz ama met va 100-500 Romero-C. 4739 Killip 1938; Tr
+ (COL) Uribe 1955;
+ Holm-Nielsen
+ 1974; Holm-
+ Nielsen et al.
+ 1988
+
+ Passiflora L., 1753
+ Passiflora adenopoda Moc. and ant by cl cun ma 100-1500 Uribe 2277 Holm-Nielsen Tr
+ & Sessé ex DC., 1828 qu ri to vc (COL) et al. 1988
+
+ Biota Colombiana 1 (3), 2000
+
+== page 6 ==
+324- Pasifloráceas de Colombia Hernández & Bernal
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora adulterina and by cun 2600-3500 Barclay 4517 Escobar 1988a Tr
+ L. f., 1781 * (COL)
+
+ Passiflora alnifolia and ant cl cun ma 1500-2500 Uribe 2249 Holm-Nielsen Tr
+ Kunth, 1817 na qu ri vc (COL) et al. 1988
+ Passiflora ambigua Hemsl. and pac ant cho cl hu 0-2000 Fuchs 21744 Holm-Nielsen Tr
+ ex Hook., 1902 ma met snt vc (COL) et al. 1988
+ Passiflora andreana and ant cau cun 1500-3000 García-B. 12949 Holm-Nielsen Tr
+ Mast., 1883 ma na qu ri (COL) et al. 1988
+ Passiflora antioquiensis and ant cl cun ri vc 1800-2700 Uribe 2748 Escobar 1988a Tr
+ H. Karst., 1859 * (COL) Cultivada en otros
+ paises.
+ Passiflora apoda Harms, 1929 and ant cau qu 2000-3000 García-B. 11536 Killip 1938 Tr
+ ri to vc (COL)
+ Passiflora arbelaezii pac ant cho na vc 0-2000 Roldán 1162 Uribe 1955 Tr
+ L. Uribe, 1957 (COL)
+ Passiflora arborea and ant cho hu ma 1000-2000 Stein 3357 Killip 1938; Ar
+ Spreng., 1826 qu va vc (COL) Holm-Nielsen Vulnerable
+ et al. 1988; (Calderón 2000).
+ Escobar Inéd.
+ Passiflora auriculata amz and car ama ant bl by 0-1500 Forero 1162 Holm-Nielsen Tr
+ Kunth, 1817 ori pac cau cho cq cun (COL) 1974; Holm-
+ met na ns pu qu Nielsen et al.
+ snt va vc vch 1988
+ Passiflora azeroana and by hu snt 2500-3000 Lozano 3718 Uribe 1955 Tr
+ L. Uribe, 1955 * (COL) Amenazada
+ (Calderón 2000).
+ Passiflora bicornis car ant at bl lg ma 0-500 Saravia 3643 Killip 1938; Tr
+ Mill., 1768 (COL) Holm-Nielsen
+ 1974
+ Passiflora bicuspidata and by cun ns snt 2500-3500 Uribe 5943 Killip 1938 Tr
+ (H. Karst.) Mast., 1872 * (COL)
+ Passiflora biflora Lam., 1789 and car ant cho cun hu 0-1500 García-B. 11720 Killip 1938; Tr
+ ma na ri sp (COL) Holm-Nielsen
+ snt to 1974; Croat
+ 1978
+ Passiflora bogotensis and cu 2000-3000 García-B. 15291 Killip 1938; Tr
+ Benth., 1845 * (COL) Holm-Nielsen
+ 1974
+ Passiflora bracteosa Planch. and ns snt 2200-3000 García-B. 20745 Escobar 1988a Tr
+ & Linden, 1873 (COL)
+ Passiflora callistema L. K. car bl 100 E. Forero 487 Escobar 1994; Tr
+ Escobar, 1994 * (COL) Inéd. Conocida solo del
+ ejemplar tipo.
+ Passiflora capsularis L., 1753 and pac cun cho cl hu 0-1000 Uribe 2566 Killip 1938; Tr
+ qu snt to (COL) Holm-Nielsen
+ 1974; Holm-
+ Nielsen et al.
+ 1988
+ Passiflora chelidonea and cho na ns 1500-3000 Cuatrecasas Holm-Nielsen Tr
+ Mast., 1879 snt vc 12526 (COL) et al. 1988
+
+Biota Colombiana 1 (3), 2000
+
+== page 7 ==
+Hernández & Bernal Passifloras of Colombia - 325
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora citrifolia (Juss.) amz va vch 0-500 Barbosa 2989 Killip 1838; Tr
+ Mast., 1871 (MO) n.v. Escobar Inéd.
+ Passiflora coccinea amz gn gv met 0-1500 Davidse 5321 Escobar 1988a Tr
+ Aubl., 1775 va vch (COL)
+ Passiflora colombiana and na 3000-3500 Escobar 2858 Escobar 1986, Tr
+ L. K. Escobar, 1986 * (HUA) 1988
+ Passiflora coriacea and ant cho cun ma 0-1500 Uribe 2565 Croat 1978; Tr
+ Juss., 1805 qu to vc (COL) Holm-Nielsen
+ et al. 1988
+ Passiflora costaricensis pac cho 100-1000 Croat 42591 Holm-Nielsen Tr
+ Killip, 1922 (HUA) 1974; Holm-
+ Nielsen et al.
+ 1988
+ [Passiflora costata Mast., amz 0-500 Colector n.v. Killip 1938; Tr
+ 1872] Escobar 1994, Registrada en la
+ Inéd. Amazonia en
+ Perú, Brasil, Gu-
+ yanas, Venezuela
+ (confluencia de los
+ ríos Negro y
+ Casiquiare).
+ Passiflora cremastantha and cau 2000-2500 Lehmann 5421 Escobar 1988a Tr
+ Harms, 1922 * (tipo, F) n.v. Conocida solo del
+ ejemplar tipo.
+ Posiblemente ex-
+ tinta (Calderón
+ 2000).
+ Passiflora crispolanata and by cun 2500-3500 Uribe 6773 Escobar 1988a Tr
+ L. Uribe, 1954 * (COL)
+ Passiflora cuatrecasasii and by cun met 2200-3500 Idrobo 1955 Escobar 1988a Tr
+ Killip, 1960 * (COL)
+ Passiflora cumbalensis and cau 2300-2800 Tryon 6001 Escobar 1987, Tr
+ (H. Karst.) Harms (COL) 1988
+ var. caucana L. K.
+ Escobar, 1987 *
+ Passiflora cumbalensis and na pu 3000-4000 Fernández 5834 Romero-C. Tr
+ (H. Karst.) Harms (COL) 1956; Holm- N.V.: Tauso (na).
+ var. cumbalensis, 1894 Nielsen 1974; Fruto comestible.
+ Escobar 1987,
+ 1988; Holm-
+ Nielsen et al.
+ 1988
+ Passiflora cumbalensis and ant by cq cun 2000-3000 Uribe 2593 Escobar 1987, Tr
+ (H. Karst.) Harms var. na qu to (COL) 1988; Holm-
+ goudotiana (Triana Nielsen et al.
+ & Planch.) L.K. Escobar, 1988
+ 1987
+ Passiflora cuneata and cho ns snt vc 1000-3000 Uribe 5973 Killip 1938; Tr
+ Willd., 1809 (COL) Holm-Nielsen
+ 1974
+ Passiflora cuspidifolia and by cun sa 1500-3000 Uribe 6007 Holm-Nielsen Tr
+ Harms, 1893 (COL) et al. 1988
+
+ Biota Colombiana 1 (3), 2000
+
+== page 8 ==
+326- Pasifloráceas de Colombia Hernández & Bernal
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora danielii Killip, 1960 and ant 1800-2000 Gentry 24643 Killip 1960 Tr
+ (COL)
+ Passiflora dawei Killip, 1930 * and cun 1000-1600 Idrobo 2037 Killip 1938 Tr
+ (COL)
+ Passiflora edulis Sims, 1818 amz and pac ant cau cho cun 0-2000 Idrobo 1637 Holm-Nielsen Tr
+ gv qu vch vc (COL) et al. 1988 Nativa de Brasil.
+ Cultivada.
+ Passiflora emarginata Humb. and cho na vc 1500-2000 Escobar 8190 Killip 1938; Ar
+ & Bonpl., 1813 * (HUA) Escobar 1994,
+ Inéd.
+ Passiflora engleriana and ant 1500-2500 Escobar 8853 Killip 1938; Ar
+ Harms, 1894 * (COL) Escobar 1994,
+ Inéd.
+ Passiflora erytrophylla and cun 2000-2500 Arevalo et al. 23 Killip 1938 Tr
+ Mast., 1872 * (COL)
+ Passiflora escobariana J. M. and ant 1100 MacDougal 3823 MacDougal Tr
+ MacDougal, 1992 * (HUA) 1992 Conocida solo del
+ ejemplar tipo.
+ Posiblemente
+ extinta (Calderón
+ 2000).
+ Passiflora filipes Benth., 1843 and ri 1000-1200 Silverstone 7205 Holm-Nielsen Tr
+ (CUCV, MO) n.v. et al. 1988
+ Passiflora fimbriatistipula and cau hu 2900-3000 Luteyn 7429 Escobar 1988a Tr
+ Harms, 1894 * (COL)
+ Passiflora flexipes Triana and cau ri qu 2500-3000 Galeano 186 Escobar 1988a Tr
+ & Planch., 1873 * (COL)
+ Passiflora foetida L., 1753 and car ori ama ant bl by 0-1500 Schultes 22576 Killip 1938; Tr
+ cau cor cs cun (COL) Holm-Nielsen
+ gn lg ma met ns 1974; Holm-
+ Nielsen et al.
+ 1988
+ Passiflora formosa T. and by 3000-3100 Uribe 5945 Ulmer 1999 Tr
+ Ulmer, 1999 * (COL)
+ Passiflora glandulosa amz va 0-500 Romero-C. 3668 Killip 1938; Tr
+ Cav., 1790 (AAU) n.v. Holm-Nielsen
+ 1974
+ Passiflora gleasonii Killip, ori gu 0-500 Madriñán 1014 Killip 1938 Tr
+ 1924. (COL)
+ Passiflora gracillima Killip, and ant to 2000-3000 Díaz 2180 (COL) Killip 1938 Tr
+ 1924
+ Passiflora grandis Killip, and ns 1000-2000 Schlim 585 Escobar 1994, Ar
+ 1938 * (K) n.v. Inéd.
+ Passiflora gritensis H. and by ns 2500 Cuatrecasas 1808 Killip 1938 Tr
+ Karst., 1859 (COL)
+ Passiflora guatemalensis and car ant lg ma to 0-1400 Uribe 2532 Killip 1938 Tr
+ S. Watson, 1887 (COL)
+ Passiflora guazumifolia car cor bl ma 0-500 Uribe 2405 (COL) Killip 1938 Tr
+ Juss., 1805 «guazumaefolia»
+ Passiflora haughtii and snt 100-200 Haught 1635 Killip 1938; Ab Tr
+ Killip, 1938 * (COL) Escobar 1994,
+ Inéd.
+
+Biota Colombiana 1 (3), 2000
+
+== page 9 ==
+Hernández & Bernal Passifloras of Colombia - 327
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora holosericea car at bl 0-1000 Dugand 6363 Killip 1938 Tr
+ L., 1753 (COL)
+ Passiflora holtii Killip, 1938 amz ama gn va 0-500 Jaramillo 7890 Killip 1938; Tr
+ (COL) n.v. Escobar 1994,
+ Inéd.
+ Passiflora hyacinthiflora and ma ns 2900-3000 García-B. 20700 Killip 1938 Tr
+ Planch. & Linden, 1873 * (COL)
+ Passiflora involucrata (Mast.) amz ama cq 0-500 Schultes 6923 Escobar 1988a Tr
+ A. H. Gentry, 1981 (COL)
+ Passiflora jardinensis L. K. and ant 2800-3000 Zarucchi 6963 Escobar 1988b Tr
+ Escobar, 1988 * (COL) Amenazada. Cono-
+ cida solo de la lo-
+ calidad tipo.
+ Passiflora kalbreyeri and ns 1500-2500 Killip 20284 Killip 1938 Tr
+ Mast., 1883 (COL)
+ Passiflora lanata (Juss.) and cun by snt to 2200-3500 Uribe 2587 Holm-Nielsen Tr
+ Poir., 1811 * (COL) 1974; Escobar
+ 1988a
+ Passiflora laurifolia L., 1753 amz ama cq met va 0-1500 Zarucchi 1824 Killip 1938 Tr
+ (COL)
+ Passiflora lehmanni and cun hu qu 1000-2000 Uribe 2588 Killip 1938; Tr
+ Mast., 1885 * (COL) Holm-Nielsen En peligro
+ 1974 (Calderón 2000).
+ Passiflora leptomischa and ant cau qu vc 2000-2800 Fernández 2861 Escobar 1988a Tr
+ Harms, 1922 * (COL)
+ Passiflora ligularis Juss., 1805 and ant cun by 0-2500 Idrobo 1541 Romero-C. Tr
+ na ns vc (COL) 1956; Holm- N.V.: Granadilla.
+ Nielsen et al. Cultivada.
+ 1988
+ Passiflora linearistipula L. K. and cl 2700-2800 Escobar 4146 Escobar 1988a Tr
+ Escobar, 1988 * (HUA) En peligro
+ (Calderón 2000).
+ Passiflora lindeniana Planch. and cun snt 1000-2700 García 16 (COL) Escobar 1994 Ab
+ ex Triana & Planch., 1873
+ Passiflora lobata (Killip) pac ant cho 0-1200 Gentry 23791 MacDougal Tr
+ Hutch. ex J.M. MacDougal, (COL) 1986
+ 1986
+ Passiflora longipes Juss., and cun by snt 2500-3500 Sánchez 17 Killip 1938 Tr
+ 1805 * (COL)
+ Passiflora longipes var. and by snt 2000-2600 Lozano 2660 Uribe 1977 Tr
+ oxyphylla L. Uribe, 1977 * (COL)
+ Passiflora macrophylla Spruce amz pac cho pu na 60-600 Betancur 4990 Killip 1938; Ab
+ ex Mast., 1883 (COL) Holm-Nielsen
+ et al. 1988;
+ Escobar 1994,
+ Inéd.
+ Passiflora magdalenae Triana and cl to 0-500 Uribe 2568 Killip 1938 Tr
+ & Planch., 1873 * (COL)
+ Passiflora magnifica L.K. and ant 1250-1750 Callejas 6586 Escobar 1990 Tr
+ Escobar, 1990 * (HUA) n.v.
+
+ Biota Colombiana 1 (3), 2000
+
+== page 10 ==
+328- Pasifloráceas de Colombia Hernández & Bernal
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora maliformis L., 1753 and cun by hu ma 0-2000 Uribe 3749 Killip 1938; Tr
+ na to vc (COL) Romero-C. N.V.: Gulupo, gra-
+ 1956; Holm- nadilla de piedra
+ Nielsen 1974; (cu). Fruto
+ Holm-Nielsen comestible.
+ et al. 1988
+ Passiflora manicata (Juss.) and by cau cl na ns 1500-2700 Richter s.n. Holm-Nielsen Tr
+ Pers., 1807 qu snt to vc (COL) 1974; Escobar N.V.: Tacso (na);
+ 1988a curubo de monte
+ (qu).
+ Passiflora menispermacea and t o 2000-3000 Goudot 9 Killip 1938 Tr
+ Triana & Planch., 1873 * (foto, COL)
+ Passiflora menispermifolia amz and pac ant cho cq cun 0-1500 Betancur 1654 Croat 1978; Tr
+ Kunth, 1817 met to (COL) Holm-Nielsen N.V.: Chulupe (cq)
+ et al. 1988
+ Passiflora micropetala and ant cho cq 0-500 Pérez-A. 669 Holm-Nielsen Tr
+ Mast., 1872 met pu vc (COL) et al. 1988
+ Passiflora misera Kunth, 1817 and car ant at bl by cau 0-500 E. Forero 9936 Killip 1938 Tr
+ cl cho cor lg (COL)
+ ma met na
+ Passiflora mixta L. f., 1781 and by cau cun 1700-3700 López 3741 Escobar 1988a; Tr
+ (COL) Holm-Nielsen Fruto comestible.
+ 1974; Holm-
+ Nielsen et al.
+ 1988
+ Passiflora mollissima (Kunth) and cun by 2600-3500 Betancur 130 Romero-C. Tr
+ L.H. Bailey, 1916 (COL) 1956; Escobar N.V.: Curuba. Fru-
+ 1988 to comestible.
+ Cultivada. Algu-
+ nos autores la
+ tratan como va-
+ riedad de P.
+ tripartita
+ Passiflora morifolia Mast., and na 0-500 Karsten s.n. Killip 1938 Tr
+ 1872 (W) n.v.
+ Passiflora multiformis car ma 0-1000 Romero-C. 8992 Killip 1938 Tr
+ Jacq., 1809 (COL)
+ Passiflora mutisii Killip, and t o Lámina pg. 19 Killip 1938; Tr
+ 1938 * en Uribe 1955 Escobar 1994, Conocida solo de
+ Inéd. la ilustración he-
+ cha para la Real
+ Expedición Botá-
+ nica. Extinta
+ (Calderón 2000).
+ Passiflora nitida Kunth, 1817 amz ori ama cho gv 0-500 Schultes 3950 Killip 1938; Tr
+ met pu va (COL) Romero-C. N.V.: Burucuña
+ 1956; Holm- (va). Fruto
+ Nielsen 1974; comestible.
+ Croat 1978
+ Passiflora oerstedii Mast., amz and pac cau cho cun na 0-1500 Romero-C. 6141 Killip 1938; Tr
+ 1872 met qu vc (COL) Holm-Nielsen
+ 1974; Holm-
+ Nielsen et al.
+ 1988
+
+Biota Colombiana 1 (3), 2000
+
+== page 11 ==
+Hernández & Bernal Passifloras of Colombia - 329
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora pacifica L. K. pac cho na vc 0-1200 Escobar 2143 Escobar 1988b Tr
+ Escobar, 1988 * (HUA)
+ Passiflora palenquensis Holm- pac ant cau cho 0-1000 Espina & García Holm-Nielsen & Tr
+ Niels. & Lawesson, 1987 na vc 1951 (COL) Lawesson 1987;
+ Holm-Nielsen
+ et al. 1988
+ Passiflora pamplonensis and snt 2000-3000 Funck 1385 Escobar 1988a Tr
+ Planch. & Linden ex (foto, COL) Posiblemente
+ Triana & Planch., 1873 * extinta (Calderón
+ 2000).
+ Passiflora panamensis Killip, pac ant cho bl 0-500 Romero-C. 1810 Killip 1938 Tr
+ 1922 (COL)
+ Passiflora parritae (Mast.) and cl ns to 2000-2800 Franco 2869 Escobar 1988a Tr
+ L.H. Bailey, 1916 * (COL)
+ Passiflora pennellii Killip, and cun 1200-1400 Uribe 4827 Killip 1938 Tr
+ 1924 * (COL)
+ Passiflora phaeocaula Killip, amz va gn 0-500 Madriñán 893 Killip 1938; Tr Ab
+ 1927 (MO, GH) n.v. Holm-Nielsen
+ 1974; Escobar
+ 1994, Inéd.
+ Passiflora pinnatistipula and ant by cun ns 2000-3600 Uribe 6643 Escobar 1988; Tr
+ Cav., 1799 (COL) Holm-Nielsen Cultivada. Fruto
+ 1974; Holm- comestible.
+ Nielsen et al.
+ 1988
+ Passiflora pittieri Mast., 1897 and ant cho 50-1000 Brand 522 Killip 1938; Ab
+ (JAUM) Escobar 1994,
+ Inéd.
+ Passiflora platyloba var. pac cho 0-1000 Gentry & Juncosa Gentry 1976 Tr
+ williamsii (Killip) 40946 (COL) Fruto comestible.
+ A. H. Gentry, 1976
+ Passiflora popayanensis and cau 2400-2900 Lozano 6472 Killip 1938 Tr
+ Killip, 1930 * (COL)
+ Passiflora punctata L., 1753 pac na 200-1500 Romero-C. 3150 Croat 1978; Tr
+ (COL) Holm-Nielsen
+ et al. 1988
+ Passiflora purdiei Killip, 1938 * and cun ma Purdie s.n. Escobar 1988a Tr
+ (K) n.v. Conocida solo del
+ ejemplar tipo.
+ Extinta (Calderón
+ 2000).
+ Passiflora putumayensis and pu 1800-2500 García -B. 4630 Killip 1938; Ab
+ Killip, 1938 (COL) Escobar 1994,
+ Inéd.
+ Passiflora pyrrhantha amz va 400-1000 Shultes 12693 Killip 1938; Tr
+ Harms, 1926 (COL) Holm-Nielsen
+ et al. 1988;
+ Escobar 1994,
+ Inéd.
+ Passiflora quadrangularis amz and pac ama ant cau cho 0-1200 Gentry 15371 Killip 1938; Ro- Tr
+ L., 1759 cq cun gn ma (COL) mero-C. 1956; N.V.: Badea; cor-
+ met ns va snt Holm-Nielsen vejo (snt); grana-
+ 1974; Holm-Nie- dillo grande (cau).
+ lsen et al. 1988 Cultivada y silvestre.
+
+ Biota Colombiana 1 (3), 2000
+
+== page 12 ==
+330- Pasifloráceas de Colombia Hernández & Bernal
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora quadriglandulosa amz ama gu 0-500 Lozano 604 Escobar 1988a; Tr
+ Rodschied, 1796 (COL) Holm-Nielsen
+ et al. 1988
+ Passiflora quindiensis Killip, and t o 2900-3100 Uribe 3320 Escobar 1988 Tr
+ 1938 * (COL)
+ Passiflora resticulata Mast. and cau 0-2000 Marulanda Killip 1938; Tr
+ & André, 1884 & Márquez 1665 Holm-Nielsen
+ (HUA) 1974; Holm-
+ Nielsen et al.
+ 1988
+ Passiflora riparia Mart. amz cq 0-2000 Romero-C. 4238 Holm-Nielsen Tr
+ ex Mast., 1872 (COL) et al. 1988
+ Passiflora x rosea (H. Karst.) and cun 2500-3500 Uribe 3941 Escobar 1988a Tr
+ Killip, 1938 (COL) Híbrido entre P.
+ pinnatistipula y P.
+ mollissima
+ Passiflora rubra L., 1753 and car cun lg pu ri to 500-2000 García-B. 17279 Holm-Nielsen Tr
+ (COL) et al. 1988
+ Passiflora rugosa (Mast.) and met ns 3000-3500 Peñuela 008 Escobar 1988a Tr
+ Triana & Planch. (COL)
+ var. rugosa, 1873
+ Passiflora rugosa and ns snt 2500-3500 García-B. 20001 Escobar 1988a Tr
+ var. venezolana L. (COL)
+ Escobar, 1986
+ Passiflora schlimiana Triana and ma 2400-3100 Romero-C. 7407 Holm-Nielsen Tr
+ & Planch., 1873 * (COL) 1974; Escobar N.V.: Curuba. Fruto
+ 1988a comestible.
+ Passiflora securiclata ori ar by vch 0-500 Betancur 1664 Killip 1938; Tr
+ Mast., 1893 (COL) Escobar 1994,
+ Inéd.
+ Passiflora seemannii and pac ori ant cho cun 0-1000 Rentería 730 Croat 1978 Tr
+ Griseb., 1858 gn met snt (COL)
+ va vc vch
+ Passiflora semiciliosa Planch. and ns 2000-4000 García-B. 20749 Killip 1938 Tr
+ & Linden, 1873 (COL)
+ Passiflora serratodigitata amz pac ama cho 0-1000 Rentería 3542 Killip 1938; Tr
+ L., 1753 (COL) Holm-Nielsen N.V.: Cocorilla
+ 1974; Holm- (ch). Fruto
+ Nielsen et al. comestible.
+ 1988
+ Passiflora serrulata Jacq., car at 0-500 Dugand 5761 Killip 1938 Tr
+ 1767 (COL)
+ Passiflora sexflora Juss., 1805 and ant hu 2300 Mason 13919 Holm-Nielsen Tr
+ (COL) et al. 1988
+ Passiflora sierrae L. K. and ma 300-3100 Cuatrecasas Escobar 1989 Tr
+ Escobar, 1989 * 24375 (COL)
+ Passiflora skiantha Huber, amz gv 0-500 Cuatrecasas 7366 Killip 1938; Tr
+ 1960 (COL) n.v Escobar Inéd.
+ Passiflora smithii Killip, and cun to ma snt 500-2000 Idrobo 1498 Killip 1938; Tr
+ 1930 * (COL) Holm-Nielsen
+ 1974
+
+Biota Colombiana 1 (3), 2000
+
+== page 13 ==
+Hernández & Bernal Passifloras of Colombia - 331
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora sphaerocarpa and cun qu to 400-1600 Franco 2466 Killip 1938; Ar
+ Triana & Planch., 1873 * (COL) Escobar 1994,
+ Inéd.
+ Passiflora spicata Mast., amz gv 0-500 Cuatrecasas 7397 Killip 1938; Tr
+ 1872 (COL) Holm-Nielsen
+ et al. 1988;
+ Escobar 1994,
+ Inéd.
+ Passiflora spinosa (Poepp. amz and ori ama ant cun 0-500 Zarucchi 4279 Killip 1938; Tr
+ & Endl.) Mast., 1871 gn snt vch (COL) Holm-Nielsen
+ 1974; Holm-
+ Nielsen et al.
+ 1988; Escobar
+ 1994, Inéd.
+ Passiflora suberosa L., 1753 and car ant at bl cau cl 0-1700 Uribe 2580 Holm-Nielsen Tr
+ cun ma sp suc to (COL) et al. 1988
+ Passiflora subpeltata and car ori ant bl ce cun 0-1200 Uribe 3019 Killip 1938; Tr
+ Ortega, 1798 ma to vc (COL) Holm-Nielsen
+ 1974
+ Passiflora tenerifensis L. K. and vc 2800-3100 Escobar 4853 Escobar 1988a, Tr
+ Escobar, 1988 * (COL) 1988b
+ [Passiflora tessmannii Harms, amz 0-500 Colector n.v. Killip 1938; Tr
+ 1926] Escobar Inéd., Reportada para
+ 1994 zonas fronterizas
+ con Ecuador.
+ Passiflora tica Gómez-Laur. pac ant cho 450-1500 Escobar 2192 Escobar 1994, Ar
+ & L. D. Gomez, 1981 (HUA) Inéd.
+ Passiflora tiliifolia L., 1753 and pac ant cau cho 0-500 Pérez-Arbeláez Killip 1938; Tr
+ 1000-2500 6072 (COL) Holm-Nielsen N.V.: Machimbi
+ 1974; Holm- (Colombia).
+ Nielsen et al.
+ 1988
+ Passiflora tolimana Harms, and to vc 1500-2000 Hutchinson 3011 Killip 1938 Tr
+ 1894 * (COL)
+ Passiflora trianae Killip, and ns 300-3500 Escobar 569 Escobar 1988a Tr
+ 1938 * (COL)
+ Passiflora tribolophylla pac ant cau cho 50-1700 Lehmann 5420 Killip 1938 Tr
+ Harms, 1922 * (foto, COL)
+ Passiflora trinervia and cl qu to vc 2500-3000 González 2194 Killip 1938 Tr
+ (Juss.) Poir., 1811 (COL)
+ Passiflora trisulca Mast., and ant 1800 Lehmann 8 Killip 1938 Tr
+ 1887 * (foto, COL)
+ [Passiflora truxillensis Planch. and 1800-3000 Colector n.v. Escobar 1988a Tr
+ & Linden ex Triana Conocida de áreas
+ & Planch., 1873] fronterizas con Ve-
+ nezuela en la Cor-
+ dillera de Mérida.
+ Passiflora tryphostemmatoides and cau hu ri qu vc 1000-2500 Lozano 6499 Holm-Nielsen Tr
+ Harms, 1894 (COL) et al. 1988
+ Passiflora uribei L. K. and pu 2500-2700 Foster 1986 Uribe 1958; Tr
+ Escobar, 1988 * (COL) Escobar 1988a
+
+ Biota Colombiana 1 (3), 2000
+
+== page 14 ==
+332- Pasifloráceas de Colombia Hernández & Bernal
+
+ Región Colección Referencia
+ Taxón Biogeográfica Departamaentos Altitud de Referencia Bibliográfica Observaciones
+ Taxon Biogeographic Geopolitical Elevation Collection Bibliographic Notes
+ Region Distribution for Reference Reference
+
+ Passiflora ursina Killip and ant na vc 2300-2600 Roldán 2345 Killip 1960 Tr
+ & Cuatrec., 1960 (HUA)
+ Passiflora variolata Poepp. amz ama cq va 0-500 Zarucchi 2197 Escobar 1988a Tr
+ & Endl., 1838 (COL)
+ Passiflora venosa Rusby and pac cho 0-500 Juncosa s.n. Killip 1938; Tr
+ (JAUM) n.v. Escobar Inéd. Valle del
+ Malgdalena.
+ Passiflora vespertilio amz ori ama met na 0-500 Plowman 2425 Holm-Nielsen Tr
+ L., 1753 (COL) et al. 1988
+ Passiflora vestita Killip, amz pu 0-500 Betancur 5164 Killip 1938 Tr
+ 1938 (MO) n.v.
+ Passiflora vitifolia Kunth, amz and pac by cho cun 0-1000 Idrobo 2095 Killip 1938; Tr
+ 1817 ama va gv (COL) Romero-C. N.V.: Chulupo (cq);
+ 1956; Escobar granadilla (ch);
+ 1988a; Holm- granadillo (me);
+ Nielsen 1974; gulupa (to). Fruto
+ Holm-Nielsen comestible.
+ et al. 1988
+ Passiflora sp. nov. 1 pac cho COL 434917 Gerlach Tr
+ & Ulmer, Conocida solo del
+ com. pers. ejemplar tipo.
+ Passiflora sp. nov. 2 and ca vc 2600 Coppens IPGRI- Fernández-A. Tr
+ AM-72A (COL) & MacDougal, Cultivada. Fruto
+ com. pers. comestible.
+
+Agradecimientos / Acknowledgments
+
+Agradecemos al Instituto de Ciencias Naturales de la Universidad Nacional de Colombia por las facilidades brindadas para
+realizar este trabajo; a los curadores de los herbarios COL, HUA, JAUM y MEDEL por la colaboración durante la revisión de
+los ejemplares allí depositados; y a Julio Betancur y Kate Hansen por resolver tantas inquietudes. Christian Feuillet y Clara
+Inés Medina revisaron el manuscrito preliminar y aportaron valiosos comentarios. También queremos dar las gracias a John
+MacDougal y Peter Jørgensen por revisar el manuscrito en tan poco tiempo y por la gran ayuda que John nos brindó.
+
+We are grateful to the Instituto de Ciencias Naturales of the Universidad Nacional de Colombia for the given facilities to
+do this work. To the curators of the COL, HUA, JAUM and MEDEL herbaria for their collaboration during the specimens
+review . To Julio Betancur and Kate Hansen for answering a lot of doubts. Christian Feuillet and Clara Inés Medina
+reviewed the preliminary manuscript and give invaluable comments. Special thanks to John MacDougal and Peter
+Jørgensen for the quick review of the manuscript, and to John for the given help.
+
+Literatura Citada / Literature Cited
+
+Brako L., J.L. Zarucchi (1993) Catalogue of the Flowering Alexander von Humboldt http://
+ Plants and Gymnosperms of Peru Missouri www.humboltd.org.co/Listas_Preliminares.htm
+ Botanical Garden Press, 1286pp. (consultada 9 de agoste de 2000)
+Calderón E. (2000) Listas Rojas Preliminares de Plantas Croat T. (1978) Flora of Barro Colorado Island Stanford
+ Vasculares de Colombia, incluyendo orquídeas. University Press, Stanford, 943pp.
+ Instituto de Investigación de Recursos Biológicos
+
+Biota Colombiana 1 (3), 2000
+
+== page 15 ==
+Hernández & Bernal Passifloras of Colombia - 333
+
+Escobar L.K. (1986) New Species and Varieties of Passiflora Holm-Nielsen L.B., P.M. Jørgensen, J.N. Lawesson (1988)
+ (Passifloraceae) from The Andes of South America Passifloraceae Flora of Ecuador 31 Harling G., L.
+ Systematic Botany 11(1):88-97 Andersson (ed.) 124pp.
+Escobar L.K. (1987) A Taxonomic Revision of the Varieties Jørgensen P.M., S. León-Yañes (1999) Catalogue of the
+ of Passiflora cumbalensis (Passifloraceae) Vascular Plants of Ecuador. Missouri Botanical
+ Systematic Botany 12(2):238-250 Garden Press 779-783pp.
+Escobar L.K. (1988a) Passifloraceae en Flora de Colombia Killip E.P. (1938) The American Species of Passifloraceae
+ 10 Instituto de Ciencias Naturales, Universidad Field Museum of Natural History Publication,
+ Nacional de Colombia, 138pp. Botanical Series 19:613pp.
+Escobar L.K. (1988b) Novedades en Passiflora Killip E.P. (1960) Suplemental notes on the American Spe-
+ (Passifloraceae) de Colombia Mutisia 71:1-8 cies of Passiflorae with Descriptions of New
+Escobar L.K. (1989) A New Subgenus and Five New Spe- Species Contributions from the U. S. National
+ cies in Passiflora (Passifloraceae) from South Herbarium 35:2, t. 1
+ America Annals of the Missouri Botanical Gar- MacDougal J. (1992) New Species of Passiflora subg.
+ den 76:877-885 Plectostemma (Passifloraceae) Novon 2(4):358Escobar L.K. (1994) Two New Species and a Key to 367
+ Passiflora subg. Astrophea Systematic Botany Romero-C.R. (1956) Plantas de Valor Comercial del Género
+ 19(2):203-210 Passiflora: granadilla, curuba, badea y otras
+Escobar L.K. (Inédito) Una revisión Taxonómica de Agricultura Tropical 12(6):403-407
+ Passiflora subg. Astrophea (Passifloraceae) Ulmer T. (1999) Passiflora formosa sp. nov. A hitherto
+ 289pp. misunderstood taxon in Passiflora subgenus
+Feuillet C., J. M. MacDougal (1999) A New Infrageneric Tacsonia (Passifloraceae) from Colombia Edinb.
+ Classification of Passiflora. XVI International Journal Bot. 56(2):195-198
+ Botanical Congress, Saint Louis, Missouri, Uribe L (1955a) Pasifloráceas y Begoniáceas de La Real
+ Agosto 1999 Expedición Botánica del Nuevo Reino de GranaGentry A.H. (1976) Aditional Panamanian Passifloraceae da 26:1-98. Ediciones Cultura Hispánica. Madrid
+ Annals of the Missouri Botanical Garden Uribe L. (1955b) Sertula Florae Colombiana 2 Caldasia
+ 63:341-345 7(32):159-165
+Gentry A.H. (1992) New Species of Woody Plants from Uribe L. (1957) Una Nueva e Interesante Passiflora de
+ Amazonian Peru Novon 2(4):333-338 Colombia Caldasia 7(35):335-338
+Holmgren P.K., N.H. Holmgren, L.C. Barnett eds. (1993) Uribe L. (1958) Sertula Florae Colombiae 4 Caldasia
+ Index Herbariorum Part 1: The Herbaria of the 8(37):127-130
+ world. 8th ed. The New York Botanical Garden Uribe L. (1977) Sertula Florae Colombiae 14 Caldasia 12
+ New York. (56):13-18
+Holm-Nielsen L.B. (1974) Notes on Central Andean Vanderplank J. (1996) Passion Flowers The MIT Press
+ Passifloraceae Botaniska Notiser 127:338-351 Segunda Edición Cambridge, Massachusetts
+Holm-Nielsen L.B., J.E. Lawesson (1987) New species of 224pp.
+ Passiflora subgenus Passiflora from Ecuador Woodson R., R. Schery (1958) Passifloraceae En: Woodson
+ Annals of the Missouri Botanical Garden R., R. Schery (eds.) Flora of Panama Annals of the
+ 74:497-504 Missouri Botanical Garden 18(1):1-22
+
+Anexo / Appendix
+
+Listado de sinónimos de Passifloraceae. En la siguiente lista se han incluido solo los sinónimos basados en especímenes
+ colombianos o aquellos nombres que han sido utilizados con frecuencia en la literatura. Para el tratamiento de Dilkea
+ hemos seguido a Holm-Nielsen et al. (1988). La sinonimia completa puede encontrarse en Killip (1938), Escobar (1988a),
+ y Holm-Nielsen et al. (1988).
+
+Synonymies list of Passifloraceae. The following list only includes those synonyms based on colombian specimens, or
+ whose names have been frequently used in the literature. Dilkea classification was based on Holm-Nielsen et al.
+ (1988). The complete synonymies list can be found on Killip (1938), Escobar (1988a), and Holm-Nielsen et al. (1988).
+
+ Biota Colombiana 1 (3), 2000
+
+== page 16 ==
+334- Pasifloráceas de Colombia Hernández & Bernal
+
+Sinonimia / Synonymy = Nombre valido / Valid name Passiflora glauca Humb. & Bonpl., 1813 = Passiflora
+ arborea Spreng., 1826
+Cieca coriacea (Juss.) M. Roem., 1846 = Passiflora coriacea Passiflora goudotiana Triana & Planch., 1873 = Passiflora
+ Juss., 1805 cumbalensis (H. Karst.) Harms var. goudotiana (Triana
+Decaloba alnifolia M. Roem., 1846 = Passiflora alnifolia & Planch.) L. K. Escobar, 1987
+ Kunth, 1817 Passiflora guatemalensis Wats., 1887 = Passiflora hahnii
+Decaloba biflora (Lam.) M. Roem., 1846 = Passiflora biflora Mast., 1872
+ Lam., 1789 Passiflora heydei Killip, 1922 = Passiflora morifolia Mast.,
+Decaloba bogotensis (Benth.) M. Roem., 1846 = Passiflora 1872
+ bogotensis Benth., 1845 Passiflora hydrophila Barb. Rodr., 1891 = Passiflora costata
+Decaloba cuneata M. Roemer, 1846 = Passiflora cuneata Mast., 1872
+ Willd., 1809 Passiflora inundata Ducke, 1925 = Passiflora costata Mast.,
+Decaloba holosericea M. Roem., 1846 = Passiflora 1872
+ holosericea L., 1753 Passiflora longipes var. retusa Triana & Planch., 1873 =
+Decaloba jacquini M. Roem., 1846 = Passiflora pulchella Passiflora longipes Juss., 1805
+ Kunth, 1817 Passiflora mariquitensis Mutis ex Uribe, 1954 = Passiflora
+Dilkea acuminata Mast., 1871 = Dilkea retusa Mast., 1871 pittierii Mast., 1897
+Dilkea johannesii var. parvifolia Hoehne, 1915 = Dilkea Passiflora miraflorensis Killip, 1924 = Passiflora sexflora
+ johannesii Barb. Rodr., 1885 Juss., 1805
+Dilkea magnifica Steyerm., 1968 = Dilkea retusa Mast., Passiflora mollis var. integrifolia Planch. ex Mast., 1872 =
+ 1871 Passiflora cuspidifolia Harms, 1893
+Dilkea wallisii Mast., 1872 = Dilkea retusa Mast., 1871 Passiflora mollis var. subintegra Triana & Planch., 1873 =
+Disemma hahnii E. Fourn., 1869 = Passiflora hahnii Mast., Passiflora cuspidifolia Harms, 1893
+ 1872 Passiflora ocanensis Planch. & Linden, 1873 = Passiflora
+Distephana cuneata M. Roemer, 1846 = Passiflora lindeniana Planch. ex Triana & Planch., 1873
+ bicuspidata (H. Karst.) Mast., 1872 Passiflora pala Planch. & Linden, 1873 = Passiflora
+Passiflora albicans L. Uribe, 1958 = Passiflora uribei L. K. bogotensis Benth., 1845
+ Escobar, 1988 Passiflora pennipes Sm., 1819 = Passiflora pinnatistipula
+Passiflora bauhinifolia Kunth, 1817 = Passiflora alnifolia Cav., 1799
+ Kunth, 1817 Passiflora praeacuta Mast., 1887 = Passiflora oerstedii
+Passiflora bicornis Mill., 1768 = Passiflora pulchella Kunth, Mast., 1872
+ 1817 Passiflora pubera Planch. & Linden, 1873 = Passiflora
+Passiflora boyacana Killip, 1960 = Passiflora crispolanata sphaerocarpa Triana & Planch., 1873
+ L. Uribe, 1954 Passiflora quadriglandulosa var. involucrata (Mast.) Killip,
+Passiflora caucaense Holm-Niels., 1974 = Passiflora 1938 = Passiflora involucrata (Mast.) A. H. Gentry, 1981
+ emarginata Humb. & Bonpl., 1813 Passiflora reticulata Sauv., 1873 = Passiflora holosericea
+Passiflora cauliflora Harms, 1906 = Passiflora citrifolia L., 1753
+ (Juss.) Mast., 1871 Passiflora schultzei Harms, 1929 = Passiflora arborea
+Passiflora digitata L., 1763 = Passiflora serratodigitata Spreng., 1826
+ L., 1753 Passiflora spherocarpa var. pilosula Mast., 1883 =
+Passiflora elegans Triana & Planch., 1873 = Passiflora Passiflora pubera Planch. & Linden, 1873
+ quindiensis Killip, 1938 Passiflora stipulata Aubl. sensu Griseb., 1858 = Passiflora
+Passiflora emiliae Sacco, 1966 = Passiflora ambigua Hemsl. subpeltata Ortega, 1798
+ ex Hook., 1902 Passiflora tomentosa Lam. var. mollissima Triana & Planch.,
+Passiflora eminula Mast., 1883 = Passiflora costata Mast., 1873 = Passiflora mollissima (Kunth) L. H. Bailey, 1916
+ 1872 Passiflora trisecta Planch. & Linden ex Triana & Planch.,
+Passiflora eriocaula Harms, 1922 = Passiflora rugosa 1873 = Passiflora trianae Killip, 1938
+ (Mast.) Triana & Planch .var. rugosa 1873 Passiflora velata Mast., 1872 = Passiflora serrulata Jacq.,
+Passiflora erosa Rusby, 1907 = Passiflora morifolia Mast., 1767
+ 1872 Passiflora vitifolia var. involucrata Mast., 1872 = Passiflora
+Passiflora erubescens Triana & Planch., 1873 = Passiflora involucrata (Mast.) A. H. Gentry, 1981
+ erytrophylla Mast., 1872 Passiflora weberiana André, 1885 = Passiflora morifolia
+Passiflora gigantifolia Harms, 1894 = Passiflora Mast., 1872
+ macrophylla Spruce ex Mast., 1883
+
+Biota Colombiana 1 (3), 2000
+
+== page 17 ==
+Hernández & Bernal Passifloras of Colombia - 335
+
+Passiflora williamsii Killip, 1922 = Passiflora platyloba Passiflora mollissima (Kunth) L. H. Bailey, 1916
+ var. williamsii (Killip) A. H. Gentry, 1976 Tacsonia parritae Mast., 1882 = Passiflora parritae (Mast.)
+Tacsonia adulterina Juss., 1805 = Passiflora adulterina L. L.H. Bailey, 1916
+ f., 1781 Tacsonia pinnatistipula (Cav.) Juss., 1805 = Passiflora
+Tacsonia bicuspidata H. Karst., 1859 = Passiflora pinnatistipula Cav., 1799
+ bicuspidata (H. Karst.) Mast., 1872 Tacsonia pinnatistipula var. pennipes (Sm.) DC., 1828 =
+Tacsonia cumbalensis H. Karst., 1859 = Passiflora Passiflora pinnatistipula Cav., 1799
+ cumbalensis var. cumbalensis (H. Karst.) Harms, 1894 Tacsonia quadriglandulosa (Rodschied) DC., 1828 =
+Tacsonia cuneata Benth, 1845 = Passiflora bicuspidata Passiflora quadriglandulosa Rodschied, 1796
+ (H. Karst.) Mast., 1872 Tacsonia rosea (H. Karst.) Sodiro, 1903 = Passiflora xrosea
+Tacsonia flexipes (Triana & Planch.) Mast., 1883 = Passiflora (H. Karst.) Killip, 1938
+ flexipes Triana & Planch., 1873 Tacsonia rugosa Mast., 1872 = Passiflora rugosa (Mast.)
+Tacsonia glandulosa Juss., 1805 = Passiflora glandulosa Triana & Planch, 1873 var. rugosa
+ Cav., 1790 Tacsonia spinescens Klotsch in Schomb., 1848 = Passiflora
+Tacsonia lanata Juss., 1811 = Passiflora lanata (Juss.) Poir., securiclata Mast., 1893
+ 1811. Tacsonia spinosa Poepp. & Endl., 1835 = Passiflora spinosa
+Tacsonia mixta (L. f.) Juss., 1805 = Passiflora mixta L. f., (Poepp. & Endl.) Mast., 1871
+ 1781 Tacsonia trinervia Juss., 1805 = Passiflora trinervia (Juss.)
+Tacsonia mollissima Kunth, 1817 = Passiflora mollissima Poir., 1811
+ (Kunth) L. H. Bailey, 1916 Tetrastylis lobata Killip, 1926 = Passiflora lobata (Killip)
+Tacsonia mollissima Kunth var. glabrescens Mast., 1872 = Hutch. ex J.M. MacDougal, 1986
+
+ Biota Colombiana 1 (3), 2000

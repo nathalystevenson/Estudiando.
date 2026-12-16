@@ -1,0 +1,2626 @@
+
+== page 1 ==
+LIST OF FIRST CONFIRMED CASES OF
+ PLANT PATHOGENIC ORGANISMS
+RESISTANT TO DISEASE CONTROL AGENTS
+
+ Revised May 2020
+
+MAY 2020 1
+
+== page 2 ==
+Important notes
+
+The scope of the list.
+
+The FRAC codes used in this document refer to those used in the FRAC Code List. The entries are listed by their Mode of Action code, with the
+Chemical Group Codes and Group Names also being given for reference. For more information please refer to the latest edition of the FRAC
+Code list.
+
+This list is extensive in identifying those plant pathogens that have shown some form of resistance to the modes of action given and to the
+respective chemical groups. Where a FRAC Code is not listed, no resistance has been reported.
+
+Entries have generally been selected as the first confirmed, published, case of resistance of the particular mode of action against the
+pathogen listed. Subsequent references for the same mode of action and host-pathogen combination are only included if the information is
+considered by FRAC to be of special merit e.g. information on the molecular mode of resistance. Inclusion of cases of a known pathogen but a
+new host e.g. Botrytis cinerea are considered on their merits. Similarly, references reporting a known case but in a different geographical region
+are also considered on merit and may not be included.
+
+Take care in using this list.
+
+Care must be taken in using the information because:
+
+1. Inclusion of a pathogen in this list only demonstrates that it can become resistant. It does not indicate that pathogen populations in specific
+geographical areas or locations are resistant. Seek local advice for specific localities. Information may also be found at the FRAC web page for
+specific chemical Working Groups. See www.frac.info
+
+2. Resistance in plant pathogens can take many forms and it is important to realise the differences when consulting this list. The ‘Remarks’
+column gives guidance on the form of resistance found and can be interpreted as:
+
+ MAY 2020 2
+
+== page 3 ==
+Laboratory mutation / selection: Indicates that the resistance has been selected for using various techniques including mutation by UV
+light, or chemical mutagenesis. Such research illustrates that resistance can happen and can provide information on the resistance mechanism,
+but is not a reliable indicator of the probability that resistance will happen when the chemical is used in the field.
+ Field trial: Indicates that resistance has been found in limited field trials. Very often such trials use application schedules that are
+different to commercial practice and/or are designed to pressurise pathogen populations into becoming resistant in an attempt to quantify the
+resistance risk. Such trials show that resistance can be generated but do not give reliable indications that resistance will occur if products are
+used as recommended.
+ Field: Indicates that resistant isolates have been found in commercially treated fields. This does not mean that the resistance was always
+extensive enough to cause complete disease control failure, but does indicate a need for active resistance management.
+
+3. For pathogens capable of infecting several host genera / species e.g. Botrytis cinerea, the list does not include reference to all known crops.
+For such pathogens it is reasonable to assume that if resistance is known, all areas of use are at risk and resistance management strategies should
+be used.
+
+Cross – resistance between chemicals in a particular group.
+
+ Resistance and cross-resistance between molecules in a particular group is not always absolute due to different activity spectra shown by group
+members. Be careful when making assumptions about cross-resistance patterns and if in any doubt refer to FRAC or the manufacturer.
+
+A note on taxonomy
+
+This list has been compiled using the taxonomy in use at the time the report was made. In some cases organisms have been reclassified since the
+original report and names have changed. Where names have changed recently, users of this list are advised to search using the old name as well
+as the new one.
+
+Further guidance
+
+Please see information published by FRAC and contained in the FRAC Monographs, available for download from the FRAC webpage
+www.frac.info
+
+ MAY 2020 3
+
+== page 4 ==
+Updates
+
+FRAC welcomes suggestions for inclusion in this list; please send information, including full Journal reference, to the Secretary. Note that only
+cases of confirmed resistance will be included, supported by a published report from an accredited source. Reports of rumours of resistance or
+unverified reports will not be included. The decision on inclusion rests with FRAC.
+
+A note on mercury:
+Mercury was a traditional seed treatment for cereals. It is no longer used and, as such, does not appear in the FRAC list of fungicides. Resistance
+did develop to it in Pyrenophora avenae on oats, Noble et al. (1966), and for Pyrenophora graminea on barley, Clark (1985).
+
+ MAY 2020 4
+
+== page 5 ==
+FRAC Code List (summary)
+
+ Mode of Action Code and FRAC Group
+ Group Name
+ Target Site Code
+ A: NUCLEIC ACIDS METABOLISM
+A1: RNA polymerase I PA Fungicides Phenylamides 4
+A2: Adenosine deaminase Hydroxy – (2-amino) pyrimidines 8
+A3: DNA/RNA synthesis (proposed) Heteroaromatics 32
+A4: DNA topoisomerase type II (gyrase) Carboxylic acids 31
+
+ B: CYTOSKELETON AND MOTOR PROTEINS
+B1: β-tubulin assembly in mitosis MBC fungicides, Methyl Benzimidazole Carbamates 1
+B2: β-tubulin assembly in mitosis N-phenylcarbamates 10
+B3: β-tubulin assembly in mitosis Benzamides 22
+B4: Cell division (unknown site) Phenylureas 20
+B5: Delocalisation of spectrin like proteins Benzamides 43
+ Cyanoacrylates 47
+B6: Actin/myosin/fimbrin function
+ Aryl-phenyl-ketones 50
+
+ C: RESPIRATION
+C1: Complex I, NADH oxidoreductase Pyrimidinamines / Pyrazole-MET 1/ Quinazoline 39
+C2: Complex II, succinate-dehydrogenase SDHI fungicides 7
+C3: Complex III, cytochrome bc1 (ubiquinol oxidase at
+ QoI fungicides, Quinone Outside Inhibitors 11
+Qo site (cyt b gene)
+C4: Complex III, cytochrome bc1 (ubiquinone
+ QiI fungicides (Quinone Inside Inhibitors) 21
+reductase) at Qi site
+C5: Uncouplers of oxidative phosphorylation - 29
+C6: Inhibitors of oxidative phosphorylation. ATP
+ Organo tin compounds 30
+synthase
+C7: ATP transport (proposed) Thiophene carboxamides 38
+C8: Complex III, cytochrome bc1 (ubiquinone QoSI fungicides (Quinone Outside Inhibitor, stigmatellin
+ 45
+reductase) at Qosite stigmatellin binding sub-site binding type)
+
+MAY 2020 5
+
+== page 6 ==
+Mode of Action Code and FRAC Group
+ Group Name
+ Target Site Code
+ D: AMINO ACIDS AND PROTEIN SYNTHESIS
+D1: Methionine biosynthesis (proposed) (cgs gene) AP fungicides. Anilinopyrimidines 9
+D2: Protein synthesis (ribosome, termination step) Enopyranuronic acid antibiotic 23
+D3: Protein synthesis (ribosome, initiation step) Hexapyranosyl antibiotic 24
+D4: Protein synthesis (ribosome, initiation step) Glucopyranosyl antibiotic 25
+D5: Protein synthesis (ribosome, elongation step) Tetracycline antibiotic 41
+
+ E: SIGNAL TRANSDUCTION
+E1: Signal transduction (mechanism unknown) AZN: Aza-naphthalenes 13
+E2: MAP/Histidine-kinase in osmotic signal PP fungicides. Phenylpyrroles 12
+transduction (os-2, HOG1)
+E3: MAP/Histidine-kinase in osmotic signal Dicarboximides 2
+transduction (os-1, Daf1)
+
+ F: LIPIDS SYNTHESES OR TRANSPORT / MEMBRANE INTEGRITY OR FUNCTION
+F1 Formerly dicarboximides
+F2: Phospholipid biosynthesis, methyltransferase Phosphoro thiolates and dithiolanes 6
+F3: Cell peroxidation (proposed) AH fungicides (Aromatic Hydrocarbons) (chlorophenyls, 14
+ nitroanilines) and heteroaromatics
+F4: Cell membrane permeability, fatty acids (proposed) Carbamates 28
+F5: Formerly CAA fungicides.
+F6: Microbial disrupters of pathogen cell membranes formerly Bacillus amyloliquefaciens strains (FRAC Code 44);
+ reclassified to BM02 in 2020
+F7: Cell membrane disruption Plant extract 46
+F8: ergosterol binding Polyene 48
+F9: lipid homeostasis and transfer/storage OSBPI oxysterol binding protein homologue inhibition 49
+
+MAY 2020 6
+
+== page 7 ==
+Mode of Action Code and FRAC Group
+ Group Name
+ Target Site Code
+ G: STEROL BIOSYNTHESIS IN MEMBRANES
+G1: C14 demethylase in sterol biosynthesis DMI fungicides. DeMethylation Inhibitors. SBI Class 1 3
+(erg11/cyp51)
+G2: Δ14 reductase and Δ8 – Δ7isomerase in sterol- Amines (‘morpholines’). SBI class II 5
+biosynthesis (erg24, erg2)
+G3: 3-keto reductase, C4-demethylation (erg27) KRI fungicides (KetoReductase Inhibitors) SBI class III 17
+G4: Squalene epoxidase in sterol biosynthesis (erg1) SBI class IV 18
+
+ H: CELL WALL BIOSYNTHESIS
+H3: Formerly glucopyranosyl, antibiotic (validamycin) – reclassified,
+ U18
+H4: Chitin synthase Polyoxins 19
+H5: Cellulose synthase CAA fungicides. Carboxylic Acid Amides 40
+
+ I: MELANIN SYNTHESIS IN CELL WALL
+I1: Reductase in melanin biosynthesis MBI-R Melanin Biosynthesis Inhibitors – Reductase 16.1
+I2: Dehydratase in melanin biosynthesis MBI-D Melanin Biosynthesis Inhibitors – Dehydratase 16.2
+I3: Polyketide synthase in melanin biosynthesis MBI-P Melanin Biosynthesis Inhibitors – Polyketide synthase 16.3
+
+ P: HOST PLANT DEFENCE INDUCTION
+P1: Salicylate-related Benzo-thiadiazole (BTH) P01
+P2: Salicylate-related Benzisothiazole P02
+P3: Salicylate-related Thiadiazole-carboxamide P03
+P4: Polysaccharide elicitors Natural compound P03
+P5: Anthraqinone elicitors Plant extract P05
+P6: Microbial elicitors Microbial P06
+P7: Phosphonates Phosphonates P07 (33)
+
+MAY 2020 7
+
+== page 8 ==
+Mode of Action Code and FRAC Group
+ Group Name
+ Target Site Code
+
+ UNKNOWN MODE OF ACTION
+Unknown Cyanoacetamide-oxime 27
+Unknown Phthalamic acids 34
+Unknown Benzotriazines 35
+Unknown Benzene-sulfonamides 36
+Unknown Pyridazinones 37
+Unknown Phenyl-acetamide U06
+Cell membrane disruption (proposed) Guanidines (dodine) U12
+Unknown Thiazolidine U13
+Unknown Pyrimidinone-hydrazones U14
+Complex III: cytochrome bc1, unknown binding site 4-quinolyl acetate U16
+Unknown Tetrazolyloxime U17
+Unknown (Inhibition of trehalase) Glucopyranosyl antibiotic U18
+
+ NOT CLASSIFIED
+Unknown Diverse NC
+
+ CHEMICALS WITH MULTI-SITE ACTIVITY
+Multi-site contact activity Inorganic (electrophiles) M01
+ Inorganic (electrophiles) M02
+ Dithiocarbamates and relatives (electrophiles) M03
+ Phthalimides (electrophiles) M04
+ Chloronitriles (phthalonitriles) (unspecified mechanism) M05
+ Sulfamides (electrophiles) M06
+ Bis-Guanidines (membrane disruptors, deterdents) M07
+ Triazines M08
+ Quinones (electrophiles) M09
+ Quinoxalines (electrophiles) M10
+
+MAY 2020 8
+
+== page 9 ==
+Mode of Action Code and FRAC Group
+ Group Name
+ Target Site Code
+ Maleimide (electrophiles) M11
+ Thiocarbamate (electrophiles) M12
+ BIOLOGICALS WITH MULTIPLE MODES OF ACTION
+multiple effects on cell wall, ion membrane transporters;
+ plant extract
+chelating effects
+ BM01
+affects fungal spores and germ tubes,
+ plant extract
+induced plant defence
+multiple effects described (examples, not all apply to all
+biological groups):
+
+ microbial
+competition, mycoparasitism, antibiosis, BM02
+ (living microbes or extract, metabolites)
+membrane disruption by fungicidal lipopeptides,
+lytic enzymes,
+induced plant defence
+
+MAY 2020 9
+
+== page 10 ==
+LIST OF RESISTANT PATHOGENS
+
+ MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ A NUCLEIC ACIDS METABOLISM
+
+ A1 4 PA Fungicides (PhenylAmides). RNA polymerase 1
+ Bremia lactucae Downy mildew Lettuce Crute et al. 1987 ;
+ Crute & Harrison field, genetics
+ 1988
+ Peronospora belbahrii Downy mildew Basil Cohen et al. 2013 greenhouse
+ Peronospora destructor Downy mildew Onion Wright 2004 -
+ Peronospora hyoscyami (syn. P Blue mold Tobacco Bruck et al. 1982 field
+ tabacina)
+ Peronospora tabacina Blue mold Tobacco Bruck et al. 1981 field
+ Peronospora viciae Downy mildew Pea Falloon et al. 2000 field
+ Phytophthora cactorum Crown rot / Strawberry Bal et al. 1987 field
+ leather rot
+ American ginseng Hill & Hausbeck field
+ 2008
+ Phytophthora capsici Stem rot Lima bean pods Davey et al. 2008 field
+ Phytophthora cinnamomi Root rot Avocado Darvas & Becker field
+ 1984
+ Phytophthora citricola Rot / die back Joseph & Coffey in-vitro mutation
+ 1984
+ Phytophthora citrophthora Collar rot / foot Serrhini et al. 1985 in-vitro
+ rots
+
+MAY 2020 10
+
+== page 11 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Phytophthora citrophthora Collar rot / foot Angeles Diaz Borras in -vitro
+ rots & Vila Aguila 1988
+ Phytophthora erythroseptica Pink rot Potato Lambert & Salas field
+ 1994
+ Taylor et al. 2002 field
+ Phytophthora infestans Late blight Potato Davidse et al. 1981 field
+ Hartill et al. 1983 field
+ Davidse et al. 1983 field
+ Phytophthora infestans Late blight Poroporo Hartill et al. 1983 field
+ Phytophthora megasperma f.sp. Root rot Soybean in-vitro Lamboy & Paxton laboratory selection
+ glycinea 1992
+ Phytophthora megasperma f.sp. Root rot Lucerne Davidse 1981 laboratory selection
+ medicaginis
+ Phytophthora melonis Foot rot Cucurbits Wu et al. 2011 field (China)
+ Phytophthora nicotianae Root rot Ornamentals Hu et al. 2008 field
+ Phytophthora palmivora Root rot - Lucas et al. 1990 laboratory
+ induction
+ Phytophthora parasitica Downy mildew Periwinkle Ferrin & Kabashima field / laboratory
+ 1991
+ Phytophthora parasitica var. Black shank Tobacco Shew 1985 laboratory
+ nicotianae
+ Phytophthora porri Downy mildew Leek Locke et al. 1997 field
+ Phytophthora sojae (syn. P Stem / root rot Soybean Bhat et al. 1993 laboratory
+ megasperma) Cui, Linkai et
+ al.2013
+ Phytophthora sp. Root rot African violet Romano & field
+ Edgington 1985
+ Plasmopara halstedii Downy mildew Sunflower Albourie et al. 1998 field
+ Plasmopara obducens Downy mildew Impatiens (Busy lizzy) FRAC 2011
+
+MAY 2020 11
+
+== page 12 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ FRAG UK 2011
+ Plasmopara viticola Downy mildew Grapevine Staub & Sozzi 1981
+ Bosshard & Schuepp field
+ 1983
+ Leroux & Clerjeau field
+ 1985
+ Pseudoperonospora cubensis Downy mildew Cucumber Reuveni et al. 1980 field
+ Pythium aphanidermatum Damping off - Sanders & Soika field
+ 1988
+ Pythium aphanidermatum Not specified / creeping bent Sanders et al. 1990 in-vitro mutation /
+ grass field
+ Pythium aphanidermatum Damping off Ornamentals Moorman et al. 2002 field
+ Pythium cylindrosporum Damping off Ornamentals Moorman et al. 2002 field
+ Pythium dissotocum Root rot Carrot White et al. 1988 field
+ Pythium dissotocum Root rot Ornamentals Moorman et al. 2002 field
+ Pythium heterothallicum Damping off Ornamentals Moorman et al. 2002 field
+ Pythium irregular Damping off Ornamentals Moorman et al. 2002 field
+ Pythium splendens Damping off Ornamentals Moorman et al. 2002 field
+ Pythium spp. Cavity spot Carrot White et al. 1988 field / laboratory
+ various Potato Porter et al. 2009 field
+ Pythium ultimum Watery wound Potato Taylor et al. 2002 field
+ rot
+ Pythium ultimum Damping off Ornamentals Moorman et al. 2002 field
+
+ A2 8 Hydroxy (2 amino) pyrimidines: Adenosine-deaminase
+
+ Erysiphe graminis f.sp. hordei Powdery Barley Hollomon 1978 field
+ mildew
+ Sphaerotheca fuliginea Powdery Cucurbits Schepers 1984 field
+ mildew O’Brien et al. 1988
+
+MAY 2020 12
+
+== page 13 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ Heteroaromatics: DNA / RNA synthesis (proposed)
+ A3 32
+ No resistance recorded
+
+ A4 31 Carboxylic acids, DNA topoisomerase type II (gyrase)
+
+ Erwinia amylovora Fire blight Pear Manulis et al. 2003, field survey
+ Kleitman et al. 2005
+ B CYTOSKELETON AND MOTOR PROTEINS
+
+ B1 1 MBC fungicides (Methyl Benzimidazole Carbamates), β-tubulin assembly in mitosis
+
+ Alternaria alternata Alternaria rot Citrus Sitton & Pierson field
+ 1982
+ Ascochyta byj Ascochyta Vegetables Steekelenburg 1973 laboratory
+ blight
+ Ascochyta pinodes Leaf spot Pea Molinero et al. 1993 laboratory
+ Ascochyta pisi Leaf spot Pea Molinero et al. 1993 laboratory
+ Aspergillus nidulans Bearings rot Banana Hasti & laboratory
+ Georgopoulos 1971
+ Botryodiplodia theobromae Botryodiplodia Fruits (Mango) Spalding 1982 Laboratory
+ rot Hu et al. 2013 Field
+ Botrytis allii Neck rot Onion Viljanen-Rollinson Field (New
+ et al. 2007 Zealand)
+ Botrytis cinerea Grey mold cyclamen Bollen & Scholten laboratory
+ 1971
+ Botrytis cinerea Chocolate spot Beans Harrison J G 1984 field
+ Botrytis cinerea Grey rot Grapes / Vines Ehrenhardt et al. field
+ 1973 Leroux et al.
+ 1982
+
+MAY 2020 13
+
+== page 14 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Elad et al. 1988 cross resistance to
+ phenylcarbamates,
+ Group 10
+ Botrytis cinerea Grey mould Lisianthus Elad et al. 2008 field
+ Botrytis elliptica Grey rot Lily Chastagner & Riley field
+ 1987
+ Hsiang &
+ Chastagner 1990
+ Botrytis squamosa Leaf blight Alliacea Presly & Maude1982 laboratory
+ Botrytis tulipae Fire blight Tulip Chastagner & Riley field
+ 1987
+ Ceratocystis ulmi Dutch elm Elm Brasier & Gibbs laboratory
+ disease 1975
+ Cercospora apii Early blight Celery Berger 1973 field
+ Cercospora arachidicola Leafspot Peanut Clarke et al. 1974; field
+ Littrell 1974
+ Cercospora beticola Leafspot Sugar beet Georgopoulos & Field
+ Dovas 1973
+ Budakov Dragana et Field
+ al. 2014
+ Cercospora musae Leafspot Banana See Mycosphaerella
+ musicola
+ Cercosporidium personatum Late Leafspot Peanut Clarke et al. 1974 field
+ Cladobotryum dendroides Cobweb disease Mushrooms McKay et al. 1998 laboratory
+ Cladosporium carpophilum Scab Peach, Nectarine Chandler et al. 1978 field
+ Cladosporium cladosporioides Fruit rot Fruits Dekker 1972 review
+ Cladosporium cucumerinum Cladosporium Cucurbits Dekker 1972 review
+ Cladosporium fulvum Flower rot Fruits Staunton 1975 field
+ Coccomyces hiemalis Cherry leaf spot Cherry Jones & Ehret 1981 field
+
+MAY 2020 14
+
+== page 15 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Colletotrichum cereal Anthracnose Turfgrass Wong et al. 2008 field
+ Colletotrichum coffeanum Coffee berry Coffee Cook & Pereira field
+ disease
+ Colletotrichum gloeosporioides Anthracnose Pome fruit Spalding 1982 laboratory
+ Colletotrichum lindemuthianum Anthracnose Bean Meyer 1976 review
+ Colletotrichum musae Anthracnose Banana Griffee 1973 field
+ Corynespora cassiicola target spot tomato Date et al. 2004 field
+ Huang DaYe et al.
+ 2013
+ Cryptocline cyclaminis Anthracnose Cyclamen Garibaldi et al. 1987 field
+ Cylindrocladium scoparium Stem canker Eucalyptus Prest &Poppe 1988 field
+ Callistemon sp., Pistacia Vitale et al.2009 field
+ lentiscus
+ Cylindrocladium scoparium Stem canker Eucalyptus Prest &Poppe 1988 field
+ Didymella bryoniae Gummy stem Cucurbits Malathrakis & field
+ blight Vakalounakis 1983
+ Steekelenburg 1987
+ Didymella lycopersici Stem rot Tomato
+ Drechslera oryzae Brown spot Rice Annamali & laboratory
+ Lalithakumari 1987
+ Elsinoë fawcetti Scab Citrus Whiteside 1980a field
+ Ieki 1994
+ Elsinoë veneta Anthracnose Raspberry Munro et al. 1988 field
+ Erysiphe cichoracaerum Powdery Cucurbits Abelentsev & field
+ mildew Savchenko 1980
+ Erysiphe graminis Powdery Cereals Vargas 1973 field
+ mildew
+ Erysiphe polygoni Powdery Cowpeas Rodriguez & field
+ mildew Melendez 1984
+
+MAY 2020 15
+
+== page 16 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Erythronium spp. Yellow fawn Lily Duineveld & field
+ Beijersbergen 1975
+ Fulvia fulva also see Leaf mold Tomato Miao & Higgins laboratory
+ Cladosporium fulvum 1986
+ Fusarium culmorum Fusariose Potato / Pink Seppanen 1983 field
+ Hanson et al. 1996
+ Fusarium graminearum Fusarium head Cereals Chen et al. 2009 Laboratory /
+ blight mutation study
+ Fusarium nivale Pink snow mold Wheat Tanaka et al. 1983 field
+ Fusarium oxysporium f. sp. Fusariose Oeillet Tramier & field
+ dianthi Bettachini 1974
+ Fusarium oxysporium f. sp. Fusariose Gladiolus Magie & Wilfret field
+ gladioli 1974
+ Fusarium oxysporium f. sp. Fusariose Tomato Thanassoulopoulos laboratory
+ lycopersici et al. 1970
+ Fusarium oxysporium f. sp. Fusariose Tulip Valaskova 1983 laboratory
+ tulipae
+ Fusarium oxysporium f. sp. Fusariose Melon Bastels-Schooley & laboratory
+ Melonis MacNeil 1971
+ Fusarium roseum Fusariose Rosa, turf Smiley & Howard field
+ 1976
+ Fusarium roseum var. Dry rot Potato Tivoli et al. 1986 field
+ sambucinum
+ Fusarium solani f. sp. pisi Fusariose Solanaceae Richardson 1973 field, laboratory
+ Fusarium sulphureum dry rot Potato Hanson et al. 1996 field
+ Fusarium udum Fusarium ? Kamble et al. 2013 Lab
+ Fusicladium effusum Scab Pecan Littrell 1977
+ Gibberella fujikuroi Fusariose Rice Ogawa 1988 field
+ Gibberella zeae Rice Liu et al. 2010 lab analysis
+
+MAY 2020 16
+
+== page 17 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Gloeosporium spp. Fruit rot Apple
+ Glomerella acutata Storage rot Apple Weber & Palm 2010 field isolates
+ Guignardia citricarpa Black spot Citrus Herbert & Grech field
+ 1985
+ Helminthosporium solani Silver scurf Potato Geary et al. 2007 field (USA)
+ Hypomyces rosellus Cobweb disease Mushrooms Fletcher & Yarham field
+ 1976
+ Lecanicillium fumgicola Dry bubble Mushrooms Mehrparvar et al. field
+ disease 2013
+ Leveillula taurica Powdery Tomato Jones & Thompson field
+ mildew 1982
+ Monilinia cinerea Brown rot Rosa Abelentsev & laboratory
+ Golyshin 1973
+ Monilinia fructicola Brown rot Pome fruit Jones & Ehret 1976 field
+ Monilinia fructigena Brown rot Pome fruit Abelentsev & laboratory
+ Golyshin 1973
+ Monilinia laxa Brown rot Pome fruit Ogawa et al. 1981 field
+ Mycogone perniciosa Wet bubble Mushrooms Fletcher & Yarham field
+ 1976
+ Mycosphaerella brassicicola Ring spot Brassicas
+ Mycosphaerella citri Greasy spot Citrus Whiteside 1980b field
+ Mycosphaerella fijiensis Black spot Banana Stover 1979 field
+ Mycosphaerella fragariae Leaf spot Strawberry Remiro & Kimati field
+ 1974
+ Mycosphaerella melonis Leaf spot / Strawberry Kato et al. 1984 field
+ gummy stem
+ blight
+ Mycosphaerella musicola Yellow spot Banana Joya C 1982 field
+ Neofabraea alba Storage rot Apple Weber & Palm 2010 field isolates
+
+MAY 2020 17
+
+== page 18 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Neofabraea perennans Storage rot Apple Weber & Palm 2010 field isolates
+ Neonectria ditissima European Pipfruit Walter et al. 2014 Field?
+ canker
+ Neonectria galligena Storage rot Apple Weber & Palm 2010 field isolates
+ Neurospora crassa Red mold Bread Sisler 1971 laboratory
+ Oidiopsis taurica Powdery Artichoke
+ mildew
+ Oidium begonia Powdery Begonia
+ mildew
+ Penicillium brevicompactum Bollen & Scholten laboratory
+ 1971
+ Penicillium corymbiferum Rot Crocus Bollen & Scholten laboratory
+ 1971
+ Jarvis & Hargreaves field
+ 1973
+ Penicillium digitatum Green rot Citrus / Pome fruit Wild 1983 field
+ Penicillium expansum Blue mold Pome fruit / pear Wicks 1977 field
+ Penicillium fructigenum various Iida W 1975 field
+ Penicillium italicum Blue rot Citrus Muirhead 1974; Yu field
+ 1981
+ Penicillium oxalicum Stem rot Cucurbits
+ Penicillium sclerotigenum Yellow yam Plumbley et al. 1984 field
+ Pestalotiopsis longiseta Gray blight Tea Omatsu et al. 2012 field
+ Pezicula alba Ripe spot Pome fruits Bielenin 1986 field
+ Phoma clematidina Wilt Clematis *
+ Phoma tracheiphila Malsecco Citrus Gilmenez & Luisi. field
+ 1978
+ Phytophthora citricola Dieback Azalea Ferrin & Kabashima field / laboratory
+ 1991
+
+MAY 2020 18
+
+== page 19 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Phomopsis citri Stem-end rot Citrus Spalding 1982 laboratory
+ Podosphaera leucotricha Powdery Fruit trees Suta & Radulescu laboratory
+ mildew 1986
+ Pseudocercosporella Eyespot Cereals Griffin et al. 1982 field
+ herpotrichoides
+ Pyrenopeziza brassicae Light leaf spot Oilseed rape Ilott et al. 1987 laboratory
+ Rhyncosporium secalis Leaf Barley
+ blotch/scald
+ Rhizoctonia solani Brown Solanaceae Martin et al. 1984 Laboratory
+ Rhizoctonia Manish Agrawal et Field
+ al. 2013
+ Sclerotinia fructicola Brown rot Stone fruits Whan J H 1976 field
+ Sclerotinia homeocarpa Dollar spot Grass Cole 1974 field
+ Detweiler et al. 1983
+ Wong S P 2003
+ Ostrander et al.2014
+ Sclerotinia sclerotiorum Sclerotiniose Oilseed rape
+ Sclerotium spp. Stem rot Alliacea/Potato/Carrot
+ Septoria apiicola Leaf spot Celery
+ Septoria leucanthemi Leaf spot Chrysanthemum Paulus et al. 1976 field
+ Septoria tritici Leaf spot Cereals Griffin & Fisher laboratory
+ 1985
+ Sphaerotheca fuliginea Powdery Cucurbits Schroeder & field
+ mildew Providenti 1971;
+ Naegler et al. 1977
+ Sphaerotheca humuli Powdery Ornamental flowers Iida 1975 field
+ mildew
+ Sphaerotheca pannosa Powdery Rosa / Peach tree Jarvis & Slingsby field
+ mildew 1975
+
+MAY 2020 19
+
+== page 20 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Sporobolomyces roseus Pink yeast Rosa (mutation) Nachmias & Barash laboratory
+ 1976
+ Stagonospora curtisii Leaf scorch Ornamental flowers / Saniewska 1985 field
+ Narcisssus
+ Talaromyces flavis Fruits Katan et al. 1984 laboratory
+ Tapesia yallundae Eyespot Cereals see field
+ P. herpotrichoides
+ Tapesia acuformis Eyespot Cereals see field
+ P. herpotrichoides
+ Trichoderma harzianum Green mold Soil / Mushrooms Eastburn & Butler field
+ 1986
+
+ Uncinula necator (now Erysiphe Powdery Grapes / Vines Naegler et al. 1977; field
+ necator) mildew Pearson 1980
+ Pearson &
+ Taschenberg 1980
+ Ustilago hordei Barley covered Barley Ben-Yephet Y et al. laboratory
+ smut 1975
+ Venturia inaequalis Scab Pome fruit Kiebacher & field
+ Hoffmann 1976
+ Venturia nashicola Scab Pome fruit Ishii & Yamaguchi field
+ 1981
+ Venturia pirina Scab Pome fruit Shabi & Ben-Yephet field
+ 1976
+ Verticillium albo-atrum Verticillium Pome fruits Ververke 1983 laboratory
+ Verticillium dahlia Verticillium Pome fruit / Solanacea Locke & Thorpe field
+ 1976
+
+MAY 2020 20
+
+== page 21 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ McHugh &
+ Schreiber 1984
+ Verticillium fungicola Verticillium Mushrooms Fletcher & Yarham field
+ 1976;
+ Samuels & Johnston
+ 1980
+ Verticillium malthousei (= V Verticillium Mushrooms Lambert & Wuest field
+ fungicola) 1973
+ Verticillium tricorpus Wilt Tomato
+
+ B2 10 N-phenyl carbamates: β-tubulin assembly in mitosis
+
+ Botrytis cinerea Grey mold Grapevine Elad et al. 1988 cross resistance to
+ phenylcarbamates,
+ Group 10
+ Katan et al. 1989 field
+ Elad et al. 1992 field
+ Corynespora cassiicola Target spot Tomato Date et al. 2004 field
+ Huang DaYe et al.
+ 2013
+ Neurospora crassa Fujimura et al. 1994 resistance
+ mechanism
+ Verticillium fungicola Dry bubble Mushroom Bonnen & Hopkins field isolates
+ 1997
+ Benzamides / thiazole carboxamide; β tubulin assembly in mitosis
+ B3 22
+
+ Phytophthora capsici Stem/Fruit rot Peppers Bi Yang et al. 2014 Laboritory study
+
+ B4 20 Phenylureas: cell division (unknown site)
+
+MAY 2020 21
+
+== page 22 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Rhizoctonia solani Seedling Various vegetables and Chen et al. 1996 laboratory
+ damping-off ornamentals
+
+ B5 43 Benzamides: Delocalisation of spectrin-like proteins
+
+ Pseudoperonospora cubensis Downy mildew Cucurbit Wang WenQiao et laboratory
+ al. 2014
+ B6 47 Cyanoacrylates: Actin/Myosin/Fimbrin/Function
+ Aryl-phenyl-ketones: Actin/Myosin/Fimbrin/Function
+ Blumeria graminis Powdery mildew Wheat Top Agrar, Dec. 2009
+ Felsenstein et al. 2010 Field, Germany
+ (as above)
+ C: RESPIRATION
+ C1 39 Pyrimidineamines / Pyrazole-Met 1 / Quinazoline: Complex 1 NADH Oxido-reductase
+
+ No resistance reported
+
+ C2 7 SDHI fungicides (Succinate dehydrogenase inhibitors) : Complex II succinate-dehydrogenase
+
+ Alternaria alternata Alternaria Pistachio Avenot & field
+ blight Michallides 2007
+ Avenot et al. 2008 resistance
+ mechanism
+ Alternaria solani Early blight Potato Mallik et al. 2014 laboratory
+ Miles et al. 2014 field
+ Aspergillus oryzae Rice (FRAC:) Laboritory
+ Shima, Y. et.al.
+ 2009
+
+MAY 2020 22
+
+== page 23 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Aspergillus nidulans White & mutant study
+ Georgopoulos 1986
+ Blumeriella jaapii Cherry leaf spot Cherry Outwater et al. 2013 Field
+ Botryotinia fuckeliana (Botrytis Grey mould Angelini et al. 2010 Laboratory genetic
+ cinerea) analysis
+ Botrytis cinerea Grey mould Grapevine FRAC 2007 field
+ Strawberry FRAC 2007 field
+ Kiwi fruit Bardas et al.2010 multiple resistance
+ field
+ Apple Yin et al. 2011
+ Botrytis elliptica Grey mould Lilly FRAC 2007 field
+ Coprinus cinereus Ito et al. 2004 mutation study and
+ genetic analysis
+ Corynespora cassiicola Corynespora Cucumber Miyamoto et al. field (greenhouses)
+ leaf spot 2007 molecular
+ Ishii et al. 2007 mechanism
+ full field report
+ Miyamoto et al.
+ 2009 field
+ Miyamoto et al.
+ 2010b
+ Didymella bryoniae Gummy stem Cucurbits FRAC 2007 field
+ blight Stevenson et al.
+ 2008 field
+ Monilinia fructicola Brown rot Peach Chen et al. 2013 field
+ Mycosphaerella graminicola Leaf spot Wheat Skinner et al. 1998 laboratory mutation
+ = Zymoseptoria tritici study
+ Phakopsara pachyrhize Rust Soybean FRAC 2017 field
+
+MAY 2020 23
+
+== page 24 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Podosphaera xanthii Powdery Melon FRAC 2007 field
+ mildew
+ Cucumber Miyamoto et al. field (Japan,
+ 2010a glasshouses)
+ Pyrenophora teres Net Blotch Barley Stammler G. 2014 field
+ Ramularia collo-cygni Leaf Spot Barley FRAC 2017 field
+ Sclerotinia sclerotiorum White Mold OSR FRAC 2014 field
+ Stemphylium vesicarium Leaf Blight Asparagus FRAC 2014 field
+ Ustilago maydis Smut Maize Keon et al. 1991 laboratory mutation
+ study
+ Ustilago nuda Loose smut Barley Leroux & Berthier field
+ 1988
+ Venturia inaequalis Scab Apple FRAC 2014 field
+
+ C3 11 QoI fungicides (Quinone outside Inhib.): Complex III cytochrome bc1 (ubiquinol oxidase) at Qo site (cyt b gene)
+
+ Alternaria alternata Alternaria late Pistachio Ma et al. 2003 field / laboratory
+ blight Avenot & field
+ Michallides 2007
+ Alternaria alternata Alternaria Apple Ishii 2008 field
+ blotch
+ Alternaria alternata Alternaria Citrus Mondal et al. 2009 field
+ brown spot
+ Alternaria alternata Leaf spot Potato FRAC 2011 field, G143A,
+ Europe
+ Tomato FRAC 2016
+ Alternaria arborescens Alternaria late Pistachio Ma et al. 2003 field / laboratory
+ blight
+ Alternaria mali Alternaria Apple Lu et al. 2003 field
+ blotch
+
+MAY 2020 24
+
+== page 25 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ Alternaria solani Leaf spot Potato Pasche et al.2002, field
+ 2004,
+ Pasche et al. 2005 resistance
+ Pasche & mechanism
+ Gudmestad 2008 fitness of F129L
+ Alternaria tenuissima Alternaria late Pistachio Ma et al. 2003 field / laboratory
+ blight
+ Ascochyta rabiei Ascochyta Chickpea Wise et al. 2009 field. Northern
+ blight Great Plains /
+ Pacific N West
+ Blumeria graminis, see Erysiphe
+ graminis
+ Botrytis cinerea Grey mold Markoglou et al. mutation study
+ 2006
+ Strawberry FRAC 2007 Field, G143A,
+ Germany
+ Strawberry, citrus Ishii 2008 Field, Japan
+ Kiwi fruit Bardas et al. 2010 Multiple resistance
+
+ Grapes, soft fruit FRAC 2015
+ Cercospora beticola Leaf spot Sugar beet Keshav Burla et al. Field G143A Italy
+ 2012
+ Bolton et al. 2013 Field G143A USA
+ Cercospora kikuchii Leaf blight Soybeans Price, P.P III et.al. Field G143A USA
+ 2015
+ Cercospora sojina Frogeye spot Soybeans FRAC 2011 Field, G143A, USA
+ Colletotrichum graminicola Leaf spot Annual bluegrass / bent grass Avila-Adame et al. field
+ 2003
+
+MAY 2020 25
+
+== page 26 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Colletotrichum gloeosporioides Anthracnose Strawberry Ishii 2008 field
+ Corynespora cassiicola Leaf spot, target Cucumber Ishii 2004 field
+ spot FRAC Brazil field
+ G143A 2012
+ Didymella bryoniae Gummy stem Cucurbits Olaya & Holm 2001 field
+ blight Watermelon Langston 2002 field
+ Stevenson et al. field
+ 2002
+ Didymella rabiei Ascochyta Chickpea Gossen & Anderson field
+ blight 2004
+ Erysiphe graminis tritici Powdery Wheat Heaney et al. 2000 field
+ mildew Sierotzki et al. resistance
+ 2000a mechanism
+ Erysiphe graminis hordei Powdery Barley Heaney et al. 2000 field
+ mildew
+ Erysiphe necator: see also
+ Uncinula necator
+ Fusicladium carpophilum Leaf spot Almond Foerster et al. 2009 California orchards
+ Luo et al. 2013
+ Glomerella cingulata Anthracnose Strawberry Ishii 2004
+ (Colletotrichum
+ gloeosporioides)
+ Magnaporthe oryzae Leaf spot Lolium perenne (perennial Ma & Uddin 2009 Study on 1 field
+ ryegrass) isolate
+ Microdochium nivale Stem / head Wheat Walker et al. 2009 isolates from seed
+ Microdochium majus blight.
+ Microdochium nivale Head blight Wheat FRAC 2011 FRAC Japan report
+
+MAY 2020 26
+
+== page 27 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Microdochium spp. Stem / head CeStempeals FRAC 2008 field, France,
+ blight G143A confirmed
+
+ Monilinia laxa Brown rots Fruit Meissner & Not resistance but
+ M. fructigena Stammler 2010 evidence of an
+ M. fructicola intron
+ Mycosphaerella fijiensis Black Sigatoka Banana Heaney et al. 2000 field
+ Sierotzki et al. resistance
+ 2000b mechanism
+ field
+ Chin et al. 2001
+ Mycosphaerella graminicola Leaf spot Wheat Armand et al. 2003 field
+ See also Septoria tritici Clark 2005 field, review
+ Fraaije et al. 2005 field
+ Gisi et al. 2005 field
+ Mycovellosiella nattrassii Leaf mold Eggplant / aubergine Yano & Kawada field / laboratory
+ 2003 field
+ Ishii 2004
+ Pestalotiopsis longiseta Gray blight Tea Omatsu et al. 2012 field
+ Phaeosphaeria nodorum Leaf blotch Wheat Blixt et al. 2009 field, molecular
+ data
+ Phakopsora pachyrhizi Rust Soybean Klosowski et al. 2015 field
+ Pseudoperonospora cubensis Downy mildew Cucumber Heaney et al. 2000 field
+ Plasmopara viticola Downy mildew Grapevine Heaney et al. 2000 field
+ Gullino et al. 2004 field
+ Sierotzki et al. 2005 review
+ Podosphaera fusca Powdery Cucumber Ishii et al. 2001 Field
+ mildew Fernandez-Ortuno et
+ al. 2006
+
+MAY 2020 27
+
+== page 28 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Fernandez-Ortuno et Resistance
+ al. 2008 mechanism
+ Podosphaera xanthii Powdery Cucurbits McGrath & field trial
+ mildew Shishkoff 2003a, b
+ Pseudocercospora vitis Grapevine leaf Grapevines Kikuhara et al. 2014 Greenhouse/field
+ blight
+ Pseudoperonospora cubensis Downy mildew Cucumber Heaney et al. 2000 field
+ Ishii et al. 2001 field
+ Pyrenophora teres Net blotch Barley FRAC field
+ Semar et al. 2007 molecular analysis
+ (F129L)
+ Pyrenophora tritici-repentis Tan spot Wheat Reimann & Deising field
+ 2005
+ FRAC field
+ Pyricularia grisea Gray leaf spot Perennial ryegrass Vincelli & Dixon field
+ 2002
+ Kim et al. 2003 field / resistance
+ mechanism
+ Pyricularia oryzae Blast Rice FRAC Japan field (G143A)
+ Pythium aphanidermatum Damping off Turf Gisi et al. 2002 laboratory
+ Olaya et al. 2003 field / resistance
+ mechanism
+ Ramularia colli-cygni Necrotic leaf Barley FRAC 2006 field
+ spot
+ Rhizoctonia solani Rhizoctonia Potato Djebali et al. 2014 field, F129L
+ Rhizoctonia solani Sheath spot Rice FRAC 2011 field, F129L, USA
+ Rhynchosporium secalis Scald, leaf Barley FRAC 2008 field, single isolate,
+ blotch Picardie
+
+MAY 2020 28
+
+== page 29 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Saccharomyces cerevisiae Di Rago et al. 1989 resistance
+ mechanism
+ Septoria nodorum, see
+ Sphaeosphaeria nodorum
+ Septoria tritici Leaf spot Wheat Fraaije & Lucas field
+ See also Mycosphaerella 2003
+ graminicola and Zymoseptoria
+ tritici
+ Sphaerotheca aphanis var. Powdery Strawberry Ishii 2008 field
+ aphanis mildew
+ Sphaerotheca fuligenea Powdery Cucumber Heaney et al. 2000 field
+ mildew Ishii et al. 2001 field
+ Stemphylium vesicarium Brown spot Pears FRAC 2006 field
+ Alberoni et al. as above, field
+ 2010a
+ Stemphylium vesicarium Purple spot / Asparagus FRAC 2006 field
+ sand blast
+ Uncinula necator (see also Powdery Grapevine Wilcox et al. 2003 field
+ Erysiphe necator) mildew
+ Ustilago maydis Smut Maize Ziogas et al. 2002 laboratory mutants
+ Venturia inaequalis Scab Apple Zheng et al. 2000 laboratory mutants
+ field trial
+ Farber et al. 2002 field
+ Steinfeld et al. 2002 field
+ Dux et al. 2005
+ Zymoseptoria tritici Septoria blotch Wheat Hayes et al. 2013 field
+
+ C4 21 QiI fungicides (Quinone Inside Inhibitors): Complex III: cytochrome bc1 (ubiqinone reductase) at Qi site
+
+MAY 2020 29
+
+== page 30 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Phytophthora capsici Stem / fruit rot General Kousik & Keinath Not specified
+ 2008
+ Saccharomyces cerevisiae Di Rago & Colson the basis of
+ 1988 resistance
+
+ C5 29 Uncouplers of Oxidative Phosphorylation
+
+ Botrytis cinerea Grey mold Adzuki bean Tamura 2000 field (fluazinam)
+
+ C6 30 Organo Tin Compounds: Inhibitors of oxidative phosphorylation, ATP synthase
+
+ Cercospora beticola Leaf spot Sugar beet Giannopolitis 1978,
+ Giannopolitis &
+ Chrysayi-
+ Tokousbalides M
+ 1980
+
+ C7 38 Thiophene carboxamides: ATP Transport (proposed)
+
+ Gaeumannomyces graminis Take-all Wheat Joseph-Horne et al. field
+ 2000
+ Russell et al. 2001 field / laboratory
+ Freeman et al. 2005 field
+ C8 45 QoSi fungicides (Quinone outside inhibitor, stigmatellin binding type: Complex III: cytochrome bc1 (ubiquinone
+ reductase) at Qo site, stigmatellin binding sub site.
+ No resistance reported
+
+ D AMINO ACIDS AND PROTEIN SYNTHESIS
+
+ D1 9 AP fungicides (Anilinopyrimidines) Methionine biosynthesis (proposed) (cgs gene)
+
+ Aspergillus flavus Aspergillus Groundnuts Liu Ye et al. 2014 laboritory
+
+MAY 2020 30
+
+== page 31 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Botrytis cinerea (Botryotinia Grey mold Grapevine Forster & Staub field experiments
+ fuckeliana) 1996 field
+ Chapeland et al. field
+ 1999 field experiments
+ Sergeeva et al. 2002
+ Baroffio et al. 2003
+ Strawberries FRAC 2014
+ Vegetables (tomato, peas, FRAC 2015
+ beans)
+ Botrytis cinerea Grey mould Lisianthus Elad et al. 2008 field
+ Penicillium expansum Blue mould Apple Li & Xiao 2008 Mutation study
+ Apple (stored prod.) Xiao et al. 2011 Samples from
+ stores
+ Yan et al. 2014 Stored fruit
+ Venturia inaequalis Scab Apples FRAC 2014
+
+ D2 23 Enopyranuronic acid antibiotic. Protein synthesis (ribosome termination step)
+
+ Streptomyces lividans Nomura et al. 1991 laboratory
+ Pyricularia oryzae Rice blast Rice Sakurai & Naito laboratory cross
+ 1976 resistance study
+
+ D3 24 Hexopyranosyl antibiotic. Protein synthesis (ribosome initiation step)
+
+ Acidovorax avenae Rice diseases Rice Yoshii Atsushi et al. Mutation studies?
+ 2014
+ Bacillus subtilis Not specified Tominaga & Mutation
+ Kobayashi 1978
+ Pyricularia oryzae Rice blast Finger millet Taga et al. 1979 field isolates
+ Pyricularia oryzae Rice blast Rice Ito & Yamaguchi field
+ 1977 field
+
+MAY 2020 31
+
+== page 32 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Sakurai et al. 1977 laboratory cross
+ Sakurai & Naito resistance study
+ 1976
+
+ D4 25 Glucopyranosyl antibiotic. Protein synthesis (ribosome initiation step)
+
+ Erwinia amylovora Fire blight Pear Moller et al. 1972 field surveys
+ Pear Schroth et al. 1979
+ Various Basim et al. 2001
+ Pear, apple, quince Manulis et al. 2003
+ Apple Pang ZhiLi et al.
+ 2013
+ Erwinia caratovora Bacterial stalk Maize Chakravarti & In-vitro
+ rot Anilkumar 1969.
+ Pseudomonas cichorii Lettuce Matsuzaki et al. Field
+ 1981
+ Pseudomonas lapsa Bacterial stalk Maize Chakravarti & In-vitro
+ rot Anilkumar 1969.
+ Pseudomonas syringae pv. Blossom blast, Pear Spotts & Cervantes Field
+ syringae canker 1995
+ Pseudomonas syringae pv. Bacterial speck Tomato Silva & Lopes 1995 Field
+ tomato
+ Pseudomonas viridiflava Lettuce Matsuzaki et al. Field
+ 1981
+ Xanthomonas campestris pv. Pepper and tomato Minsavage et al.
+ vesicatoria 1990
+
+ D5 41 Tetracycline antibiotic. Protein synthesis (ribosome elongation step)
+ Erwinia amylovora Fire blight Apple, pear Lacy et al. 1984 field strain
+ selection
+
+MAY 2020 32
+
+== page 33 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Basim et al. 2001 field
+ Pseudomonas syringae pv. Bacterial speck Tomato Silva & Lopes 1995 Field
+ tomato
+ Pseudomonas syringae pv. Blossom blast, Pear Spotts & Cervantes Field
+ syringae canker 1995
+ Xanthomonas arboricola Bacterial spot Stone fruit Bardsley & Jimenez- Field
+ Gasco 2013
+ E: SIGNAL TRANSDUCTION
+
+ E1 13 AZN: Aza-naphthalenes. Signal transduction (mechanism unknown)
+ Blumeria graminis f.sp. tritici Powdery Wheat Genet & Jaworska Baseline, cross
+ Erysiphe necator mildew Grapevine 2009 resistance studies
+ Erysiphe graminis f. sp. hordei Powdery Barley Hollomon et al. Mutation
+ mildew 1997
+
+ E2 12 PP fungicides (Phenylpyrroles). MAP / Histidine-kinase in osmotic signal transduction (os-2, HOG1)
+ Alternaria brassicicola Leaf spot Brassicas Avenot et al. 2005 field / laboratory
+ resistance
+ mechanism
+ Aspergillus parasiticus Artificial media Markoglou et al. mutation study
+ 2008
+ Botryotinia fuckeliana Grey mold Grapevine Faretra & Pallastro mutation
+ 1993
+
+MAY 2020 33
+
+== page 34 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Botrytis cinerea Grey Mold Blackberry/Strawberry Li Xingpeng et al. Mutation studies?
+ 2014
+ Fusarium spp. Seed piece Potato Peters et al. 2008 Not specified
+ decay
+ Penicillium digitatum Green mould Not specified Kanetis et al. 2008 Isolates from
+ packing houses but
+ no crop losses
+ Penicillium expansum Blue mould Apple Li & Xiao 2008 Mutation study
+ Sclerotinia sclerotiorum Stem rot Rapeseed Duan YaBing et al. Methodology/Mutat
+ 2014 ion studies
+
+ E3 2 Dicarboximides. MAP / Histidine-kinase in osmotic signal transduction (os-1, Daf1)
+
+ Alternaria alternata Leaf spot Passion fruit Hutton D G laboratory / field
+ Alternaria spp. alternata, late blight Pistachio Ma & Michailides field / induced
+ tenuissima, arborescens group 2004
+
+ Alternaria brassicicola Leaf spot Brassicas Avenot et al. 2005 field / laboratory
+ resistance
+ mechanism
+ Alternaria daucii Leaf spot / Carrot Strandberg 1984 laboratory
+ blight Fancelli & Kimati
+ 1991
+ Botryosphaeria dothidea Panicle / shoot Pistachio Ma et al. 2001 laboratory / field
+ blight
+ Botrytis cinerea Grey mold Cucumber Steekelenburg 1987 field
+ Botrytis cinerea Grey mold Grapevine Holz 1979 field
+ Leroux et al. 1982
+
+MAY 2020 34
+
+== page 35 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Botrytis cinerea Grey mold Strawberry Davis & Dennis field
+ 1979
+ Botrytis cinerea Grey mould Lisianthus Elad et al. 2008 field
+ Botrytis elliptica Grey mold Bulbs Hsiang & Chastener field
+ 1990
+ Botrytis squamosa Leaf blight Onion Tremblay et al. 2003 laboratory
+ Botrytis tulipae Tulip fire Tulip Chastagner & Riley field
+ 1987
+ Didymella bryoniae Grey mold Cucumber Steekelenburg 1987 field
+ Microdochium nivale Snow mold Grass / golf course Pennucci et al. 1990 field
+ Monilinia fructicola Brown rot / Stone fruit Penrose et al. 1985 field
+ twig/ blossom Elmer & Gaunt 1994
+ blight
+ Monilinia laxa Brown rot Apple Katan & Shabi 1981 laboratory
+ Neurospora crassa Grindle 1984 laboratory mutation
+ Pyrenopeziza brassicae Light leaf spot Oilseed rape / brassicas Ilott & Ingram 1987 laboratory selection
+ / mutation
+ Sclerotinia homeocarpa Dollar spot Agrostis palustris (bent Detweiler et al. 1983 field
+ grass)
+ Sclerotinia minor Basal rot Lettuce Hubbard et al. 1997 field
+ Sclerotinia minor Sclerotinia Peanut Brenneman et al. laboratory
+ blight 1987 field
+ Smith et al. 1995
+ Sclerotinia sclerotiorum Sclerotinia Oilseed rape & soybeans Zhou Feng et al. Field (low
+ 2014 frequency)
+ Stemphylium vesicarium Brown spot Pear Alberoni et al. 2005 field
+ Alberoni et al. Resistance
+ 2010b mechanism
+ Trichoderma aureoviride Yin Ting et al. 2013 Laboritory
+
+MAY 2020 35
+
+== page 36 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Ustilago maydis Smut Maize Orth et al. 1994 laboratory mutation
+ F LIPID SYNTHESES OR TRANSPORT / MEMBRANE INTEGRITY OR FUNCTION
+
+ F1 Reclassified into E3
+
+ F2 6 Phosphoro-thiolates and dithiolanes. Phospholipid biosynthesis, methyltransferase
+ Bipolaris oryzae Rice blast Rice Annamalai & mutagenisis and
+ Lalithakumari 1992 field
+ Magnaporthe oryzae Rice blast Rice Hu et al. 2014 Resistance
+ mechanisms
+ Pyricularia oryzae Rice blast Rice Uesugi 1981 mutation and field
+
+ AH fungicides (Aromatic Hydrocarbons, chlorophenyls, nitroanilines; and heteroaromatics). Cell peroxidation
+ F3 14
+ (proposed)
+
+ Botrytis cinerea Grey mold Glasshouse vegetables Esuruoso & Wood laboratory / field
+ 1971 cross resistance
+ Hartill et al. 1983 studies with
+ dicarboximides,
+ Group 2
+ Phytophthora drechsleti - - Zhu Zhi-feng et al. Laboratory UV
+ 2006 mutation,
+ etridiazole
+ Rhizoctonia solani - - Anilkumar & PCNB in-vitro
+ Pandourange Gowda adaptation
+ 1981
+ Van Bruggen & Tolclofos-methyl,
+ Arneson 1984 in-vitro adaptation
+
+MAY 2020 36
+
+== page 37 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Sclerotium rolfsii Southern blight Peanut Shim et al. 1998 field
+ / stem rot
+
+ F4 28 Carbamates. Cell membrane permeability, fatty acids (proposed)
+
+ Pythium spp. (propamocarb) Damping off Not specific but tested on Moorman et al. Glasshouse isolates
+ P. aphanidermatum geranium seedlings 2002, Moorman and
+ P cylindrosporium Kim 2004
+ P. dissotocum
+ P heterothalicum group F
+ P. irregulare
+ P. splendens
+ P. ultimum
+ F6 formerly Bacillus amyloliquefaciens strains (FRAC Code 44);
+ reclassified to BM02 in 2020
+ F7 46 Plant extract. Cell membrane disruption (proposed)
+ No resistance reported
+ F8 48 Polyene. Ergosterol binding
+ No resistance reported
+ F9 49 OSBPI (oxysterol binding protein homologue inhibition). Lipid homeostasis and transfer/storage.
+ No resistance reported
+
+ G: STEROL BIOSYNTHESIS IN MEMBRANES
+ G1 3 DMI Fungicides (DeMethylation Inhibitors) SBI Class I. C14-demethylase in sterol biosynthesis (erg11 / cyp 51)
+
+ IMPORTANT NOTE: The DMI group includes several areas of chemistry (See FRAC Code List) and many molecules. Individual molecules
+ can differ widely in their activity spectrum. Cases are known where resistance to one molecule does not always lead to resistance to another
+ molecule. Reasons for this phenomenon are not always clear but appear to be linked to differences in the intrinsic levels of activity between
+ molecules. If in any doubt assume that cross resistance can happen.
+
+MAY 2020 37
+
+== page 38 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ Aspergillus nidulans - - De Waard & van genetic study
+ Nistelrooy 1979
+ Blumeriella jaapii Leaf spot Cherry Proffer et al. 2006 field
+ Botryosphaeria dothidea Fan Kun et al. 2013 Laboritory
+ Botrytis cinerea Grey mold Vegetables Elad 1992 field
+ Various Stehmann & De laboratory
+ Waard 1996 investigation of
+ lack of intrinsic
+ activity
+ Calonectria pauciramosa Nurseries Guarnaccia et al. Field
+ 2014
+ Calonectria polizzii Nurseries Guarnaccia et al. Field
+ 2014
+ Cercospora beticola Leaf spot Sugar beet Henry & Trivellas Laboratory mutants
+ 1989 Field isolates
+ Karaoglanidis et al.
+ 2000 Field
+ Budakov et al. 2014
+ Cladosporium caryigenum Scab Pecan Reynolds et al. 1997 cross resistance,
+ laboratory
+ Colletotrichum gloeosporioides Anthracnose Mango Gutierrez-Alonso et postharvest /
+ al. 2003 laboratory
+ Erysiphe graminis f.sp. hordei Powdery Barley Fletcher & Wolfe field
+ mildew 1981
+ Erysiphe graminis f.sp. tritici Powdery Wheat De Waard et al. field
+ mildew 1986
+ Fusarium asiaticum Fusarium head Wheat Yin et al. 2009 Lab study on
+ Fusarium graminearum blight isolates from China
+
+MAY 2020 38
+
+== page 39 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Fusarium graminearum Head blight Wheat Spolti et al. 2014 Field
+ Fusarium fujikuroi - - Zhao Zhi-hua et al. Laboratory
+ 2007 mutation
+ (prochloraz)
+ Fusarium monilifore Bakanae Rice Yanh HongFu et al. Field
+ 2013
+ Fusarium solani. See Nectria Cucurbits Foot rot Kalamarakis et al. genetic study
+ haematococca var. cucurbiae 1991
+ Fusarium verticillioides Fusarium Corn Fan et al. 2014 Laboritory
+ Microdochium (Fusarium) - - Cristani & Gambogi Laboratory
+ nivale 1993
+ Monilinia fructicola Twig blight, Stone fruit Nuninger-Ney et al. Laboratory
+ brown rot 1989 Field
+ Elmer et al. 1992
+ Chen et al. 2013 Field
+ Mycosphaerella fijiensis Sigatoka Banana Anonymous 1992
+ Mycosphaerella graminicola Leaf spot Wheat Metcalfe et al. 2000 field experiments
+ Mavroedi & Shaw field experiments
+ 2005
+ HGCA 2005 field
+ Cools et al. 2005 laboratory
+ Mycovellosiella nattrassii Leaf mold Eggplant Yamaguchi et al. field
+ 2000
+ Nectria haematococca var. Cucurbits Foot rot Kalamarakis et al. laboratory genetics
+ cucurbiae 1991
+ Penicillium digitatum Citrus Green mold Eckert 1987 Laboratory
+ selection
+ Wang Jinlong et al. Storage
+ 2014
+
+MAY 2020 39
+
+== page 40 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Penicillium italicum - Blue mold De Waard et al. laboratory
+ 1982
+ Phakopsora pachyrhizi Rust Soybeans Schmitz et al. 2014 Field
+ Pseudocercosporella Eyespot Wheat Leroux & field
+ herpotrichoides Lente or R type Marchegay 1991
+ Puccinia horiana White rust Chrysanthemum Cevat 1992 field
+ Cook 2001 field
+ Puccinia striiformis Yellow / stripe Wheat Bayles et al. 2000 sensitivity shift
+ rust Napier et al. 2000 laboratory
+ Pyrenopeziza brassicae Light leaf spot Oilseed Rape Carter et al.2014 Field
+ Pyrenophora teres Net blotch Barley Sheridan et al. 1985 field
+ Pyrenophora tritici-repentis Tan spot Wheat Reimann & Deising field
+ 2005
+ Rhizoctonia solani Rhizoctonia Rice Manish Agrawal et Field
+ leafspot al. 2013
+ Rhynchosporium secalis Leaf blotch, Barley Hunter et al. 1986 Glasshouse
+ scald Kendall & field
+ Hollomon 1990 Field isolates
+ Kendall et al. 1993 field
+ Cooke et al. 2004
+ Sclerotinia homoeocarpa - - Vargas et al. 1992 Laboratory
+ Dollar spot Turfgrass Ma & Tredway 2013 Field
+ Septoria tritici See
+ Mycosphaerella
+ graminicola
+ Sphaerotheca fuligenea Powdery Cucumber Schepers 1983, field
+ mildew 1985a, 1985b
+ Sphaerotheca mors-uvae Powdery Blackcurrant Goszczynski et al. field
+ mildew 1988
+
+MAY 2020 40
+
+== page 41 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Sphaerotheca pannosa Powdery Nectarine Reuveni 2001 field
+ mildew
+ Trichoderma koningii - - Figueras-Roca et al. Laboratory
+ 1996
+ Uncinula necator Powdery Grapevine Steva et al. 1990 field
+ mildew Reidi & Steinkellner field
+ 1996
+ Miller & Gubler field
+ 2003
+ Ustilago avenae Loose smut Oats Hippe & Koller laboratory
+ 1986
+ Ustilago maydis Smut / blister Maize Walsh & Sisler 1981 laboratory
+ smut
+ Venturia inaequalis Scab Apple Stanis & Jones 1985; field
+ Köller et al. 1991 laboratory
+ Venturia nashicola Japanese pear Pear Tomita & Ishii 1998 field
+ scab
+
+ G2 5 Amines (Morpholines) SBI Class II. Δ14 reductase and Δ8 – Δ7 isomerase in sterol biosynthesis (erg24 / erg2)
+
+ Erysiphe graminis tritici Powdery Wheat Napier et al. 2000 sensitivity shift
+ mildew
+ Erysiphe graminis hordei Powdery Barley Napier et al. 2000 sensitivity shift
+ mildew
+ Nectria haematococca Lasseron-De laboratory mutants
+ Felandre et al. 1999
+ Ustilago maydis Smut Maize Markoglou & Ziogas laboratory mutants
+ 1999, 2000, 2001
+
+ G3 17 KRI fungicides (KetoReductase Inhibitors), (SBI class III). 3-keto reductase C4-demethylation (erg27)
+
+MAY 2020 41
+
+== page 42 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Botrytis cinerea (Botryotinia Grey mold Grapevine Baroffio et al. 2003 field experiments
+ fuckeliana) Ziogas et al. 2003 mutants
+ Saito et al. 2011 field (New York)
+ Botrytis cinerea Grey mould Lisianthus Elad et al. 2008 field (low
+ frequency)
+ Raspberries FRAC 2014
+ Strawberries FRAC 2015
+ Monilinia laxa Brown rot Apple / stone fruit Malandrakis et al. Field
+ 2013
+
+ G4 18 SBI Class IV. Squalene epoxidase in sterol biosynthesis (erg1)
+
+ No resistance reported
+
+ H: CELL WALL BIOSYNTHESIS
+
+ H4 19 Polyoxins. Chitin synthase
+
+ Cochliobolus heterostrophus Gafur et al. 1998 laboratory mutation
+ Alternaria alternata Black leaf spot Pear Gasonshi &
+ Takanashi
+
+ Alternaria kikuchiana Alternaria leaf Apple, pear Hori et al. 1976 laboratory study on
+ blotch resistance
+ mechanism
+ Alternaria mali Black leaf spot Apple Hwang & Yun 1986 field isolates
+ Alternaria solani Not specified Maria & Sullia 1986 laboratory
+ adaptation study
+
+MAY 2020 42
+
+== page 43 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Sclerotium rolfsii Not specified Maria & Sullia 1986 laboratory
+ adaptation study
+ H5 40 CAA fungicides (Carboxylic acid amides). Cellulose synthase
+ Phytophthora capsici Stem and fruit Peppers Young et al. 2001 laboratory selection
+ rot cross resistance
+ Young et al. 2005 study
+ field
+ Lu et al. 2010 Laboritory
+ Pang ZhiLi et al.
+ 2013
+ Phytophthora infestans Late blight Potato Dereviagina et al. unstable field
+ 1999 isolates
+ Stein & Kirk 2003 mutation
+ Yuan et al. 2006 mutation
+ Phytophthora melonis Foot rot Cucumber/cucurbits Lei Chen et al. 2012 mutation
+ Phytophthora parasitica Black shank Tobacco Chabane et al. 1993 mutation
+ Plasmopara viticola Downy mildew Vines Gisi et al. 2007 inheritance of
+ resistance
+ Blum et al. 2010 resistance
+ mechanism
+ Pseudoperonospora cubensis Downy mildew Cucurbits Blum et al. 2011 resistance
+ mechanism
+ I: MELANIN SYNTHESIS IN CELL WALL
+
+ I1 16.1 MBI-R (Melanin biosynthesis Inhibitors: Reductase). Reductase in melanin biosynthesis
+
+ Magnaporthe grisea / Rice blast Rice Zhang et al. 2006 UV light generated
+ Pyricularia oryzae mutants
+
+MAY 2020 43
+
+== page 44 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ I2 16.2 MBI-D (Melanin biosynthesis Inhibitors: Dehydratase). Dehydratase in melanin biosynthesis
+
+ Magnaporthe grisea / Rice blast Rice Yamaguchi et Field
+ Pyricularia oryzae al.2002 Sawada et field
+ al. 2004 resistance
+ Takagaki et al. 2004 mechanism
+ field
+ Yamada et al. 2004
+ I3 16.3 MBI-P (Melanin biosynthesis Inhibitors: Polyketide synthase). Polyketide synthase in melanin biosynthesis
+ No resistance reported
+ P: HOST PLANT DEFENCE INDUCTION
+
+ P1 P01 Benzo-thiadiazole (BTH). Salicylate related
+
+ No resistance recorded
+
+ P2 P02 Benzisothiazole. Salicylate related
+
+ No resistance recorded
+
+ P3 P03 Thiadiazole-carboxamide. Salicylate related
+
+ No resistance recorded
+
+MAY 2020 44
+
+== page 45 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ P4 P04 Natural compound. Polysaccharide elicitors.
+
+ No resistance recorded
+
+ P5 P05 Plant extract. Anthraquinone elicitors.
+
+ No resistance recorded
+
+ P6 P06 Microbial. Microbial elicitors.
+
+ No resistance recorded
+
+ P7 P07 (33) Phosphonates. Phosphonates
+
+ Bremia lactucae Downy mildew lettuce Brown et al. 2004 field
+ Phytophthora citrophthora Collar rot / foot Angeles Diaz Borras in -vitro
+ rots & Vila Aguila 1988
+ Plasmopara viticola Downy mildew Grape vine Khilare et al. 2003 field
+ Pythium aphanidermatum Not specified Sanders et al. 1990 in-vitro mutation
+ U: UNKNOWN MODE OF ACTION
+ (U numbers not appearing in the list derived from reclassified fungicides)
+ U 27 Cyanoacetamide oximes. Unknown.
+ Plasmopara viticola Downy mildew Grapevine Gullino et al. 1997 field
+
+MAY 2020 45
+
+== page 46 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+
+ U 34 Phthalamic acids. Unknown.
+
+ No resistance recorded
+
+ U 35 Benzotriazines. Unknown.
+
+ No resistance recorded
+
+ U 36 Benzene-sulfonamides. Unknown.
+
+ No resistance recorded
+
+ U 37 Pyradazinones. Unknown.
+
+ No resistance recorded
+ U U06 Phenyl-acetamide. Unknown.
+ Sphaerotheca cucurbitae Powdery Cucumber Hosokawa et al. glasshouses, Japan
+ mildew 2006
+ U U12 Guanidines. Cell membrane disruption (proposed)
+ No resistance recorded
+ U U13 Thiazolidine. Unknown
+ No resistance recorded
+ U U14 Pyrimidinone-hydrazones. Unknown
+ No resistance recorded
+ U U16 4-quinolyl-acetate. Complex III: cytochrome bc1, unknown binding site (proposed)
+ No resistance recorded
+ U U17 Tetrazolyloxime. Unknown.
+ No resistance recorded
+ U U18 Glycopyranosyl antibiotic. Unknown (inhibition of trehalase)
+ Coprinus cinereus Shim et al. 1994
+
+MAY 2020 46
+
+== page 47 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ NC: NOT CLASSIFIED
+
+ NC NC Diverse. Unknown
+
+ Botryotinia fuckeliana Resistant to
+ Bacillus subtilis Li & Leifert 1994 Lab study
+ strain CL27
+
+ M: CHEMICALS WITH MULTI-SITE ACTIVITY
+
+ M M01 Inorganics, (electrophiles). Coppers
+
+ Pseudomonas species: Not specified, laboratory Goto et al. 1994 in-vitro tests
+ P. cepacia isolates
+ P. gladioli
+ P. syringae pv. actinidiae
+ Agrobacterium species:
+ A. radiobacter
+ A. tumefaciens
+ Xanthomonas axonopodis pv. Citrus canker Grapefruit Canteros 2002 Field
+ citri
+
+ M M02 Inorganics, (electrophiles). Sulfur
+
+ No resistance recorded
+
+ M M03 Dithiocarbamates and relatives (electrophiles)
+ Botrytis cinerea Grey mold Not specified Barak & Edgington laboratory study
+ 1984
+
+MAY 2020 47
+
+== page 48 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ Helminthosporium halodes Leaf spot Sugar cane Reddy & Anilkumar laboratory study
+ 1989
+ M M04 Phthalimides (electrophiles)
+ Botrytis cinerea Grey mold Not specified Barak & Edgington laboratory study
+ 1984
+ Botrytis cinerea Grapevine Fourie & Holz 2001 laboratory
+ Botrytis cinerea Grey mold Glasshouse cucumber Malathrakis 1989 glasshouse
+ M M05 Chloronitriles (phthalonitriles), unspecified mechanism
+ Botrytis cinerea Grey mold Not specified Barak & Edgington laboratory study
+ 1984
+ Botrytis cinerea Grey mold Glasshouse cucumber Malathrakis 1989
+ M M06 Sulphamides, (electrophiles)
+ Botrytis cinerea Grey mold Glasshouse cucumber Malathrakis 1989
+ M M07 Bis-guanidines, (membrane disruptors, detergents)
+ Venturia inaequalis Scab Apple Szkolnik & Dodine
+ Gilpatrick 1969,
+ 1971
+ Hypomyces - - Kappas & Dodine, induced
+ Georgopoulos resistance
+ Penicillium digitatum Green mold Citrus Wild 1983
+ Penicillium italicum Blue mold Lemon Hartill et al. 1983 in-vitro
+ M M08 Triazines (unspecified mechanism)
+ No resistance recorded
+ M M09 Quinones (anthraquinones), (electrophiles)
+ No resistance recorded
+ M M10 Quinoxalines (electrophiles)
+ No resistance recorded
+
+MAY 2020 48
+
+== page 49 ==
+MOA FRAC Pathogen Common name Crop Reference Remarks
+ Code Group
+ Code
+ M M11 Maleimide (electrophiles)
+ No resistance recorded
+ M M12 Thiocarbamate (electrophiles). Multi-site contact activity.
+ No resistance recorded
+ BM: BIOLOGICALS WITH MULTIPLE MODES OF ACTION
+ BM BM01 Plant extracts. Multiple effects on cell wall, on membrane transporters, chelating effects/ affects fungal spores and germ
+ tubes, induced plant defence
+ No resistance recorded
+ BM BM02 Microbial:(living microbes or extract, metabolites). Multiple effects described (examples, not all apply to all biological groups):
+ competition, mycoparasitism, antibiosis, /membrane disruption by fungicidal lipopeptides, lytic enzymes,induced plant defence
+ No resistance recorded
+
+MAY 2020 49
+
+== page 50 ==
+References
+
+A
+Alberoni G, Cavallini D, Collina M, Brunelli A (2010a) Characterisation of the first Stemphylium vesicarium isolates resistant to strobilurins in
+ Italian pear orchards. European Journal of Plant Pathology 126 453-457
+Alberoni G, Collina M, Lanan C, Leroux P, Brunelli A (2010b). Field strains of Stemphylium vesicarium with a resistance to dicarboximide
+ fungicides correlated with changes in a two-component histidine kinase. European Journal of Plant Pathology 128, 171-184
+Angeles Diaz Borras M, Vila Aguilar R (1988). In-vitro resistance of Phytophthora citrophthora to metalaxyl and fosetyl-Al.
+Anonymous (1992). Sterol biosynthesis inhibitors – risk of resistance and recommended antiresistance strategies. Recommendations of the
+ FRAC-DMI Working Group for 1992. Gesunde Pflanzen 44, 361 – 365
+Abelentsev V I, Golyshin N M (1973). Adaptatsiya nekotorykh fitopatogennykh gribov k benomilu. Kimila v Sel’skom Khoz 11, 432-436
+Abelentsev V I, Savchenko V I (1980). Resistance of the causative agent of powdery mildew of cucumbers to benzimidazole fungicides.
+ Khimiya v Sel’skrom Khozyaistve 18, 31 - 33
+Alberoni G, Collina M, Pancaldi D, Brunelli A (2005). Resistance to dicarboximide fungicides in Stemphylium vesicarium of Italian pear
+ orchards. European Journal of Plant Pathology 113, 211-219
+Albourie J-M, Tourville J, Tourviellie De Labrouhe D (1998). Resistance to metalaxyl in isolates of the sunflower pathogen Plasmopara
+ halstedii. European Journal of Plant Pathology 194, 235 – 242
+Amand O, Calay F, Coquillart L, Legat T, Bodson B, Moreau J-M, Maraite H (2003). First detection of resistance to QoI fungicides in
+ Mycosphaerella graminicola on winter wheat in Belgium. Communications in Agricultural and Applied Biological Sciences 68, 519-531
+Angelini R M C, Habib W, Rotolo C, Pollastro S, Faretra F (2010). Selection, characterisation and genetic analysis of laboratory mutants of
+ Botryotinia fuckeliana (Botrytis cinerea) resistant to the fungicide Boscalid. European Journal of Plant Pathology 128, 185-199
+Anilkumar T B, Pandourange Gowda K T (1981). Growth and stability of penta chloronitro benzene resistant isolate of Rhizoctonia solani.
+ Zentralblatt fuer Bakteriologie Parasitenkunde Infektionskrankheiten und Hygiene Zweite Naturwissenschaftliche Abteilung Mikrobiologie
+ der Landwirtschaft der TEchnologie und des Umweltschutzes 136, 502-504
+Annamalai P, Lalithakumari D (1987). Cross resistance in edifenphos resistant mutant of Dreschlera oryzae. Indian Phytopathology 40, 296
+Annamalai P, Lalithakumari D (1992). Development of resistance in Bipolaris oryzae against edifenphos. Mycological Research 96, 454-460
+Avenot H, Simoneau P, Iacomi-Vasilescu B, Bataille-Simoneau N (2005). Characterisation of mutations in the two component histidine kinase
+ gene AbNIK1 from Alternaria brassicicola that confer high dicarboximide and phenylpyrrole resistance. Current Genetics 47, 234-243
+Avenot H F, Michallides T J (2007). Resistance to pyraclostrobin, boscalid and Pristine (pyraclostrobin plus boscalid) in Alternaria alternate
+ isolates from California. Phytopathology 97, (7, Suppl. S) S5 Jul 2007.
+Avenot H F, SellamA, Karaoglanidis G, Michailides T J (2008). Characterization of mutations in the iron-sulphur subunit of succinate
+dehydrogenase correlating with boscalid resistance in Alternaria alternata from California pistachio. Phytopatholgy 98, 736-742
+
+ MAY 2020 50
+
+== page 51 ==
+Avila-Adame C, Olaya G, Koller, W (2003). Characterisation of Colletotrichum graminicola isolates resistant to strobilurin related QoI
+ fungicides. Plant Disease 87, 1426-1432
+
+B
+Bal E, Gilles G, Creemers P, Vandergeten-Bollen J (1987). Mededelingen van de Faculteit Landbouwwetenschappen Universiteit Gent 52, 881 –
+ 894
+Barak E, Edgington L V (1984). Cross resistance of Botrytis cinerea to captan, thiram, chlorothalonil and related fungicides. Canadian Journal
+ of Plant Pathology 6, 318-320
+Bardas G A, Veloukas T, Koutita O, Karaoglanidis G S (2010). Multiple resistance of Botrytis cinerea from kiwi fruit to SDHIs, QoIs and
+ fungicides of other chemical groups. Pest Management Science 66, 967-973
+Bardsley, S. J.; Jimenez-Gasco, M. D (2013). Oxytetracycline resistance in Xanthomonas arboricola pv. pruni (causal agent of bacterial spot of
+ stone fruit). Phytopathology 103, No. 6, Suppl. 2, pp. 11.
+Baroffio C A, Siegfried W, Hilber U W (2003). Long-term monitoring for resistance of Botryotinia fuckeliana to anilinopyrimidine,
+ phenylpyrrole and hydroxyanilide fungicides in Switzerland. Plant Disease 87, 662-666
+Basim H, Ozturk S B, Unlu A, Yegen O, Zeller W (2001). Evaluation of Erwinia amylovora strains in Turkey for resistance to streptomycin,
+ oxytetracycline and copper. Phytopathology 91, S6
+Bastels-Schooley J, MacNeil B H (1971). A comparison of the mode of action of three benzimidazoles. Phytopathology 61, 816-819
+Bayles R A, Stigwood P L, Clarkson J D S (2000). Shifts in sensitivity of Puccinia striiformis to DMI fungicides in the UK. Acta
+ Phytopathologica et Entomologica Hungarica 35, 381 - 382
+Ben-Yephet Y, Henis Y, Dinoor A (1975). Inheritance of tolerance to carboxin and benomyl in Ustilago hordei. Phytopathology 65, 563 – 567
+Berger R D (1973). Disease progress of Cercospora apii resistant to benomyl. Plant Disease Reporter 57, 837 - 840
+Bhat R G, McBlain B A, Schmitthenner A F (1993). The inheritance of resistance to metalaxyl and to fluorophenylalanine in mating of
+ homothallic Phytophthora sojae. Mycological Research 97, 865 – 870
+Bi Yang; Chen Lei; Cai Meng; Pang Zhili; Liu Xili; Zhu Shusheng (2014). Two non-target recessive genes confer resistance to the anti-
+ oomycete microtubule inhibitor zoxamide in Phytophthora capsici. PloS ONE, 9, No. 2, pp. e89336. Electronic Publication Date: 20 Feb
+ 2014. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089336
+Bielenin A (1986). Resistance to benzimidazole fungicides in Pezicula spp. Ochr. Rosl. 30, 16-17
+Blixt E, Djurle A, Yuen J, Olson Å (2009). Fungicide sensitivity in Swedish isolates of Phaeosphaeria nodorum. Plant Pathology 58, 655-664
+Blum M, Waldner M, Gisi U (2010). A single point mutation in the novel PvCesA3 gene confers resistance to the carboxylic acid amide
+ fungicide mandipropamid in Plasmopara viticola. Fungal Genetics and Biology. 47, 499-510
+Blum M, Waldner M, Olaya G, Cohen Y, Gisi U, Sierotzki H (2011). Resistance mechanism to carboxylic acid amide fungicides in the cucurbit
+ downy mildew pathogen Pseudoperonospora cubensis. Pest Management Science, 67, 1211-1214
+
+ MAY 2020 51
+
+== page 52 ==
+Bollen G J, Scholten G (1971). Acquired resistance to benomyl and some other systemic fungicides in a strain of Botrytis cinerea in cyclamen.
+ Netherlands Journal of Plant Pathology 77, 83 – 90
+Bonnen A M, Hopkins C (1997). Fungicide resistance and population variation in Verticillium fungicola, a pathogen of the button mushroom,
+ Agaricus bisporus. Mycological Research 101, 89-96
+Bosshard E, Schuepp H (1983). Variability of selected strains of Plasmopara viticola with respect to their metalaxyl sensitivity under field
+ conditions. Zeitschrift fuer Pflanzenkrankheiten und Pflanzenschutz 90, 449 – 459
+Brasier C M, Gibbs J N (1975) Methyl benzimidazole-2-yl carbamate tolerance in aggressive and nonaggressive isolates of Ceratocystis ulmi.
+ Annals of Applied Biology 80, 231 – 236
+Brenneman T B, Phipps P M, Stipes R J (1987). Sclerotinia blight of peanut relationship between in vitro resistance and field efficacy of
+ dicarboximide fungicides. Phytopathology 77, 1028-1032
+Brown S, Koike S T, Ochoa O E, Laemmien F, Michelmore R W (2004). Insensitivity to the fungicide fosetyl-aluminum in California isolates of
+ the lettuce downy mildew pathogen Bremia lactucae. Plant Disease 88, 502-508
+Bruck R, Gooding G V Jr, Main C E (1981). Evidence for resistance to metalaxyl in isolates of Peronospora tabacina. Phytopathology 71, 558
+Bruck R, Gooding G V Jr, Main C E (1982). Evidence for resistance to metalaxyl in isolates of Peronospora hyoscyami. Plant Disease 66, 44 –
+ 45
+Budakov, Dragana; Nagl, Nevena; Stojsin, Vera; Bagi, Ferenc; Danojevic, Dario; Neher, Oliver T.; Taski-Ajdukovic, Ksenija (2014). Sensitivity
+ of Cercospora beticola isolates from Serbia to carbendazim and flutriafol. Crop Protection, 66, 120-126.
+
+C
+Canteros B (2002). Control of citrus canker caused by strains of Xanthomonas axonopodis pv. citri susceptible and resistant to copper.
+ Phytopathology 92, S116 (meeting abstract)
+Carter, H. E.; Fraaije, B. A.; West, J. S; Kelly, S. L; Mehl, A.; Shaw, M. W.; Cools, H. J. (2014). Alterations in the predicted regulatory and
+ coding regions of the sterol 14-demethylase gene (CYP51) confer decreased azole sensitivity in the oilseed rape pathogen Pyrenopeziza
+ brassicae. Molecular Plant Pathology, 15, Number 5, pp. 513-522
+Cevat H (1992). Japanse roest terug van nooit weggeweest. nu maatregelen nemen om aantasting in najaar te voorkomen. Vakblad voor de
+ Bloemisterij 29, 32 – 33
+Chabane K, Leroux P, Bompeix G (1993). Selection and characterisation of Phytophthora parasitica mutants with ultraviolet induced resistance
+ to dimethomorph or metalaxyl. Pesticide Science 39, 325-329
+Chakravarti B P, Anilkumar T B (1969). Hindustan Antibiotics Bulletin 12, 73-74
+Chandler W A, Daniell J W, Littrell R H (1978). Control of peach diseases in annorchard having benomyl tolerant Cladosporium carpophilum.
+ Plant Disease Reporter 62, 783 – 786
+Chapeland F, Fritz R, Lanen C, Gredt M, Leroux P (1999). Inheritance and mechanisms of resistance to anilinopyrimidine fungicides in Botrytis
+ cinerea (Botryotinia fuckeliana). Pesticide Biochemistry and Physiology 64, 85-100
+
+ MAY 2020 52
+
+== page 53 ==
+Chastagner G A, Riley K (1987). Occurrence and control of benzimidazole and dicarboximide resistant Botrytis spp. on bulb crops in Western
+ Washington and Oregon USA. Phytopathology 77, 1237
+Chen, F.; Liu, X.; Chen, S.; Schnabel, E.; Schnabel, G. (2013). Characterization of Monilinia fructicola strains resistant to both propiconazole
+ and boscalid. Plant Disease (2013), 97, Number 5, pp. 645-651
+Chen Y R, Huang J W, Chen L C (1996). In vitro inspection of pencycuron fungicide: Resistant Rhizoctonia solani Ag-4 and its interfering
+ factors. Plant Protection Bulletin (Taichung) 38, 313-328
+Chen Yu, Zhou Ming-Guo (2009). Characterization of Fusarium graminearum isolates resistant to both carbendazim and a new fungicide
+ JS399-19. Phytopathology 99 441
+Chin K M, Wirz M, Laird D (2001). Sensitivity of Mycosphaerella fijiensis from banana to trifloxystrobin. Plant Disease 85, 1264-1270
+Clark E M, Backman P A, Rodriguez-Kabana R (1974). Cercospora arachidicola and Cercosporidium personatum tolerance to benomyl and
+ related fungicides in Alabama peanut fields. Phytopathology 64, 1476 – 1477
+Clark M R M (1985). Barley leaf stripe mercury resistance. In: British Crop Protection Council Monograph No. 31. Fungicides for Crop
+ Protection: 100 Years of Progress, Vol 2, Bordeaux Mixture Centenary Meeting. BCPC Publications, Croydon, England. pp. 351-354
+Clark W (2005). QoI resistance in Mycosphaerella graminicola in the UK: implications for future use of QoI fungicides. Proceedings of the
+ BCPC International Congress, Crop Science & Technology 283-290
+Cohen, Y.; Vaknin, M.; Ben-Naim, Y.; Rubin, A. E.; Galperin, M; Silverman, D.; Bitton, S.; Adler, U. (2013). First report of the occurrence and
+ resistance to mefenoxam of Peronospora belbahrii, causal agent of downy mildew of basil (Ocimum basilicum) in Israel. Plant Disease, 97,
+ Number 5, 692 p.
+Cole H, Warren C G, Sanders P L (1974). Fungicide tolerance – a rapidly emerging problem in turfgrass disease control. Proceedings
+ International Turfgrass Research Conference. 2D, 344-349
+Cook R T A, Pereira J L (1976). Strains of Colletotrichum coffeanum the causal agent of coffee berry disease tolerant to benzimidazole
+ compounds in Kenya. Annals of Applied Biology 83, 365 – 379
+Cooke L, Locke T, Lockley K D, Phillips A N, Sadiq M D S, Coll R, Black L, Taggart P J, Mercer P C (2004). The effect of fungicide
+ programmes based on epoxyconazole on the control and DMI sensitivity of Rhynchosporium secalis in winter barley. Crop Protection 23,
+ 393-406.
+Cools H J, Fraaje B A, Lucas J A (2005). Molecular mechanisms correlated with changes in triazole sensitivity in isolates of Mycosphaerella
+ graminicola. Proceedings of the BCPC International Congress, Crop Science & Technology 2005, 267-274
+Cristani C, Gambogi P (1993). Laboratory isolation of Microdochium (Fusarium) nivale mutants showing reduced sensitivity to sterol
+ biosynthesis inhibitors. Rivista di Patalogia Vegetale 3, 49 - 57
+Crute I R, Norwood J M, Gordon P L (1987). The occurrence, characteristics and distribution in the United Kingdom of resistance to
+ phenylamide fungicides in Bremia lactucae (lettuce downy mildew). Plant Pathology 36, 297 - 315
+Crute I, Harrison J M (1988). Studies on the inheritance of resistance to metalaxyl in Bremia lactucae and on the stability and fitness of field
+ isolates. Plant Pathology 37, 231 – 250
+
+ MAY 2020 53
+
+== page 54 ==
+Cui, Linkai; Li, Jinggan; Lu, Jing; Yin, Weixiao; Wang, Yuanchao. (2013). Study on resistance risk of Phytophthora sojae to metalaxyl. Nanjing
+ Nongye Daxue Xuebao, 36 (1), 47-51.
+
+D
+Darvas J M, Becker O (1984). Failure to control Phytophthora cinnamomi and Pythium splendens with metalaxyl after its prolonged use. Citrus
+ and Subtropical Fruit Journal 603, 9 – 11.
+Date H, Kataoka E, Tanina K, Sasaki S, Inoue K, Nasu H, Kasuyama S (2004). Sensitivity of Corynespora cassicola, causal agent of
+ Corynespora target spot of tomato, to thiophanate methyl and diethofencarb. Japanese Journal of Phytopathology 70, 7-9
+Davey J F, Gregory N F, Mulrooney R P, Evans T A, Carroll RB (2008). First report of mefenoxam resistant isolates of Phytophthora capsici
+ from lima bean pods in the Mid-Atlantic region. Plant Disease 92, 656
+Davidse L C (1981). Resistance to acylalanine fungicides in Phytophthora megasperma f. sp. medicaginis. The Netherlands Journal of Plant
+ Pathology 87, 11-24
+Davidse L C, looijeu D, Turkenstein L J, Van Der Wal D (1981). Occurence of metalaxyl resistant strains of potato blight in Dutch potato fields.
+ The Netherlands Journal of Plant Pathology 87, 65 - 68
+Davidse L C, Danial D L, Van Westen C J (1983). Resistance to metalaxyl in Phytophthora infestans in the Netherlands. The Netherlands
+ Journal of Plant Pathology 89, 1 – 20
+Davis R P, Dennis C (1979). Use of dicarboximide fungicides on strawberries and potential problems of resistance in Botrytis cinerea.
+ Proceedings of the British Crop Protection Conference, Pests & Diseases 193 – 201
+De Waard M A, Van Nistelrooy J G M (1979). Mechanisms of resistance to fenarimol in Aspergillus nidulans. Pesticide Biochemistry and
+ Physiology 10, 219 – 229
+De Waard M A, Groeneweg H, Van Nistelrooy J G M (1982). Laboratory resistance to fungicides which inhibit ergosterol biosynthesis in
+ Penicillium italicum. Netherlands Journal of Plant Pathology 88, 99 – 112
+De Waard M A, Kipp E M C, Horn N M, Van Nistelrooy J G M (1986). Variation in sensitivity to fungicides which inhibit ergosterol
+ biosynthesis in wheat powdery mildew. Netherlands Journal of Plant Pathology 92, 21 – 32
+Dekker J (1972) In: Marsh R W, Systemic Fungicides. John Wiley & Son, New York. pp 156-174
+Derevyagiana M K, Matskavichus G, D’Yakov Yu T (1995). Changes of resistance to dimethomorph of Phytophthora infestans (Mont.) D By.
+ isolates during cloning. Mikologiya i Fitopatologiya 29, 44-47
+Dereviagina M K, Elanski S N, Diakov Yu T (1999). Resistance of Phytophthora infestans to the dimethomorph fungicide. Mikologiya i
+ Fitopatologiya 33, 208-213
+Detweiler A R, Yargas J M Jr., Danneberger T K (1983). Resistance of Sclerotinia homoeocarpa to iprodione and benomyl. Plant Disease 67,
+ 627 – 630
+Di Rago J P, Colson A-M (1988). Molecular basis for resistance to antimycin and diuron Q-cycle inhibitors acting at the Q-I site in the
+ mitochondrial ubiquinol-cytochrome C reductase in Saccharomyces cerevisiae. Journal of Biological Chemistry 263, 12564-12570
+
+ MAY 2020 54
+
+== page 55 ==
+Di Rago J-P, Coppee J-Y, Colson A-M (1989). Molecular basis for resistance to myxothiazol mucidin strobilurin A and stigmatellin cytochrome
+ B inhibitors acting at the center of the mitochondrial ubiquinol cytochrome C reductase in Saccharomyces cereviaiae. Journal of Biological
+ Chemistry 264, 14543-14548
+Djebali, N.; Elkahoui, S.; Taamalli, W.; Hessini, K.; Tarhouni, B.; Mrabet, M (2014). Tunisian Rhizoctonia solani AG3 strains affect potato
+ shoot macronutrients content, infect faba bean plants and show in vitro resistance to azoxystrobin. Australasian Plant Pathology, 43, Number
+ 3, 347-358.
+Duan YaBing; Ge ChangYan; Zhou MingGuo; Duan, Y. B.; Ge, C. Y.; Zhou, M. G (2014). Molecular and biochemical characterization of
+ Sclerotinia sclerotiorum laboratory mutants resistant to dicarboximide and phenylpyrrole fungicides. Journal of Pest Science 87, Number 1,
+ 221-230.
+Duineveld Th L J, Beijersbergen J C M (1975). On the resistance to benomyl of fungi isolated from bulbs and corms. Acta Horticulturae
+ (Wageningen) 47, 143-148
+Dux H, Sierotzki H, Meier-Runge F, Gisi U (2005). Sensitivity of Venturia inaequalis populations to anilinopyrimidine, DMI and QoI
+ fungicides. In: Modern Fungicides and Antifungal Compounds IV. Eds. H-W Dehne, U Gisi, K-H Kuck, P E Russell, H Lyr. BCPC, Alton,
+ UK pp. 45-54
+
+E
+Eastburn D M, Butler E E (1986). The occurrence of benomyl resistant isolates of Trichoderma harzianum in Costa Rican soils. Phytopathology
+ 76, 1066 (abstract)
+Eckert J W (1987). Penicillium digitatum biotypes with reduced sensitivity to imazalil. Phytopathology 77, 1728
+Elmer P A G, Gaunt R E (1994). The biological characteristics of dicarboximide resistant isolates of Monilinia fructicola from New Zealand
+ stone fruit orchards. Plant Pathology 43, 130 – 137.
+Ehrenhardt H, Eichhorn K W, Thate R (1973). Zur Frage der Resistenzbildung von Botrytis cinerea gegenuber systemischen Fungiziden.
+ Nachrichtenblatt des Deutschen Pflanzenschutzdienstes (Braunschueig) 25, 49 – 50
+Elad Y (1992). Reduced sensitivity of Botrytis cinerea to two sterol, biosynthesis inhibiting inhibiting fungicides: fenetrazole and fenethanil.
+ Plant Pathology 41, 47 – 54
+Elad Y, Yunis H, Katan T (1992). Multiple fungicide resistance to benzimidazoles dicarboximides and diethofencarb in field isolates of Botrytis
+ cinerea in Israel. Plant Pathology 41, 41-46
+Elad Y, Shpialter L, Korolev N, Mamiev M, Rav David D, Dori I, Ganot L, Shmuel D, Matan E, Messika Y. (2008) Integrated chemical and
+ cultural control for grey mould (Botrytis cinerea) management in Lisianthus. In: Modern Fungicides and Antifungal Compounds IV.
+ Proceedings of the 15th International Reinhardsbrunn Symposium. Eds. Dehne H-W, Gisi U, Kuck K-h, Russell P E, Lyr H. (in press)
+Elmer P A G, Braithwaite M, Saville D J (1992). Changes in triforine sensitivity in populations of Monilinia fructicola from Hawkes Bay
+ orchards. Proceedings of the 45th. New Zealand Plant Protection Conference 45, 138 – 140
+
+ MAY 2020 55
+
+== page 56 ==
+Esuruoso O F, Wood R K S (1971). The resistance of spores of resistant strains of Botrytis cinerea to quintozene tecnazene and dicloran. Annals
+ of Applied Biology 68, 271-279
+
+F
+Falloon R E, Follas G B, Butler R C, Goulder D S (2000). Resistance in Peronospora viciae to phenylamide fungicides: reduced efficacy of seed
+ treatments of pea (Pisum sativum) and assessment of alternatives. Crop Protection 19, 313 – 325
+Fan, J.; Chen, F.; Diao, Y.; Cools, H. J.; Kelly, S. L.; Liu, X. (2014). The Y123H substitution perturbs FvCYP51B function and confers
+ prochloraz resistance in laboratory mutants of Fusarium verticillioides. Plant Pathology 63, Number 4, 952-960.
+Fan Kun; Qu JianLu; Li LinGuang; Wang Tao; Qin Xu; Li XiaoJun. (2013). Study on baseline-sensitivity of Botryosphaeria dothidea to
+ tebuconazole and the biological characteristics of tebuconazole-resistant mutants. Journal of Fruit Science, 30, Number 4, 650-656.
+Fancelli M I, Kimati H (1991). Occurrence of iprodione resistant strains of Alternaria dauci. Summa Phytopathologica 17, 135-146
+Farber R B K, Chin K M, Leadbitter N (2002). Sensitivity of Venturia inaequalis to trifloxystrobin. Pest Management Science 58, 261-267
+Faretra F, Pollastro S (1993). Isolation, characterisation and genetic analysis of laboratory mutants of Botryotinia fuckeliana resistant to the
+ phenylpyrrole fungicide CGA-173506. Mycological Research 97, 620-624
+Felsenstein F, Semar M, Stammler G (2010). Sensitivity of wheat powdery mildew (Blumeria graminis f. sp tritici) towards metrafenone.
+ Gesunde Pflanzen 62, 29-33
+Fernandez-Ortuno D, Perez-Garcia A, Lopez-Ruiz F, Romero D, de Vicente A, Tores J A (2006). Occurrence and distribution of resistance to
+ QoI fungicides in populations of Podosphaera fusca in south central Spain. European Journal of Plant Pathology 115, 215 – 222
+Fernandez-Ortuno D, Tores J A, de Vincente A, Perez-Garcia A (2008). Field resistance to QoI fungicides in Podosphaera fusca is not
+ supported by typical mutations in the mitochondrial cytochrome b gene. Pest Management Science 64, 694-702
+Ferrin D M, Kabashima J N (1991). In-vitro insensitivity to metalaxyl of isolates of Phytophthora citricola and Phytophthora parasitica from
+ ornamental hosts in Southern California USA. Plant Disease 75, 1041 – 1044
+Figueras-Roca M, Cristani C, Vannacci G (1996). Sensitivity of Trichoderma isolates and selected resistant mutants to DMI fungicides. Crop
+ Protection 15, 615 – 620
+Fletcher J T, Yarham D J (1976). The incidence of benomyl tolerance in Verticillium fungicola, Mycogone perniciosa and Hyphomyces rosellus
+ in mushroom crops. Annals of Applied Biology 84, 343 – 354
+Fletcher J S, Wolfe M S (1981) Insensitivity of Erysiphe graminis f. sp. hordei to triadimefon, triadimenol and other fungicides. Proceedngs of
+ the Brighton Crop Protection Conference, Pests & Diseases 633 – 640
+Foerster H, Connell J H, Adaskaveg J E (2009). QoI resistance in Fusicladium carpophilum populations from almond in California.
+ Phytopathology 99 S35
+Forster B, Staub T (1996). Basis for use strategies of anilinopyrimidine and phenylpyrrole fungicides against Botrytis cinerea. Crop Protection
+ 15, 529-537
+
+ MAY 2020 56
+
+== page 57 ==
+Fourie P H, Holz G (2001). Incomplete cross-resistance to folpet and iprodione in Botrytis cinerea from grapevine in South Africa. South
+ African Journal of Enology and Viticulture 22, 3-7
+Fraaije B A, Burnett F J, Clark W S, Motteram J, Lucas J A (2005). Resistance development to QoI inhibitors in populations of Mycosphaerella
+ graminicola in the UK. In: Modern Fungicides and Antifungal Compounds IV. BCPC, Al; ton, UK pp. 63-72
+Fraaije B A, Lucas J A (2003). QoI resistance development in populations of cereal pathogens in the UK. Proceedings of the BCPC
+ International Congress – Crop Science & Technology 689 – 694
+FRAC. Where a reference is given as ‘FRAC’ please refer to the FRAC website: www.frac.info and the appropriate Working Group page. When
+ a date is given, this indicates the first report to the FRAC Working Group
+FRAG UK. Indicates that a verified case was reported to the FRAG UK Committee
+Freeman J, Ward E, Gutteridge R J, Bateman G L (2005). Methods for studying population structure, including sensitivity to the fungicide
+ siltthiofam, of the cereal take-all fungus, Gaeumannomyces graminis var. tritici. Plant Pathology 54, 686-698
+Fujimura M, Kamakura T, Inoue K, Yamaguchi I (1994). Amino acid alterations in the beta-tubulin gene of Neurospora crassa that confer
+ resistance to carbendazim and diethofencarb. Current Genetics 25, 418-422
+
+G
+Gafur A, Tanaka C, Shimizu K, Ouchi S, Tsuda M (1998). Genetic analysis of Cochliobolus heterostrophus polyoxin resistant mutants.
+ Mycoscience 39, 155-159
+Garibaldi A, Migheli Q, Gullino M L (1987). Evaluation of the efficacy of several fungicides against Cryptoclina cyclaminis on Cyclamen.
+ Meded. Fac. Landbouwwet. Rijksuniv. Gent 52, 859-865
+Gasonshi K, Takanashi K (1973). Resistance of pear black spot pathogen to polyoxin. Annals of the Phytopathological Society of Japan 39, 173-
+ 174
+Geary B, Johnson D A, Hamm P B, James S, Rykbost K A (2007). Potato silver scurf affected by tuber seed treatments and locations, and
+ occurrence of fungicide resistant isolates of Helminthosporium solani. Plant Disease 91 315-320
+Genet J L, Jaworska G (2009). Baseline sensitivity to proquinazid in Blumeria graminis f. Sp. Tritici and Erysiphe necator and cross resistance
+ with other fungicides. Pest Management Science 65 878-884
+Georgopoulos S G, Dovas C (1973). A serious outbreak of strains of cercospora beticola resistant to benzimidazole fungicides in northern
+ Greece. Plant Disease Reporter 62, 205 – 208
+Giannopolitis C N (1978). Occurrence of strains of Cercospora beticola resistant to tri-phenyl tin fungicides in Greece. Plant Disease Reporter
+ 62, 205-208
+Giannopolitis C N, Chrysayi-Tokousbalides M (1980). Biology of tri phenyl tin resistant strains of Cercospora beticola from sugar beet. Plant
+ Disease 64, 940 – 942
+Gilmenez V I, Luisi N (1978). Tolerance to benomyl in Phoma tracheiphila. Phytopathogogia Mediterranea 17, 77 (abstract)
+
+ MAY 2020 57
+
+== page 58 ==
+Gisi U, Pavic L, Stanger C, Hugelshofer U, Sierotzki H (2005). Dynamics of Mycosphaerella graminicola populations in response to selection
+ by different fungicides. . In: Modern Fungicides and Antifungal Compounds IV. BCPC, Al; ton, UK pp. 89-102
+Gisi U, Sierotzki H, Cook A, McCaffery A (2002). Mechanisms influencing the evolution of resistance to Qo inhibitor fungicides. Pest
+ Management Science. 58, 859-867
+Gisi U, Waldner M, Kraus N, Dubuis P H, Sierotzki H (2007). Inheritance of resistance to carboxylic acid amide fungicides in Plasmopara
+ viticola. Plant Pathology 56 199-208
+Gossen B D, Anderson K L (2004). First report of resistance to strobilurin fungicides in Didymella rabiei. Canadian Journal of PLant Pathology
+ 26, 411
+Goszczynski W, Cimanowski J, Bachnacki R (1988). First note on the occurrence of a strain of Sphaerotheca mors-uvae Schw. –Berk. with
+ decreased ensitivity to triadimefon. Fruit Science Reports (Skierniewice) 15, 181 – 184
+Goto M, Hikota T, Nakajima M, Takikawa Y, Tsuyumi S (1994). Occurrence and properties of copper resistance in plant pathogenic bacteria.
+ Annals of the Phytopathological Society of Japan 60, 147-153
+Griffee P J (1973). Resistance to benomyl and related fungicides in Colletotrichum musae. Transactions of the British Mycological Society 60,
+ 433 - 439
+Griffin M J, Drummond M, Yarham D J, King J E, Brown M (1982). Benzimidazole resistance in Pseudocercosporella herpotrichoides, the
+ cause of eyespot disease of cereals. International Society for Plant Pathology, Chemical Control Newsletter 1, 7 – 8
+Griffin M, Fisher N (1985). Laboratory studies on benzimidazole resistance in Septoria tritici. uelletin OEPP 15, 505 – 512
+Grindle M (1984). Isolation and characterisation of vinclozolin resistant mutants of Neurospora crassa. Transactions of the British Mycological
+ Society 82, 635-644
+Guarnaccia, Vladimiro; Aielio, Dalia; Polizzi, Giancarlo; Perrone, Giancarlo; Stea, Gaetano; Vitale, Alessandro. (2014). Emergence of
+ prochloraz-resistant populations of Calonectria pauciramosa and Calonectria polizzii in ornamental nurseries of Southern Italy. Plant
+ Disease, 98 (3), 344-350.
+Gullino M L, Mescalchin E, Mezzalama M (1997). Sensitivity to cymoxanil in populations of Plasmopara viticola in northern Italy. Plant
+ Pathology 46, 729-736
+Gullino M L, Gilardi G, Tinivella F, Garibaldi A (2004). Observations on the behaviour of different populations of Plasmopara viticola resistant
+ to QoI fungicides in Italian vineyards. Phytopathologia Mediterranea 43, 341-350
+Gutierrez-Alonso J G, Gutierrez-Alonso O, Nieto-Angel D, Teliz-Ortiz D, Zavaleta-Mejia E, Delgadillo-Sanchez F, Vaquera-Huerta H (2003).
+ Evaluation of resistance to imazalil, prochloraz, and azoxystrobin of Colletotrichum gloeosporioides (penz.) Penz. y Sacc. isolates and
+ control of Mango (Mangifera indica L.) anthracnosis during postharvest. Revista Mexicana de Fitopatologia 21, 379 - 382
+
+H
+Hanson L E, Schwager S J, Loria R (1996). Sensitivity to thiabendazolwe in Fusarium species associated with dry rot in potatoes.
+ Phytopathology 86, 378-384
+
+ MAY 2020 58
+
+== page 59 ==
+Harrison J G (1984). Botrytis cinerea as an important cause of chocolate spot in field beans. Transactions of the British Mycological Society 83,
+ 631-638
+Hartill W F T, Tompkins G R, Kleinshaw P J (1983). Development in New Zealand of resistance to dicarboximide fungicides in Botrytis cinerea
+ to acylalanines in Phytophthora infestans and to guazatine in Penicillium italicum. New Zealand Journal of Agricultural Research 26, 261 –
+ 270
+Hasti A C, Georgopoulos S G (1971). Mutational resistance to fungitoxic benzimidazole derivatives in Aspergillus nidulans. Journal of General
+ Microbiology 65, 371-374
+Hayes, L. E.; Zala, M.; Anderson, N. P.; Sackett, K. E.; Flowers, M.; McDonald, B. A.; Mundt, C. C. (2013). First report of resistance to QoI
+ fungicides in North American populations of Zymoseptoria tritici, causal agent of septoria tritici blotch of wheat. Plant Disease, 97, Number
+ 11, 1511 p.
+Heaney S P, Hall A A, Davies S A, Olaya G (2000). Resistance to fungicides in the QoI-STAR cross resistance group: current perspectives.
+ Proceedings of the BCPC Conference – Pests & Diseases 755 - 762
+Henry M J, Trivellas A E (1989). Laboratory induced fungicide resistance to benzimidazole and azole fungicides in Cercospora beticola.
+ Pesticide Biochemistry and Physiology 35, 89 – 96
+Herbert J A, Grech N M (1985). A strain of Guignardia citricarpa, the citrus black spot pathogen, resistant to benomyl in South Africa. Plant
+ Disease 69, 1007 (abstract)
+HGCA (2005). Wheat Disease Management Guide – 2005 Update. Home Grown Cereals Authority, London UK
+Hill S N, Hausbeck M K (2008). Virulence and fungicide sensitivity of Phytophthora cactorum isolated from American ginseng gardens in
+ Wisconsin and Michigan. Plant Disease 92, 1183-1189
+Hippe S, Koller W (1986). Ultrastructure and sterol composition of laboratory strains of Ustilago avenae resistant to triazole fungicides.
+ Pesticide Biochemistry and Physiology 26, 209-219
+Hollomon D W (1978). Competitive ability and ethirimol sensitivity in strains of barley powdery mildew. Annals of Applied Biology 90, 195-
+ 204
+Hollomon D W, Wheeler I, Dixon K, Longhurst C, Skylakakis G (1997). Defining the resistance risk of the new powdery mildew fungicide
+ quinoxyfen. Pesticide Science 51, 347-351
+Holz B (1979). Űber eine resistenzersheinung von Botrytis cinerea an Reben gegen die neuen Kontaktbotrytizide im Gebeit der Mittelmosel.
+ Weinberg und Keller 26, 18 – 25
+Hori M, Kakiki K, Misato T (1976). Mechanism of polyoxin resistance in Alternaria kikuchiana. Journal of Pesticide Science 1, 31-40
+Hosokawa H., Yamanaka H., Haramoto M, Sano S, Yokota C, Hamamura H. (2006), Occurrence and biological properties of cyflufenamid-
+ resistant Sphaerotheca cucurbitae. Japanese. Journal of Phytopathology 72: 260-261 (Japanese abstr.).
+Hsiang T, Chastagner G A (1990). Parasitic fitness of benzimidazole and dicarboximide resistant isolates of Botrytis cinerea Botrytis elliptica
+ and Botrytis tulipae. Phytopathology 80, 978
+
+ MAY 2020 59
+
+== page 60 ==
+Hu J H, Hong C X, Stomberg E L, Moorman G W (2008). Mefenoxam sensitivity and fitness analysis of Phytophthora nicotianae isolates from
+ nurseries in Virginia USA. Plant Pathology 57, 728-736
+Hu, M. J.; Gao, Z. Y.; Zhang, Z. K.; Yang, F. Z.; Li, M.; Editor(s): Lu, P. (2013). Resistance of Botryodiplodia theobromae to carbendazim and
+ the fungicides screening for mango stem end rot control. Acta Horticulturae, Number 992, 407-414
+Hu, M. J.; Ma, Q. Y.; Li, K. B.; Lin, Y.; Luo, C. X. (2014). Exploring mechanism of resistance to isoprothiolane in Magnaporthe oryzae, the
+ causal agent of rice blast. Journal of Plant Pathology 96, Number 2, 249-259
+Huang DaYe; Shi YanXia; Xie XueWen; Wang WeiPing; Li BaoJu. (2013) Sensitivity of Corynespora cassiicola to carbendazim and
+ diethofencarb. Journal of Pure and Applied Microbiology, 7, Number 2, 891-898
+Hubbard J C, Subbarao, Koike S T (1997). Development and significance of dicarboximide resistance in Sclerotinia minor isolates from
+ commercial lettuce fields in California. Plant Disease 81, 148-153
+Hunter T, Jordan V W, Kendall S J (1986). Fungicide sensitivity changes in Rhynchosporium secalis in glasshouse experiments. Proceedings of
+ the British Crop Protection Conference, Pests & Diseases 523 – 536
+Hutton D G (1988). The appearance of dicarboximide resistance in Alternaria alternata in passionfruit in South-East Queensland Australia.
+ Australasian Plant Pathology 17, 34-36
+Hwang B K, Yun J H (1986). Variability in sensitivity to polyoxin B of isolates of Alternaria mali and decreased fitness of polyoxin resistant
+ isolates. Journal of Phytopathology 115, 305-312
+
+I
+Ieki H (1994). Emergence of benzimidazole resistant strains of Elsinoe fawcetti Jenkins in citrus orchards in Japan. Annals of the
+ Phytopathological Society of Japan 60, 501 – 506
+Iida W (1975). On the tolerance of plant pathogenic fungi and bacteria to fungicides in Japan. Japanese Pesticide Information 23, 13-16
+Ilott T W, Ingram D S, Rawlinson C J (1987). Studies of fungicide resistance in Pyrenopeziza brassicae cause of light leaf spot disease of
+ oilseed rape and other brassicas. Transactions of the British Mycological Society 88, 515-523
+Ishii H (2004). Fungicide resistance: a factor limiting integrated disease control. Proceedings of the 15th. International Plant Protection
+ Congress Ed. Guo Yu-yuan. p. 216
+Ishii H, Yamaguchi A (1981). Resistance of Venturia nashicola to thiophanate-methyl and bonomyl existence of weakly resistant isolates and its
+ practical significance. Annals of the Phytopathological Society of Japan 4, 528 – 533
+Ishii H, Fraaije B A, Sugiyama T, Noguchi K, Nishimura K, Takeda T, Amano T, Hollomon D W (2001). Occurrence and molecular
+ characteristics of strobilurin resistance in cucumber powdery mildew and downy mildew. Phytopathology 91, 1166-1171
+Ishii H, Noguchi K, Tomita Y, Umemoto S, Nishimura K (1999). Occurrence of strobilurin resistance in powdery mildew and downy mildew on
+ cucumbers. . Annals of the Phytopathological Society of Japan 65, 655
+
+ MAY 2020 60
+
+== page 61 ==
+Ishii, H., Fountaine J., Miyamoto, T., Nishimura, K. and Tomita, Y. (2007), Occurrence of a mutation in the succinate dehydrogenase gene
+ found in some isolates of cucumber Corynespora leaf spot fungus resistant to boscalid. Japanese Journal of Phytopathology 74: in press
+ (Japanese abstr.).
+Ishii H (2008). Fungicide research in Japan, an overview. In: Modern Fungicides and Antifungal Compounds IV. Proceedings of the 15th
+ International Reinhardsbrunn Symposium. Eds. Dehne H-W, Gisi U, Kuck K-h, Russell P E, Lyr H. (in press)
+Ito I, Yamaguchi T (1977). Occurrence of kasugamycin resistant rice blast fungus influenced by the application of fungicides. Annals of the
+ Phytopathological Society of Japan43, 301-303
+Ito Y, Maraguchi H, Seshime Y, Oita S, Yanagi S O (2004). Flutolanil and carboxin resistance in Coprinus cinereus conferred by a mutation in
+ the cytochrome b560 subunit of succinate dehydrogenase complex (Complex II). Molecular Genetics and Genomics 272, 328 – 335
+
+J
+Jarvis W R, Hargreaves A J (1973). Tolerance to benomyl in Botrytis cinerea and Penicillium corymbiferum. Plant Pathology 22, 139-141
+Jarvis W R, Slingsby K (1975). Tolerance of Botrytis cinerea and rose powdery mildew to benomyl. Canadian Plant Disease Survey 55, 44
+Jones A L, Ehret G R (1976). Isolation and characterisation of benomyl tolerant strains of Monilinia fructicola. Plant Disease Reporter 60, 765 –
+ 769
+Jones A L, Ehret G R (1981). Resistance of Coccomyces hiemalis to benzimidazole fungicides. Plant Disease 64, 767 – 769
+Jones W B, Thompson S V (1982). The effects of fungicide treatments on yield and quality of tomato plants infected with Leveillula taurica.
+ Phytopathology 72, 970 (abstract)
+Joseph M C, Coffey M D (1984). Development of laboratory resistance to metalaxyl in Phytophthora citricola. Phytopathology 74, 1411 – 1414
+Joseph-Horne T, Hollomon D W, Heppner C (2000). Silthiofam interferes with mitochondrial function in ‘take-all’ disease of wheat.
+ Proceedings of the Brighton Crop Protection Conference – Pests & Diseases 883-888
+Joya C (1982). Identification of sigatoka pathogens and monitoring for benzimidazole resistance. Phytopathology 72, 453
+
+K
+Kalamarakis A E, De Waard M A, Ziogas B N, Georgopoulos S G (1991). Resistance to fenarimol in Nectria haematococca var cucurbitae.
+ Pesticide Biochemistry and Physiology 40, 212 – 220
+Kamble, S. V.; Jogdand, S. K.; Gangawane, L. V. (2013). Effect of passage on the development of benomyl resistance in vitro against Fusarium
+ udum. Science Research Reporter, 3, Number 1, 57-60
+Kanetis L, Forster H, Jones C A, Borkovich K A, Adaskaveg J E (2008). Characterization of genetic and biochemical mechanisms of fudioxonil
+ and pyrimethanil resistance in field isolates of Penicillium digitatum. Phytopathology 98 205-214.
+Kappas A, Georgopoulos S G (1968). Radiation induced resistance to dodine fungicide in Hypomyces. Experietia (Basel) 24, 181 – 182
+
+ MAY 2020 61
+
+== page 62 ==
+Karaoglanidis G S, Ionnidis P M, Thanossoulopoulos CC (2000). Reduced sensitivity of Cercospora beticola isolates to sterol demethylation
+ inhibiting fungicides. Plant Pathology 49, 567 – 572
+Katan T, Shabi E (1981). REsistance to dicarboximide fungicides in laboratory isolates of Monilinia laxa. Phytoparasitica 9, 231-232
+Katan T, Dunn M T, Papavizas G C (1984). Genetics of fungal resistance in Talaromyces flavus. Canadian Journal of Microbiology 30, 1079-
+ 1087
+Katan T, Elad Y, Yunis H (1989). Resistance to diethofencarb NPC in benomyl resistant field isolates of Botrytis cinerea. Plant Pathology 38,
+ 86-92
+Kato T, Suzuki K, Takahashi J, Kamoshita K (1984). Negatively correlated cross resistance between benzimidazole fungicides and methyl N-(3,
+ 5-dichlorophenyl) carbamate. Journal of Pesticide Science 9, 489-495
+Kendall S J, Hollomon D W (1990). DMI resistance and sterol 14-alpha demethylation in Rhychosporium secalis. Proceedings of the British
+ Crop Protection Conference Pests & Diseases 1129-1134
+Kendall S J, Hollomon D W, Cooke L R, Jones D R (1993). Changes in sensitivity to DMI fungicides in Rhynchosporium secalis. Crop
+ Protection 12, 357 – 362
+Keon J P R, White G A, Hargreaves J A (1991). Isolation, characterization and sequence of a gene conferring resistance to the systemic
+ fungicide carboxin from the maize smut pathogen, Ustilago maydis. Current Genetics 19, 475-481
+Khilare V C, Deokate A S, Ganawane L V (2003). Occurrence of aluminium phosethyle (allitte) resistance in Plasmopara viticola causing
+ downy mildew of grapevine in Maharashtra. Journal of Phytological Research 16, 239 – 241
+Kiebacher H, Hoffmann G M (1976). Benzimidazole resistance in Venturia inaequalis. Zeitschrift fuer Pflanzenkrankheiten und Pflanzenschutz
+ 83, 352 – 358
+Kikuhara, K.; Watanabe, H.; Takemoto, H. (2014). Occurrence of QoI-resistant field isolates of Pseudocercospora vitis, the casual agent of
+ grapevine leaf blight, in Fukuoka Prefecture and improvement of a sensitivity assay for QoI fungicides. Japanese Journal of Phytopathology,
+ 80, Number 3, 162-170
+Kim Y-S, Dixon E W, Vincelli P, Farman M L (2003). Field resistance to strobilurin (QoI) fungicides in Pyricularia grisea caused by mutations
+ in the mitochondrial cytochrome b gene. Phytopathology 93, 891-900
+Kleitman F, Shtienberg D, Blachinsky D, Oppenheim D, Zilberstaine M, Dror O, Manulis S (2005). Erwinia amylovora populations resistant to
+ oxolinic acid in Israel: prevalence, persistence and fitness. Plant Pathology 54, 108-115
+Klosowski, A C; De Mio, L L M; Miessner, S; Rodrigues, R; Gerd Stammler, G (2015). Detection of the F129L mutation in the cytochrome b
+gene in Phakopsora pachyrhizi. Pest Management Science, article first published online: 28 SEP 2015:
+http://onlinelibrary.wiley.com/doi/10.1002/ps.4099/abstract
+Köller W, Smith F D, Reynolds K L (1991). Phenotypic instability of flusilazole sensitivity in Venturia inaequalis. Plant Pathology 40, 608 –
+ 611
+Kousik C S, Keinath A P (2008). First report of insensitivity to cyazofamid among isolates of Phytophthora capsici from the southeastern United
+ States. Plant Disease 92, 979
+
+ MAY 2020 62
+
+== page 63 ==
+L
+Lacy G H, Stromberg V K, Cannon N P (1984). Erwinia amylovora mutants and in planta derived trans conjugants resistant to oxytetracycline.
+ Canadian Journal of Plant Pathology 6, 33-39
+Lambert D H, Wuest P J (1973). Tolerance of Verticillium malthousii isolates to benomyl in relation to linear growth, gepgraphical origin, spray
+ volume or zineb tolerance. Phytopathology 63, 203 (abstract).
+Lambert D H, Salas B (1994). Metalaxyl insensitivity of Phytophthora erythroseptica isolates causing pink rot of potato in Maine. Plant Disease
+ 78, 1010
+Lamboy J S, Paxton J D (1992). Metalaxyl sensitivity selection within Phytophthora megasperma fsp. glycinea. Plant Disease 76, 932 – 936
+Langston D (2002). Quadris resistance in Gummy Stem Blight confirmed. Georgia Extension Vegetable News. 2, 1
+Lasseron-De Falandre A, Debieu D, Bach J, Malosse C, Leroux P (1999). Mechanisms of resistance to fenpropimorph and terbinafine, two sterol
+ biosynthesis inhibitors, in Nectria haematococca, a phytopathogenic fungus. Pesticide Biochemistry and Physiology 64, 167-184
+Lei Chen, Shusheng Zhu, Xiaohong Lu, Zhili Pang, Meng Cai, Xili Liu (2012). Assessing the risk that Phytophthora melonis can develop a point
+ mutation (V1109L) in CesA3 conferring resistance to carboxylic acid amide fungicides. Plos One 7 (7), e42069
+Leroux P, Lafon R, Gredt M (1982). Resistance of Botrytis cinerea to benzimidazole and dicarboximide fungicides situation in Alsace Bordeaux
+ and Champagne vineyards France. Bulletin OEPP 12, 137 - 144
+Leroux P, Clerjeau M (1985). Resistance of Botrytis cinerea and Plasmopara viticola to fungicides in French vineyards. Crop Protection 4, 137
+ – 160
+Leroux P, Berthier G (1988). Resistance to carboxin and fenfuram in Ustilago nuda Jens. Rostr. the causal agent of barley loose smut. Crop
+ Protection 7, 16-19
+Leroux P, Marchegay P (1991). Caractérisation des souches de Pseudocercosporella herpotrichoides agent du Piétin-verse des céréales,
+ resistantes au prochloraze, isolées en France sur blé tendre d’hiver. Agrononie 11, 767 – 776
+Li H X, Xiao C L (2008). Characterization of fludioxonil resistant and pyrimethanil resistant phenotypes of Penicillium expansum from apple.
+ Phytopathology 98, 427-435
+Li H, Leifert C (1994). Development of resistance in Botryotinia fuckeliana (de Barry) Whetzel against the biological control agent Bacillus
+ subtilis CL27. Zeitschrift fur Pflanzenkrankheiten und Pflanzenschutz 101, 414-8.
+Li Xingpeng; Fernandez-Ortuno Dolores; Grabke Anja; Schnabel Guido (2014). Resistance to fludioxonil in Botrytis cinerea isolates from
+ blackberry and strawberry. Phytopathology, 104, No. 7, 724-32
+Littrell R H (1974). Tolerance in Cercospora arachidicola to benomyl and related fungicides. Phytopathology 64, 1377 - 1378
+Littrell R H (1977) Population dynamics and control of benomyl tolerant and sensitive pecan scab strains. Proceedings of the American
+ Phytopathological Society 3, 1976
+Liu X, Yin Y N, Wu J B, Jiang J H, Ma Z H (2010). Identification and Characterization of Carbendazim-Resistant Isolates of Gibberella zeae
+ Plant Disease 94, 1137-1142
+
+ MAY 2020 63
+
+== page 64 ==
+Liu Ye; Liu ZunYong; Hamada, M. S.; Yin, Y. N.; Ma, Z. H.; Liu, Y; Liu, Z. Y. (2014). Characterization of laboratory pyrimethanil-resistant
+mutants of Aspergillus flavus from groundnut in China. Crop Protection, 60, 5-8
+Locke T, Thorpe I G (1976). Benomyl tolerance in Verticillium dahliae Kleb. Plant Pathology 25, 59
+Locke T, Scrace J, Peace J M (1997). Resistance of Phytophthora porri to metalaxyl. Pesticide Science 51, 371 – 374
+Lu Y L, Sutton T B, Ypema H (2003). Sensitivity of Alternaria mali from North Carolina apple orchards to pyraclostrobin and boscalid.
+ Phytopathology 93, S54 (Abstract)
+Lu X H, Zhu S S, Bi Y, Liu X L, Hao J J (2010). Baseline sensitivity and resistance risk assessment of Phytophthora capsici to iprovalicarb.
+ Phytopathology, 100, 1162-1168
+Luo, Y.; Hou, L.; Foerster, H.; Adaskaveg, J. E. (2013). QoI resistance in Fusicladium carpophilum populations from almond in California and
+ evaluation of molecular resistance mechanisms. Plant Disease, 97, Number 10, 1322-1330
+Lucas J A, Bower L A, Coffey M D (1990). Fungicide resistance in soil-borne Phytophthora species. EPPO Bulletin 20, 199-206
+
+M
+Ma B, Uddin W (2009). Fitness and competitive ability of an azoxystrobin resistant G143A mutant of Magnaporthe oryzae from perennial
+ ryegrass. Plant Disease 93 1044-1049
+Ma, B. Y.; Tredway, L. P. (2013). Induced overexpression of cytochrome P450 sterol 14-demethylase gene (CYP51) correlates with sensitivity
+ to demethylation inhibitors (DMIs) in Sclerotinia homoeocarpa. Pest Management Science (2013), 69, Number 12, 1369-1378
+Ma, Z, Michailides T J (2004). Characterization of iprodione-resistant Alternaria isolates from pistachio in California. Pesticide Biochemistry
+ and Physiology 80, 75 – 84
+Ma Z, Felts D, Michailides T J (2003). Resistance to azoxystrobin in Alternaria isolates from pistachio in California. Pesticide Biochemistry and
+ Physiology 77, 66 - 74
+Ma Z, Luo Y, Michailides T J (2001). Resistance of Botryosphaeria dothidea from pistachio to iprodione. Plant Disease 85, 183-188
+Magie R O, Wilfret G J (1974). Tolerance of Fusarium oxysporum f sp. gladioli to benzimidazole fungicides. Plant Disease Reporter 58, 256 –
+ 259
+Malandrakis, A.; Koukiasas, N.; Veloukas, T.; Karaoglanidis, G; Markoglou, A. (2013). Baseline sensitivity of Monilinia laxa from Greece to
+ fenhexamid and analysis of fenhexamid-resistant mutants. Crop Protection, 46, 13-17
+Malathrakis N E (1989). Resistance of Botrytis cinerea to dichlofluanid in greenhouse vegetables. Plant Disease 73, 138-141
+Malathrakis N E, Vakalounakis D J (1983). Resistance to benzimidazole fungicides in the gummy stem blight pathogen Didymella bryoniae on
+ cucurbits. Plant Pathology 32, 395 – 400
+Mallik I; Arabiat S; Pasche J S; Bolton M D; Patel J S; Gudmestad N C. (2014). Molecular characterization and detection of mutations
+ associated with resistance to succinate dehydrogenase-inhibiting fungicides in Alternaria solani. Phytopathology, 104, No. 1, 40-9
+Manish Agrawal; Sunder, S.; Agrawal, M. (2013). Variations in sensitivity of Rhizoctonia solani AG-1 IA isolates from rice to carbendazim and
+ hexaconazole. Journal of Mycology and Plant Pathology, 43, Number 3, 394-398
+
+ MAY 2020 64
+
+== page 65 ==
+Manulis S, Kleitman F, Shtienberg D, Shwartz H, Oppenheim D, Zilberstaine M, Shabi E (2003). Changes in the sensitivity of Erwinia
+ amylovora populations to streptomycin and oxolinic acid in Israel. Plant Disease 87, 650-654
+Maria R, Sullia S B (1986). Acquired resistance of Alternaria solani and Sclerotium rolfsii to polyoxin D. Journal of Phytopathology 116, 60-66
+Markoglou A N, Ziogas B N (1999). Genetic control of resistance to fenpropimorph in Ustilago maydis. Plant Pathology 48, 521-530
+Markoglou A N, Ziogas B N (2000). Genetic control of resistance to tridemorph in Ustilago maydis. Phytoparasitica 28, 349-360
+Markoglou A N, Ziogas B N (2001). Genetic control of resistance tothe piperidine fungicide fenpropidin in Ustilago maydis. Journal of
+ Phytopathology 149, 551-559
+Markoglou A N, Malandrakis A A, Vitoratos A G, Ziogas B N (2006). Characterization of laboratory mutants of Botrytis cinerea to QoI
+ fungicides. European Journal of Plant Pathology 115, 149 – 162
+Markoglou A N, Doukas E G, Ziogas B N (2008). Phenylpyrrole resistance and aflatoxin production in Aspergillus parasiticus Speare.
+ International Journal of Food Microbiology 127 268-275
+Martin S B, Lucas L T, Campbell CL (1984). Comparative sensitivity of Rhizoctonia solani and Rhizoctonia like fungi to selected fungicides in-
+ vitro. Phytopathology 74, 778 – 781
+Matsuzaki M, Azegami K, Chata K-I (1981). Streptomycin resistance in pathogenic bacteria isolated from diseased lettuce. Annals of the
+ Phytopathological Society of Japan 47, 297-300
+Mavroedi V I, Shaw M W (2005). Sensitivity distributions and cross resistance patterns of Mycosphaerella graminicola to fluquinconazole,
+ prochloraz and azoxystrobin over a period of 9 years. Crop Protection 24, 259-266
+McKay G J, Egan D, Morris E, Brown A E (1998). Identification of benzimidazole resistance in Cladobotryum dendroides using a PCR-based
+ method. Mycological Research 102, 671 – 676
+McGrath M T, Shishkoff N (2003a). Resistance to strobilurin fungicides in Podosphaera xanthii associated with reduced control of cucurbit
+ powdery mildew in a research field. Phytopathology 93, S59
+McGrath M T, Shishkoff N (2003b). First report of the cucurbit powdery mildew fungus (Podosphaera xanthii) resistant to strobilurin fungicides
+ in the United States. Plant Disease 87, 1007
+McHugh J B, SchreiberJ R (1984). Tolerance of Verticillium dahliae to benzimidazoles. Plant Disease 68, 424 – 427
+Mehrparvar, M.; Goltapeh, E. M.; Safaei, N. (2013). Resistance of Iranian Lecanicillium fungicola to benzimidazole and ergosterol
+ demethylation inhibiting fungicides. Journal of Agricultural Science and Technology, 15, Number 2, 389-395
+Meissner S, Stammler G. (2010). Monilinia laxa, M. fructigena and M. fructicola: Risk estimation of resistance to QoI fungicides and
+ identification of species with cytochrome b gene sequences. Journal of Plant Diseases and Protection. 117, 162-167
+Metcalfe R J, Shaw M W, Russell P E (2000). The effect of dose and mobility on the strength of selection for DMI fungicide resistance in
+ inoculated field experiments. Plant Pathology 49, 546-557
+Meyer E (1976). Resistance development against systemic fungicides benzimidazole derivatives in Colletorichum lindemuthianum. Mitteilungen
+ aus der Biologischen Bundesanstalt fur Land- und Forstwirtschaft (166), 7 – 135
+
+ MAY 2020 65
+
+== page 66 ==
+Miao V, Higgins V J (1986). Detection of induced susceptibility in tomato using mutants of Cladosporium fulvum tolerant to cycloheximide or
+ benomyl. Canadian Journal of Botany 64, 1299-1305
+Miles, T. D.; Miles, L. A.; Fairchild, K. L.; Wharton, P. S. (2014). Screening and characterization of resistance to succinate dehydrogenase
+ inhibitors in Alternaria solani. Plant Pathology, 63 (1), 155-164
+Miller T C, Gubler W D (2003). Uncinula necator retains high resistance levels to triadimefon in a survey of California populations despite
+ product absence for fourteen years. Phytopathology 93, S113
+Minsavage G V, Cantero B I, Stall R E (1990). Plasmid mediated resistance to streptomycin in Xanthomonas campestris pv. vesicatoria.
+ Phytopathology 80, 719-723
+Miyamoto T., Ishii H., Seko T., Tomita Y., Kobori S. Ogawara T. (2007). Occurrence of boscalid-resistant isolates of cucumber Corynespora
+ leaf spot fungus (C. cassiicola). Japanese Journal of Phytopathology 74: in press (Japanese abstr.).
+Miyamoto T, Ishii H, Seko T, Kobori S, Tomita Y. (2009). Occurrence of Corynespora cassiicola isolates resistant to boscalid on cucumber in
+ Ibaraki prefecture, Japan. Plant Pathology 58, 1144-1151
+Miyamoto T, Ishii H,Tomita Y (2010a). Occurrence of boscalid resistance in cucumber powdery mildew in Japan and molecular characterization
+ of the iron-sulfur protein of succinate dehydrogenase of the causal fungus. Journal of General Plant Pathology 76, 261-267
+Miyamoto T, Ishii H, Stammler G, Koch A, Ogawara T, Tomita Y, Fountaine J M, Ushio S, Seko T, Kobori S. (2010b). Distribution and
+ molecular characterisation of Corynespora cassiicola isolates resistant to boscalid. Plant Pathology 59, 873-881
+Molinero V, Leroux P, Tivoli B, Champion R, Said J (1993). Resistance to benzimidazole fungicides in pathogens of Ascochta diseases of peas.
+ Seed Science and Technology 21, 531 – 535
+Moller W J, Beutel J A, Reil W O, Zoller B G (1972). Fire blight resistance to streptomycin in California. Phytopathology 62, 779
+Mondal S N, da Silva A G, Dewdney M M (2009). Resistance to strobilurin fungicides in a population of Alternaria alternata causing
+ Alternaria brown spot of citrus. APS Meeting, S88
+Moorman G W, Arora N, Kim S H (2002). Propamocarb resistance in species of Pythium. Phytopathology 92, S58 (meeting abstract)
+Moorman G W, Kang S, Geiser D M, Kim S H (2002). Identification and characterisation of Pythium species associated with greenhouse floral
+ crops in Pennsylvania. Plant Disease 86, 1227 – 1231
+Moorman G W, Kim S H (2004). Species of Pythium from greenhouses in Pennsylvania exhibit resistance to propamocarb and mefenoxam.
+ Plant Disease 88, 630-632
+Muirhead T F (1974). Resistance to benzimidazole fungicides in blue mold of citrus in Queensland. Australian Journal of Experimental
+ Agriculture and Animal Husbandry 14, 698 – 701
+Munro J M, Dolan A, Williamson B (1988). Cane spot (Elsinoe veneta) in red raspberry: infection periods and fungicidal control. Plant
+ Pathology 37, 390-396
+
+N
+
+ MAY 2020 66
+
+== page 67 ==
+Nachmias A, Barash I (1976). Decreased permeability as a mechanism of resistance to methylbenzimidazol-2-yl carbamate in Sporobolomyces
+ roseus. Journal of General Microbiology 94, 167 – 172
+Naegler M, Diaconu V, Alexandria A A (1977). The resistance of powdery mildew vine Uncinula necatorand powdery mildew cucumbers
+ Sphaerotheca fuliginea to benzimidazole systemic fungicides. Analele Institutului de Cercetari Pentru Protectia Plantelor 12, 345 – 352
+Napier B A S, Bayles R A, Stigwood P L (2000). Sensitivity of powdery mildew and yellow rust to DMI, morpholine and strobilurin fungicides
+ in England and Scotland. Proceedings of the BCPC Conference Pests & Diseases, 427-434
+Noble M, Maggarvie Q D, Hams A F, Leaf L L (1966). Resistance to mercury of Pyrenophora avenae in Scottish seed oats. Plant Pathology 15,
+ 23-28
+Nomura H, Paik S-Y, Izuhara M, Sugiyama M (1991). Resistant mechanisms to blasticidin S in Streptomyces lividans. Korean Biochemical
+ Journal 24, 327-330
+Nuninger-Ney C, Schwinn F J, Staub T (1989). In vitro selection of sterol biosynthesis inhibitor (SBI) resistant mutants in Monilinia fructicola
+ (Wint.) Honey. Netherlands Journal of Plant Pathology 95, 137 – 150
+
+O
+O’Brien R G, Vawdrey L L, Glass R J (1988). Fungicide resistance in cucurbit powdery mildew Sphaerotheca fuliginea and its effect on field
+ control. Australian Jounal of Experimental Agriculture 28, 417-424
+Ogawa K (1988). Damage by Bakanae disease and its chemical control. Japanese Pesticide Information 52, 13-15
+Ogawa J M, Manji B T, Bose E A (1981). Detection of benomyl resistant Monilinia laxa on apricots. Phytopathology 71, 893
+Olaya G, Cleere S, Stanger C, Burbidge J, Hall A, Windass J (2003). A novel potential target site QoI fungicide resistance mechanism in
+ Pythium aphanidermatum. Phytopathology 93, S67
+Olaya G, Holm A (2001). Sensitivity of Didymella bryoniae isolates to azoxystrobin. Phytopathology 91, S67-S68
+Omatsu N, Tomihama T, Nonaka Y (2012). Incidence of strobilurin and benzimidazole resistant strains of Pestalotiopsis longiseta, causal agent
+ of gray blight, and practical control in tea field of Kagoshima Prefecture. Japanese Journal of Phytopathology, 78, 3-9
+Orth A B, Sfarra A, Pell E J, Tien M (1994). Characterization and genetic analysis of laboratory mutants of Ustilago maydis resistant to
+ dicarboximide and aromatic hydrocarbon fungicides. Phytopathology 84, 1210-1214
+Ostrander, J. C.; Todd, R. B.; Kennelly, M. M (2014). Resistance of Kansas Sclerotinia homoeocarpa isolates to thiophanate-methyl and
+ determination of associated β-tubulin mutation. Plant Health Progress, 15, 23-27
+Outwater, C. A.; Sundin, G. W.; Proffer, T. J (2013). Detection of boscalid resistance and the H272R mutation in the SdhB gene of Blumeriella
+ jaapii. Phytopathology, 103, No. 6, Suppl. 2, 191
+
+ MAY 2020 67
+
+== page 68 ==
+P
+Pang ZhiLi; Shao JingPeng; Chen Lei; Lu XiaoHong; Hu Jian; Qin ZhaoHai; Liu Xili; (2013). Resistance to the novel fungicide pyrimorph in
+ Phytophthora capsici: risk assessment and detection of point mutations in CesA3 that confer resistance. PLoS ONE 8, Number 2, e56513 p
+Pasche J S & Gudmestad N C (2008). Prevalence, competitive fitness and impact of the F129L mutation in Alternaria solani from the United
+ States. Crop Protection 27, 427-435
+Pasche J S, Piche L M, Gudmestad N C (2005). Effect of the F129L mutation in Alternaria solani on fungicides affecting mitochondrial
+ respiration. Plant Disease 89, 269-278
+Pasche J S, Wharam C M, Gudmestad N C (2004). Shift in sensitivity of Alternaria solani to QoI fungicides. Plant Disease 88, 181 – 187
+Pasche J S, Wharam C M, Gudmestad N C (2002). Shift in sensitivity of Alternaria solani (potato early blight) to strobilurin fungicides.
+ Proceedings of the BCPC Conference Pests & Diseases 841-846
+Paulus A O, Nelson J, Besemer S (1976). Resistance of Septoria leucanthemi to benzimidazole fungicides. Plant Disease Reporter 60, 695 - 697
+Pearson R C (1980). Occurrence of benomyl resistant strains of Uncinula necator on grapes in New York USA. Phytopathology 70, 467
+Pearson R C, Taschenberg E F (1980). Benomyl resistant strains of Uncinula necator on grapes. Plant Disease 64, 677 – 680
+Pennucci A, Beever R E, Laracy E P (1990). Dicarboximide resistant strains of Microdochium nivale in New Zealand. Australasian Plant
+ Pathology 19, 38-41
+Penrose L J, Koffmann W, Nicholls M R (1985). Field occurrence of vinclozolin resistance in Monilinia fructicola. Plant Pathology 34, 228-234
+Peters R D, Platt H W, Drake K A, Coffin R H, Moorehead S, Clark M M, Al-Mughrabi K I, Howard R J (2008). First report of fludioxonil
+ resistant isolates of Fusarium spp. causing potato seed-piece decay. Plant Disease 92, 172
+Plumbley R A, Hemandez M A, Thompson A K (1984). Benomyl tolerance in a strain of Penicillium sclerotigenum infecting yams and the use
+ of imazalil as a means of control. Tropical Agriculture 61, 182-185
+Porter L D, Miller J S, Hamm P B, David N L, Gieck S L, Miller J S, Gunderson B, Inglis D A. (2009) Metalaxyl-M resistant Pythium species in
+ potato production areas of the Pacific Northwest of the USA. American Journal of Potato Research 86 315-326
+Presly A H, Maude R B (1982). Tolerance in Botrytis squamosa to iprodione. Annals of Applied Biology 100, 117-127
+Prest G de, Poppe J (1988). Efficacy of fungicides against Cylindrocladium scoparium and their influence on Azalea cuttings. Meded. Fac.
+ Landbouwwet. Rijksuniv. Gent 53, 643-650
+Price P P III, Purvis M A, Cai G, Pagett G B, Robertson, C L, Schneider R W and Albu S (2015). Fungicide resistance in Cercospora kikuchii, a
+ soybean pathogen. Plant Dis. 99: 1596-1603.
+Proffer T J, Berardi R, Ma Z, Nugent J E, Ehret G R, McManus P S, Jones A L, Sundin G W (2006). Occurrence, distribution, and polymerase
+ chain reaction-based detection of resistance to sterol demethylation inhibitor fungicides in populations of Blumeriella jaapii in Michigan.
+ Phytopathology 96, 709 – 717
+
+ MAY 2020 68
+
+== page 69 ==
+QR
+Reddy K P, Anilkumar T B (1989). Resistance development to mancozeb in Helminthosporium halodes. Mysore Journal of Agricultural
+ Sciences 23, 184-188
+Redi H, Steinkellner S (1996). Proof of sensitivity reduction with oidium towards DMI fungicides in Austrian viticulture. Mitteilungen
+ Klosterneuburg 46, 181-188
+Reimann S, Deising H B (2005). Inhibition of efflux mediated fungicide resistance in Pyrenophora tritici-repentis by a derivative of 4 ‘-
+ hydroxyflavone and enhancement of fungicide activity. Applied and Environmental Microbiology 71, 3269-3275
+Remiro D, Kimati H (1974). Resistencia a benomil e tiofanato em Mycosphaerella fragariae (Tul.) Lind. Biologico 40, 22-24
+Reuveni M (2001). Improved control of powdery mildew (Sphaerotheca pannosa) of nectarines in Israel using strobilurin and polyoxin B
+ fungicides; mixtures with sulfur; and early bloom applications. Crop Protection 20, 663-668
+Reuveni M, Eyal H, Cohen Y (1980). Development of resistance to metalaxyl in Pseudoperonospora cubensis. Plant Disease 64, 1108 – 1109
+Reynolds K L, Brenneman T B, Bertrand P F (1997). Sensitivity of Cladosporium caryigenum to propiconazole and fenbuconazole. Plant
+ Disease 81, 163 – 166
+Richardson L T (1973). Adaptive tolerance of Fusarium solani to benzimidazole derivatives in vitro. Canadian Journal of Botany 51, 1725-1732
+Rodriguez R, Melendez P L (1984). Chemical control of cowpea powdery mildew and foliar spots. Journal of the Agricultural University P. R.
+ 68, 445-455
+Romano M L, Edgington L V (1985). Resistance to metalaxyl in Phytophthora crown rot and root rot of African violet. Canadian Journal of
+ Plant Pathology 7, 448 – 449
+Russell P E, Gaujard C, Creange P, Daniels A (2001). Aspects of take-all control by fluquinconazole. In: Modern Fungicides and Antifungal
+ Compounds III. Eds. H-W Dehne, U Gisi, K-H Kuck, P E Russell, H Lyr. AgroConcept GmbH, Bonn. pp. 91-102
+
+S
+Saito S, Cadie-Davidson L, Wilcox W F (2011). Practical resistance to fenhexamid Botrytis cinerea isolates from grapevines in New York.
+ Phytopathology, 101, S158
+Sakurai H, Naito H (1976). A cross resistance of Pyricularia oryzae to kasugamycin and blasticidin S. Journal of Antibiotics (Tokyo) 29, 1341-
+ 1342
+Sakurai H, Kwano M, Goh N, Yaoita T, Aoyaki K, Naito H (1977). Sensitivity distribution of physiologic races of Pyricularia oryzae to
+ kasugamycin. Journal of Antibiotics (Tokyo) 30, 607-609
+Samuels G J, Johnston P R (1980) Benomyl and the Verticillium diseases of cultivated mushrooms. New Zealand Journal of Agricultural
+ Research 23, 155 - 157
+Sanders P L, Soika M D (1988). Metalaxyl resistance frequency in overwintering populations of Pythium aphanidermatum from metalaxyl
+ control failure sites. Phytopathology 78, 1510
+
+ MAY 2020 69
+
+== page 70 ==
+Sanders P L, Coffey M D, Greer G D, Soika M D (1990). Laboratory induced resistance to fosetyl aluminium in a metalaxyl resistant field
+ isolate of Pythium apahanidermatum. Plant Disease 74, 690-692
+Saniewska A (1985). Red staining of Narcissi leaves. Ochr. Rosl. 29, 19-20
+Sawada H, Sugihara M, Takagaki M, Nagayama K (2004). Pest Management Science 60, 777-785
+Schabi E, Ben-Yephet Y (1976). Tolerance of Venturia pirina to benzimidazole fungicides. Plant Disease Reporter 60, 451 – 454
+Schepers H T A M (1983). Decreased sensitivity of Sphaerotheca fuliginea to fungicides which inhibit ergosterol biosynthesis. Netherlands
+ Journal of Plant Pathology 89, 185 – 187
+Schepers H T A M (1984). Persistence of resistance to fungicides in Sphaerotheca fuliginea. Netherlands Journal of PLant Pathology 90, 165-
+ 171
+Schepers H T A M (1985a). Development and persistence of resistance to fungicides in Sphaerotheca fuligenea in cucumbers in the Netherlands.
+ Doktorthesis Proefschrift van de Landbouwhogeschool te Wageningen
+Schepers H T A M (1985b). Changes during a three-year period in the sensitivity to ergosterol biosynthesis inhibitors of Sphaerotheca fuliginea
+ in the Netherlands. Netherlands Journal of Plant Pathology 91, 105 – 118
+Schmitz, Helena K.; Medeiros, Carlos-Antonio; Craig, Ian R.; Stammler, Gerd. (2014). Sensitivity of Phakopsora pachyrhizi towards quinone-
+ outside-inhibitors and demethylation-inhibitors, and corresponding resistance mechanisms. Pest Management Science, 70 (3), 378-388
+Schroedder W T, Providenti R (1969). Resistance to benomyl in powdery mildew in cucurbits. Plant Disease Reporter 53, 271 – 275
+Schroth M N, Thomson S V, Moller W J (1979). Streptomycin resistance in Erwinia amylovora. Phytopathology 69, 565-568
+Semar M, strobel D, Koch A, Klappach K, Stammler G. (2007). Field efficacy of pyraclostrobin against populations of Pyrenophora teres
+ containing the F129L mutation in the cytochrome b gene. Journal of Plant Diseases and Protection 114 117-119
+Seppanen E (1983). Different tolerances of 14 Fusarium spp. to thiophanate-methyl. Annales Agriculturae Fenniae 22, 120-121
+Sergeva V, Nair N G, Verdana J R, Shen C, Barchia I, Spooner-Hart R (2002). First report of anilinopyrimidine resistant phenotypes in Botrytis
+ cinerea on grapevines in Australia. Australasian Plant Pathology 31, 299-300
+Serrhini N, Maraite M, Meyer J A (1985). In-vitro selection of strains of Phytophthora citrophthora resistant to metalaxyl. Bulletin OEPP 15,
+ 443 - 450
+Sheridan J E, Grbavac N, Sheridan M H (1985). Triadimenol insensitivity in Pyrenophora teres. Transactions of the British Mycological Society
+ 85, 338 – 341
+Shim J-Y, Choi H-T, Yoon K-S (1994). Cell biological changes of validamycin resistant strain in Coprinus cinereus. Korean Journal of
+ Mycology 22, 31-35
+Shew H D (1985). Response of Phytophthora parasitica var nicotianae to metalaxyl exposure. Plant Disease 69, 559 – 562
+Shim M-Y, Starr J L, Neller K P, Woodard K E, Lee TA Jr. (1998). Distribution of isolates of Sclerotium rolfsii tolerant to
+ pentachloronitrobenzene in Texas peanut fields. Plant Disease 82, 103-106
+
+ MAY 2020 70
+
+== page 71 ==
+Shima, Y., Ito, Y., Kaneko, S., Hatabayashi, H., Watanabe, Y., Adachi, Y. and Yabe, Y. (2009) Identification of three mutant loci
+conferring carboxin-resistance and development of a novel transformation system in Aspergillus oryzae. Fungal Genetics and Biology 46,
+67-76
+
+Sierotzki H, Kraus N, Assemat P, Stanger C, Cleere S, Windass J, Gisi U (2005). Evolution of resistance to QoI fungicides in Plasmopara
+ viticola populations in Europe. In: Modern Fungicides and Antifungal Compounds IV. Eds. H-W Dehne, U Gisi, K-H Kuck, P E Russell, H
+ Lyr. BCPC, Alton, UK pp. 73-80
+Sierotzki H, Wullschleger J, Gisi U (2000a). Point mutation in cytochrome b gene conferring resistance to strobilurin fungicides in Erysiphe
+ graminis f. sp. tritici field isolates. Pesticide Biochemistry and Physiology 68, 107-112
+Sierotzki H, Parisi S, Steinfeld U, Tenzer I, Poirey S, Gisi U (2000b). Mode of resistance to respiration inhibitors at the cytochrome bc1 enzyme
+ complex of Mycosphaerella fijiensis field isolates. Pest Management Science 56, 833-841
+Silva V L D, Loppes C A (1995). Pseudomonas syringae pv. tomato resistant to streptomycin and oxytetracycline in tomato plants treated or not
+ with agricultural antibiotics. Fitopatologia Brasileira 20, 80-84
+Sisler H D (1971). Mode of action of benzimidazole fungicides. Proceedings of the 2nd International Congress of Pesticide Chemistry IUPAC,
+ Tel-Aviv, p. 323
+Sitton J W, Pierson C F (1982). Interaction and control of Alternaria stem decay and blue mold in Anjou pears. Phytopathology 72, 1008
+ (Abstract)
+Skinner W, Bailey A, Renwick A, Keon J, Gurr S, Hargreaves J (1998). A single amino-acid substitution in the iron-sulphur protein subunit of
+ succinate dehydrogenase determines resistance to carboxin in Mycosphaerella graminicola. Current Genetics 34, 393-398
+Smiley R W, Howard, R J (1976). Tolerance to benzimidazole derivative fungicides by Fusarium roseum on Kentucky blue grass turf. Plant
+ Disease Reporter 60, 91 – 94
+Smith F D, Phipps P M, Stipes R J, Brenneman T B (1995). Significance of insensitivity of Sclerotinia minor to iprodione in control of
+ Sclerotinia blight of peanut. Plant Disease 79, 517-523
+Spalding D H (1982). Resistance of Mango pathogens to fungicides used to control postharvest diseases. Plant Disease 66, 1185-1186
+Spolti, P.; Ponte, E. M. del; Dong, Y. H.; Cummings, J. A.; Bergstrom, G. C.; del Ponte, E. M. (2014) Triazole sensitivity in a contemporary
+ population of Fusarium graminearum from New York wheat and competitiveness of a tebuconazole-resistant isolate. Plant Disease, Vol. 98,
+ Number 5, pp. 607-613
+Spotts R A, Cervantes L A (1995). Copper, oxytetracycline and streptomycin resistance of Psedomonas syringae pv. syringae strains from pear
+ orchards in Oregon and Washington. Plant Disease 79, 1132-1135
+Stammler, G., Rehfus, A., Prochnow, J., Bryson, R. and Strobel, D. (2014) New findings on the development of insensitive isolates of
+Pyrenophora teres towards SDHI fungicides. Julius-Kühn-Archiv 447, 568
+Staub T, Sozzi D (1981). Résistance au métalaxyl en pratique et les conséquences pour son utilisation. Phytiatrie – Phytopharmacie 30, 283 –
+ 291
+
+ MAY 2020 71
+
+== page 72 ==
+Stanis V F, Jones A L (1985). Reduced sensitivity to sterol inhibiting fungicides in field isolates of Venturia inaequalis. Phytopathology 75,
+ 1098 – 1101
+Starndberg J O (1984). Efficacy of fungicides against persistence of Alternaria dauci on carrot seed Daucus carota. Plant Disease 68, 39-42
+Staunton W F, Kavanagh T (1975). Resistance of fungal pathogens to benomyl in Ireland and results of alternative spray programmes for disease
+ control. Proceedings of the British Insecticide and Fungicide Conference 8, 1-4
+Steekelenburg N A M van (1973). Ascochya bij chrysant; resistent geworden tegen benomyl (Benlate). Vakbl. Bloemistrerij 28, 13
+Steekelenburg N A M van (1987). Resistance to benzimidazole and dicarboximide fungicides in Botrytis cinerea and Didymella bryoniae in
+ cucumbers in the Netherlands. Medelingen van de Faculteit Landbouwwetenschappen Universiteit Gent 52, 875-880
+Stehmann C, De Waard M A (1996). Sensitivity of populations of Botrytis cinerea to triazoles, benomyl and vinclozolin. European Journal of
+ Plant Pathology 102, 171-180
+Stein J M, Kirk W W (2003). The generation and quantification of resistance to dimethomorph in Phytophthora infestans. Plant Disease 88, 930
+ - 934
+Steinfeld U, Sierotzki H, Parisi S, Gisi U (2002). Comparison of resistance mechanisms to strobilurin fungicides in Venturia inaequalis. In:
+ Modern Fungicides and Antifungal Compounds III. Eds. H-W DEhne, U Gisi, K-H Kuck, P E Russell, H Lyr. AgroConcept GmbH, Bonn.
+ pp. 167-176
+Steva H, Cartolaro P, Gomes da Silva M T (1990). Tolerance of powdery mildew of SBI fungicides: situation for 1989. Phytoma 419, 41 – 44
+Stevenson K L, Langston D B, Seebold K W (2002). Resistance to azoxystrobin in the gummy stem blight pathogen in Georgia. Phytopathology
+ 92, S79
+Stevenson K L, Langston D, Sanders B F (2008). Baseline sensitivity and evidence of resistance to boscalid in Didymella bryoniae
+ Phytopathology 98: S151
+Stover R H (1979). Field observations on benomyl tolerance in ascospores of Mycosphaerella fijiensis var. difformis. Transactions of the British
+ Mycological Society 72, 518 – 519
+Suta V, Radulescu M (1986). Investigations on the integrated control of apple diseases in the orchards with biotypes of Venturia inaequalis and
+ Podosphaera leucotricha (Ell et Ev. ) Salm resistant to benzimidazolyc and triforine fungicides. Hortscience 23, 747 (abstract)
+Szkolnik M, Gilpatrick J D (1969). Apparent resistance of Venturia inaequalis to dodine in New York apple orchards. Plant Disease Reporter
+ 53, 861 - 864
+Szkolnik M, Gilpatrick J D (1971). Resistance of Venturia inaequalis to N dodecyl guanidine acetate. Phytopathology 61, 132
+
+T
+Taga M, Nakagawa H, Tsuda M, Ueyama A (1979). Identification of 3 loci controlling kasugamycin resistance in Pyricularia oryzae.
+ Phytopathology 69, 463-466
+Takagaki M, Kaku K, Watanabe S, Kawai K, Shimizu T, Sawada H, Kumakaru K, Nagayama K (2004). Mechanism of resistance to
+ carpropamid in Magnaporthe grisea. Pest Management Science 60, 921-926
+
+ MAY 2020 72
+
+== page 73 ==
+Tamura O (2000). Fluazinam resistance in leguminous Botrytis cinerea and resistance management. Abstracts of the 10th. Symposium of
+ Research Committee on Fungicide Resistance pp 7-16
+Tanaka F, Saito I, Miyajima K, Tsuchiya S, Tsuboki K (1983). Occurrence of thiophanate methyl tolerant isolates of Fusarium nivale synonymy
+ Gerlachia nivalis a causal fungus of snow mold of winter wheat in Japan. Annals of the Phytopathological Society of Japan 49, 565 – 566
+ Taylor R J, Sales B, Secor G A, Rivera V, Gumestad N C (2002). Sensitivity of North American isolates of Phytophthora erythroseptica and
+ Pythium ultimum to mefenoxam (metalaxyl). Plant Disease 86, 797 – 802
+Thanassoulopoulos C C, Giannopilitis C N, Kitsos G T (1970). Evaluation of sensitiveness and development of resistance of Fusarium
+ oxysporum f.sp. lycopersici to benomyl. Phytopathologischea Zeitschrift 70, 114-120
+Tivoli B, Deltour A, Molet D, Bedin P, Jouan B (1986). Isolation of thiabendazole resistant strains of Fusarium roseum var sambucinum from
+ potato tubers. Agronomie 6, 219 – 224
+Tominaga A, Kobayashi Y (1978). Kasugamycin resistant mutants of Bacillus subtilis. Journal of Bacteriology 135, 1149-1150
+Tomita Y, Ishii H (1998). Reduced sensitivity to fenarimol in Japanese field strains of Venturia nashicola. Pesticide Science 54, 150 – 156
+Top Agrar (2009). Online article in Top Agrar December 2009. www.topagrar.com
+Tramier R, Bettachini A (1974). A strain of Fusarium oxysporum f sp. dianthi resistant to systemic fungicides. Annales de Phytopathologie 6,
+ 231 – 236
+Tremblay D M, Talbot B G, Carisse O (2003). Sensitivity of Botrytis squamosa to different classes of fungicides. Plant Disease 87, 573-578
+
+U
+Uesugi Y (1981). Resistance to fungicides in Pyricularia oryzae. Journal of pesticide Science 6, 239-246
+
+V
+Valaskova E (1983). The influence of various carbon and nitrogen sources on mycelium growth and resistance stability in a benomyl tolerant
+ strain of Fusarium oxysporum f sp. tulipae. Sbornik UVTIZ (Ustav Vedeckotechnickych Informaci pro Zemedelstvi) Ochrana Rostlin 19, 251
+ -260
+Van Bruggen A H C, Arneson P A (1984). Resistance in Rhizoctonia solani to tolclofos methyl. Netherlands Journal of Plant Pathology 90, 95
+ – 106
+Vargas J M Jr. (1973). A benzimidazole resistant strain of Erysiphe graminis. Phytopathology 63, 1366 – 1368
+Vargas J M Jr., Golembiewski R, Detweiler A R (1992). Reduced sensitivity of Sclerotinia homoeocarpa to DMI fungicides. Phytopathology 82,
+ 1069
+Veverke K (1983). Resistance of Verticillium albo-atrum Reinke et Bert. to benomyl and trimorfamid. Zbl. Mikrobiol. 138, 565-568
+Viljanen-Rollinson S L H, Marroni M V, Butler R C (2007). Reduced sensitivity to carbendazim in isolates of Botrytis allii. New Zealand Plant
+ Protection 60 108-113
+
+ MAY 2020 73
+
+== page 74 ==
+Vincelli P, Dixon E (2002). Resistance to QoI (strobilurin-like) fungicides in isolates of Pyricularia grisea from perrenial ryegrass. Plant
+ Disease 86, 235-240
+Vitale A, Aiello D, Castello I, Polizzi G (2009). First report of Benzimidazole resistant isolates of Cylindrocladium scoparium in Europe.
+ Plant Disease 93 110
+
+W
+Walker A S, Auclair C, Gredt M, Leroux P (2009). First occurrence of resistance to strobilurin fungicides in Microdochium nivale and
+ Microdochium majus from French naturally infected wheat grains. Pest Management Science 65 906-915
+Walsh R C, Sisler H D (1981). Cross resistance patterns of fenarimol resistant isolates of Ustilago maydis. Phytopathology 71, 771 – 772
+Walter, M.; Stevenson, O. D.; Amponsah, N. T.; Scheper, R. W. A.; McLachlan, A. R. G. (2014). Sensitivity of Neonectria ditissima to
+ carbendazim fungicide in New Zealand. New Zealand Plant Protection, 67, 133-138
+Wang Jinlong; Yu Jinhui; Liu Jing; Yuan Yongze; Li Na; He Muqing; Qi Ting; Hui Geng; Xiong Li; Liu Deli. (2014). Novel mutations in
+ CYP51B from Penicillium digitatum involved in prochloraz resistance. Journal of microbiology (Seoul, Korea), Vol. 52, No. 9, pp. 762-70
+Wang WenQiao; Yan Lei; Meng RunJie; Zhao JianJiang; Zhang XiaoFeng; Han XiuYing; Ma ZhiQiang. (2014). Sensitivity to fluopicolide of
+ wild type isolates and biological characteristics of fluopicolide-resistant mutants in Pseudoperonospora cubensis. Crop Protection, Volume
+ 55, pp. 119-126
+Weber R W S, Palm G (2010). Resistance of storage rot fungi Neofabraea perennans, N. alba, Glomerella acutata and Neonectria galligena
+ against thiophanate-methyl in Northern German apple production. Journal of Plant Diseases and Protection. 117, 185-191
+Whan J H (1976). Tolerance of Sclerotinia fructicola to benomyl. Plant Disease Reporter 60, 200 – 201
+White G A, Georgopoulos S G (1986). Thiophene carboxamide fungicides structure activity relationships with the succinate dehydrogenase
+ complex from wild type and carboxin resistant mutants of Aspergillus nidulans. Pesticide Biochemistry and Physiology 25, 188-204
+White J G, Stanghellini M E, Ayoubi L M (1988). Variation in the sensitivity to metalaxyl of Pythium spp isolated from carrot and other sources.
+ Annals of Applied Biology 113, 269 – 278
+Whiteside J O (1980a). Detection of benomyl tolerant strains of Elsinoe fawcetti in Florida citrus groves and nurseries. Plant Disease 64, 871-
+ 872
+Whiteside J O (1980b). Tolerance of Mycosphaerella citri to benomyl in Florida USA citrus groves. Plant Disease 64, 300 – 302
+Wicks T (1977). Tolerance to benzimidazole fungicides in blue mold (Penicillium expansum) on pears. Plant Disease Reporter 61, 447-449
+Wilcox W F, Burr J A, Riegel D G, Wong F P (2003). Practical resistance to QoI fungicides in New York populations of Uncinula necator
+ associated with quantitative shifts in pathogen sensitivities. Phytopathology 93, S90
+Wild B L (1983). Double resistance by citrus green mold Penicillium digitatum to the fungicides guazatine and benomyl. Annals of Applied
+ Biology 103, 237 – 242
+
+ MAY 2020 74
+
+== page 75 ==
+Wise K A, Bradley C A, Pasche J S, Gudmestad N C (2009). Resistance to QoI fungicides in Ascochyta rabiei from chickpea in the Northern
+ Great Plains. Plant Disease 93 528-536
+Wong F P, De la Carda K A, Hernandez-Martinez R, Midland S L (2008). Detection and characterization of benzimidazole resistance in
+ California populations of Colletotrichum cereale. Plant Disease 92, 239-246
+Wong S P (2003). Past, current and future challenges for fungicide resistance management for turfgrass pathogens. Phytopathology 93
+ supplement6, S114
+Wright P J (2004). Resistance of Peronospora destructor (onion downy mildew) to metalaxyl fungicides. New Zealand Plant Protection 57, 347.
+ (Conference Proceedings)
+Wu Y, Lu S, Huang S, Fu G, Chen L, Xie D, L Q, Cen Z (2011). Field resistance of Phytophthora melonis to metalaxyl in South China.
+ Weishengwu Xuebo, 51, 1078-1086
+
+XYZ
+Xiao C L, Kim Y K, Boal, R J (2011). First report of occurrence of pyrimethanil resistance in Penicillium expansum from stored apples in
+ Washington State. Plant Disease 95, 72
+Yamada N, Motoyama T, Nakasako M, Kagabu S, Kudo T, Yamaguchi I (2004). Enzymatic characterisation of scytalone dehydratase Val75Met
+ variant found in melanin biosynthesis dehydratase inhibitor (MBI-D) resistant strains of the rice blast fungus. Bioscience Biotechnology and
+ Biochemistry 68, 615-621
+Yamaguchi J, Inada M, Matsuzaki M (2000). Occurrence of DMI fungicide resistant isolates of Mycovellosiella nattrassii Deighton, causal
+ fungus of leaf mold of eggplant. Japanese Journal of Phytopathology 66, 78 – 84
+Yamaguchi J., Kuchiki F., Hirayae K., So K. (2002), Decreased effect of carpropamid for rice blast control in the west north area of Saga
+ prefecture in 2001. Japanese. Journal of Phytopathology 68: 261 (Abstr.).
+Yan, H. J.; Gaskins, V. L.; Vico, I.; Luo, Y. G.; Jurick, W. M., Yan, H. J.; Gaskins, V. L.; Vico, I.; Luo, Y. G.; Jurick, W. M., (2014). First
+ report of Penicillium expansum isolates resistant to pyrimethanil from stored apple fruit in Pennsylvania. Plant Disease, Volume 98, Number
+ 7, 1004 p
+Yang HongFu; Ji MuXiang; Yao KeBing; Shu ZhaoLin; Yang, H. F.; Ji, M. X.; Yao, K. B.; Shu, Z. L. (2013). Study on resistance of Fusarium
+ monilifore to Prochloraz and its management. Acta Agriculturae Jiangxi, Volume 25, Number 6, pp. 94-96
+Yano K, Kawada Y (2003). Occurrence of strobilurin-resistant strains of Mycovellosiella nattrassii, causal fungus of leaf mold of eggplants.
+ Japanese Journal of Phytopathology 69, 220-223
+Yin Ting; Xu BingLiang; Liang QiaoLan; Gu LiJun; Li RongFeng; Yin, T.; Xu, B. L.; Liang, Q. L.; Gu, L. J.; Li, R. F. (2013). UV mutagenesis
+ and screening for fungicide resistant strains of Trichoderma aureoviride T2. Acta Prataculturae Sinica, Volume 22, Number 2, pp. 117-122
+Yin Y, Liu X, Li B, Ma Z (2009). Characterization of sterol demethylation inhibitor resistant isolates of Fusarium asiaticum and F.
+ graminearum collected from wheat in China. Phytopathology 99 487-497
+
+ MAY 2020 75
+
+== page 76 ==
+Yin Y N, Kim Y K, Xiao C L (2011). Molecular characterisation of boscalid resistance in field isolates of Botrytis cinerea from apple.
+ Phytopathology 101, 986-995
+Yoshii Atsushi; Omatsu Tsutomu; Katayama Yukie; Koyama Satoshi; Mizutani Tetsuya; Moriyama Hiromitsu; Fukuhara Toshiyuki (2014).
+ Two types of genetic carrier, the IncP genomic island and the novel IncP-1plasmid, for the aac (2')-IIa gene that confers kasugamycin
+ resistance in Acidovorax avenae ssp. avenae. Molecular plant pathology, (Aug 18)
+Young D H, Kemmitt G M, Owen J (2005). A comparative study of XR-539 and other oomycete fungicides: Similarity to dimethomorph and
+ amino acid amides in its mechanism of action. In: Modern Fungicides and Antifungal Compounds IV. Eds. H-W Dehne, U Gisi, K-H Kuck,
+ P E Russell, H Lyr. BCPC, Alton, UK pp. 145-152
+Young D H, Spiewak S L, Slawecki R A (2001). Laboratory studies to assess the risk of development of resistance to zoxamide. Pest
+ Management Science 57, 1081-1087
+Yu K-S (1981). Studies on the fungicide resistance of citrus blue mold fungus. Plant Protection Bulletin (Taichung) 23, 193 – 200
+Yuan S K, Liu X L, Si N G, Dong J, Gu B G, Jiang H (2006). Sensitivity of Phytophthora infestans to flumorph: in vitro determination of
+ baseline sensitivity and the risk of resistance. Plant Pathology 55, 258-263
+Zhang C Q, Zhu G N, Ma Z H, Zhou M G (2006). Isolation, characterization and preliminary genetic analysis of laboratory tricyclazole resistant
+ mutants of the rice blast fungus, Magnaporthe grisea. Journal of Phytopathology (Berlin) 154, 392 – 397
+Zhao Zhi-hua, Mang Xi-ming, Fan Jie-ru, Liu Liang, Lfu Xi-Ii (2007). Effect of prochloraz on growth and development of prochloraz sensitive
+ strain and its resistant mutants in Fusarium fujikuroi. Nongyaoxue Xuebao 9 251-256
+Zheng D, Olaya G, Koller W (2000). Characterization of laboratory mutants of Venturia inaequalis resistant to the strobilurin related fungicide
+ kresoxim-methyl. Current Genetics 38, 148-155
+Zhou Feng; Zhang XiaoLei; Li JinLi; Zhu FuXing; Zhou, F.; Zhang, X. L.; Li, J. L.; Zhu, F. X. (2014). Dimethachlon resistance in Sclerotinia
+ sclerotiorum in China. Plant Disease, Vol. 98, Number 9, pp. 1221-1226
+Zhu Zhi-feng, Pan Hong-yu, Zhang Hao, jiang Hui, Yuan Shan-kui, Qing-ping Yan (2006). Induction and characteristics of mutants of
+ Phytophthora drechsleti resistant to etridiazole. Nongyaoxue xuebao 8 (4) 323-326 (Chinese)
+Ziogas B N, Markoglou A N, Tzima A (2002). A non-mendelian inheritance of resistance to strobilurin fungicides in Ustilago maydis. Pest
+ Management Science 58, 908-916
+Ziogas B N, Markoglou A N, Malandrakis A A (2003). Studies on the inherent resistance risk to fenhexamid in Botrytis cinerea. European
+ Journal of Plant Pathology 109, 311-317
+
+ MAY 2020 76

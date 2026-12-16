@@ -1,0 +1,1411 @@
+
+== page 1 ==
+biology
+
+Review
+Research Progress on Viruses of Passiflora edulis
+
+Wenhua Wu 1,2,†, Funing Ma 1,3,† , Xiaoyan Zhang 1,†, Yuxin Tan 1,2, Te Han 1,2, Jing Ding 2, Juyou Wu 2,
+Wenting Xing 1,3, Bin Wu 1,3, Dongmei Huang 1,3, Shaoling Zhang 2, Yi Xu 1,2,3,4,* and Shun Song 1,3,4,*
+
+ 1 Tropical Crops Genetic Resources Institute, CATAS, National Key Laboratory for Tropical Crop
+ Breeding/Hainan Key Laboratory for Biosafety Monitoring and Molecular Breeding in Off-Season
+ Reproduction Regions, Sanya Research Institute, Germplasm Repository of Passiflora, CATAS, Sanya 571101,
+ China; w2410733376@163.com (W.W.); mafuning@catas.cn (F.M.); qingliangyudi_0621@163.com (X.Z.);
+ tanyuxin1116@163.com (Y.T.); hante221@163.com (T.H.); xingwent@catas.cn (W.X.); wubin@catas.cn (B.W.);
+ huangdm@catas.cn (D.H.)
+ 2 College of Horticulture, Nanjing Agricultural University, Nanjing 210095, China; jding@njau.edu.cn (J.D.);
+ juyouwu@njau.edu.cn (J.W.); nnzsl@njau.edu.cn (S.Z.)
+ 3 Laboratory of Crop Gene Resources and Germplasm Enhancement in Southern China, Ministry of Agriculture
+ and Rual Affairs, Key Laboratory of Tropical Crops Germplasm Resources Genetic Improvement and
+ Innovation of Hainan Province, Haikou 571101, China
+ 4 Hainan Seed Industry Laboratory, Sanya 572024, China
+ * Correspondence: xuyi@catas.cn (Y.X.); songs@catas.cn (S.S.)
+ † These authors contributed equally to this work.
+
+ Simple Summary: Progress in passion fruit virus research has identified infections caused by
+ Potyvirus, Begomovirus and other viruses, as well as genome sequences of major viruses such as
+ PaVY, TeMV and BYMV, using molecular biology techniques. The transmission, infection cycle,
+ and pathogenesis of these viruses have been elucidated. Virus control strategies include the use of
+ resistant species, RNA interference, physical barriers, and chemotherapy. The focus of this review is
+ on the impact of viruses on fruit quality, the importance of control measures for yield and quality,
+ and the development of more effective prevention and control strategies.
+
+ Abstract: Passiflora edulis, also known as passion fruit, is celebrated for its rich nutritional content,
+ distinctive flavour, and significant medicinal benefits. At present, viral diseases pose a major challenge
+Citation: Wu, W.; Ma, F.; Zhang, X.; to the passion fruit industry, affecting both the production and quality of the fruit. These diseases
+Tan, Y.; Han, T.; Ding, J.; Wu, J.; Xing, impede the sustainable and healthy growth of the passion fruit sector. In recent years, with the
+W.; Wu, B.; Huang, D.; et al. Research expansion of P. edulis cultivation areas, virus mutations, and advances in virus detection technology,
+Progress on Viruses of Passiflora edulis. an increasing number of virus species infecting P. edulis have been discovered. To date, more than 40
+Biology 2024, 13, 839. https://doi.org/ different virus species have been identified; however, there are different strains within the same virus.
+10.3390/biology13100839 This poses a challenge for the control and prevention of P. edulis virus disease. Therefore, this review
+Academic Editors: Wei Tang and discusses the different types of viruses and their characteristics, modes of transmission, and effects on
+Wei Cheng the growth of the passion fruit plant, as well as the mechanisms of virus generation and preventive
+ measures, with the hope that these discussions will provide a comprehensive understanding of and
+Received: 14 September 2024
+ countermeasures for viruses in passion fruit.
+Revised: 10 October 2024
+
+Accepted: 16 October 2024
+ Keywords: Passiflora edulis; virus; pathogenesis; control measuresPublished: 19 October 2024
+
+Copyright: © 2024 by the authors. 1. Introduction
+Licensee MDPI, Basel, Switzerland.
+ Passiflora edulis, commonly known as passion fruit or passionflower, is a perennial vine
+This article is an open access article
+ species belonging to the genus Passiflora in the family Passifloraceae. It originates from the
+distributed under the terms and
+ north-central region of South America and is classified as a tropical crop [1,2]. It is currently
+conditions of the Creative Commons
+ widely cultivated in countries such as Brazil, Colombia, Ecuador, Australia, Vietnam, and
+Attribution (CC BY) license (https://
+ China (Figure 1) [3]. According to the Global Biodiversity Information Facility (GBIF),creativecommons.org/licenses/by/
+4.0/). a leading digital repository that houses an extensive collection of biological information
+
+Biology 2024, 13, 839. https://doi.org/10.3390/biology13100839 https://www.mdpi.com/journal/biology
+
+== page 2 ==
+Biology 2024, 13, 839 2 of 25
+
+ accessible via the Internet, there are 1407 species listed within the Passifloraceae family.
+ However, research by Costa et al. suggests that the family comprises approximately 630
+ species, which are mainly used for ornamental purposes, with only 50–70 species being
+ directly consumable [3–5]. Passion fruit is known for its unique flavour, which encompasses
+ the flavours of most fruits. This fruit is also rich in a variety of nutrients, such as amino
+ acids and minerals [5,6]. Research suggests that passion fruit extracts may offer a range of
+ health benefits, such as anti-inflammatory, antioxidant, anticancer, sleep-enhancing, and
+ anti-anxiety properties [6–8]. Due to its unique taste and beneficial properties, there is an
+ increasing demand for passion fruit, leading to an expansion of cultivation areas. However,
+ passion fruit cultivation is not without its challenges; it is particularly susceptible to a
+ number of viral diseases that can inhibit growth and development; significantly reduce
+ yields; and, in some cases, cause complete crop failure.
+
+ Figure 1. Global distribution map of passion fruit-growing areas. Maps based on longitude (automat-
+ ically generated) and latitude (automatically generated).
+
+ Viral diseases have devastated the area used for passion fruit cultivation in Tai-
+ wan, once the leading passion fruit-producing region in Asia [9]. The area shrank from
+ 1392 hectares in 1982, when it was the largest passion fruit production area in Asia, to less
+ than 100 hectares in 1990. Telosma Mosaic Virus (TeMV) has garnered significant attention
+ in recent years and is currently considered to be one of the most serious viruses affecting
+ passion fruit [10]. Passion fruit viral diseases are transmitted by piercing–sucking insects,
+ such as aphids, thrips, and whiteflies [11]. Additionally, industrial propagation of passion
+ fruit often involves methods such as cutting, and the frequent introduction and trade of
+ seeds and seedlings between regions greatly facilitates the spread of these viral diseases.
+ Passion fruit is widely grown in southern Chinese provinces including Guangxi, Yunnan,
+ Guangdong, Guizhou, and Fujian. Recently, reports from those provinces have confirmed
+ the rampant spread of these viruses. An initial survey in regions such as Fujian, Guangxi,
+ Guangdong, and Hainan revealed a virus detection rate of 92% in 112 field samples, demon-
+ strating the prevalence of these viruses in the field [12]. Typical diseases have been found
+ to drastically reduce the expected five-year crop cycle to just one year, with the severity of
+ damage escalating as the area under cultivation expands within the same region [11].
+ To tackle this challenge, it is crucial to understand the protein structures of different
+ viruses, characterise the diseases they cause and analyse the competitive dynamics between
+ these viruses and the passion fruit plant. At the same time, understanding how viruses are
+
+== page 3 ==
+Biology 2024, 13, 839 3 of 25
+
+ transmitted provides a theoretical basis for blocking their spread. Emerging techniques,
+ such as Agrobacterium-mediated genetic transformation and RNA interference (RNAi),
+ promise to significantly boost the plant’s innate resistance to viruses, offering a more
+ effective and specific alternative to conventional breeding approaches. Furthermore, using
+ physical, chemical, and biological methods to disrupt virus transmission by insect vectors
+ has proven highly effective. Cross-protection strategies, such as attenuated viruses, may
+ also be feasible. Therefore, clarifying the situation of viral diseases in passion fruit and
+ summarising the methods for prevention and control of viral diseases are crucial for the
+ sustainable development of the passion fruit industry.
+ As an economically important tropical crop, passion fruit is not only unique in flavour
+ but also nutritious and rich in bioactive compounds that have many benefits for human
+ health. However, the prevalence and severity of viral diseases limit the long-term viability
+ of the passion fruit industry. Therefore, investigation of the epidemiology of passion fruit
+ viral diseases, in-depth study of the molecular structure of viruses, exploration of trans-
+ mission routes, and an understanding of the mechanisms of interaction between viruses
+ and their host plants are essential for the development of effective prevention and control
+ measures. The objective of this study was to elucidate the pathogenetic characteristics of
+ passion fruit viral disease, the mechanism of infection, and the interaction between passion
+ fruit viruses and their host plants. This understanding will provide a scientific basis and
+ technical guidance for the sustainable development of the passion fruit industry.
+
+ 2. Classification of Passion Fruit Viruses
+
+ Viral diseases affect the growth and development of passion fruit plants. At present,
+ about 13 genera and more than 40 species of viruses are known to infect passion fruit
+ worldwide (Table 1). Of these, Potyvirus and Begomovirus are two of the most prevalent
+ genera, comprising 15 and 14 species, respectively. The remaining 11 genera contain a
+ total of 16 species known to infect Passiflora, with viruses such as Cucumber mosaic virus
+ (CMV) and Passion fruit green spot virus (PfGSV) being particularly common.
+
+== page 4 ==
+Biology 2024, 13, 839 4 of 25
+
+ Table 1. List of the virus species that infect Passiflora.
+
+ Genus Name Abbreviation GenBank Symptoms of Virus-Infected Passion Fruit References
+
+ Passion fruit woodiness virus PWV JF427619.1 Leaf twisting, lignification of fruits, and smaller fruit. [13]
+ Potyviridae, Leaf wrinkled and twisted, with greenish, ringed spots; fruit lignified and
+ Cowpea aphid-borne mosaic virus CABMV MH151199 [14]
+ Potyvirus malformed; slow plant development.
+ (PVY) Passion fruit ringspot virus PFRSV -- Mottled and ringed spots; severe leaf deformation; fruit asymptomatic. [15,16]
+ Passion fruit mottle virus PaMV MG087836.1 Leaves lightly mottled; fruit epidermis mottled. [17]
+
+ Soybean mosaic virus SMV KY249377.1 Leaves mottled, wrinkled, and deformed. [18]
+ Passiflora virus Y PaVY AY461661.1 Yellow-green mottling, ring spots, faded green spots, and curled leaves. [19]
+ Vein necrosis and rugosity of the upper trifoliate leaves; misshapen, woody and
+ East Asian Passiflora virus EAPV MG650164.1 [20]
+ pitted fruit; stunted vegetative growth.
+ Foliar mosaics, vein clearing,
+ Ugandan Passiflora virus UPV NC_076338.1 [21]
+ fruit hardening, and malformation
+ Malaysian Passiflora virus MPV EU035271.1 - [12]
+ Bean yellow mosaic virus BYMV FM180011 Deformed leaves with mosaic. [22]
+ Deformation of flowers, leaves, and leaflets; fading green leaves with mosaic;
+ Telosma mosaic virus TeMV MW297551.1 [23]
+ small fruits; uneven colouring of fruits.
+ Watermelon mosaic virus WMV KX512320.1 Mosaic and severe leaf crumpling. [24]
+ Passiflora chlorosis virus PaCV NC_043156.1 Chlorotic. [24]
+ Passion fruit severe mottle-associated Severe foliar mosaic; stunted growth; mottling, yellowing, and distortion of
+ PFMoAV or PaMoV MK449340 [25,26]
+ virus leaves; small, woody, and twisted fruits.
+ East Asian Passiflora distortion virus EAPDV LC379162 Mosaic and curled leaves; fruit deformed. [27]
+
+ Severely yellowed and greatly reduced foliage; small, mostly misshapen fruits;
+ Passion fruit little leaf mosaic virus PLLMV AY167566 fewer fruits set on a single plant; drastic reduction in foliage layer and plant [28]
+ growth.
+ Passion fruit leaf distortion virus PLDV KT899302 Yellow foliage and leaf deformation. [29]
+ Mottled yellowing, distortion, and apical necrosis of leaves; bright foliar mosaic
+ Euphorbia mosaic virus EuMV KJ647290.1 begins with light mottling, followed by necrotic spots, leaf distortion, and [30]
+ flower abortion.
+ Systematically mottled and malformed leaves; yellowing, twisting, and
+ Euphorbia leaf curl virus EuLCV KC161185 necrosis at the top of the leaves; striped concave surfaces on the surface of [31]
+ immature fruits. Geminiviridae,
+ Papaya leaf curl Guangdong virus PaLCuGdV KY884675 Mosaic patterning, mottling, yellowing, crumpling, and twisting of leaves. [31] Begomovirus
+ Passion fruit leaf mottle virus PLMV -- Severe curling, twisting, and mottling of leaves and fruits. [15]
+ Ramie mosaic virus RamMV KC171652.1 Stunting, mosaic, and yellow or necrotic spots. [32]
+ Tomato yellow leaf curl virus TYLCV MW814910 [15]
+ Papaya leaf curl China virus PaLCuCNV KX273343. [15,33]
+ Passion fruit severe leaf distortion
+ PSLDV FJ972767 Dwarfing, leaf twisting, and greenish coloration. [34]
+ virus
+ Passion fruit chlorotic mottle virus PCMoV NC_040706.1 Chlorosis, wrinkling, and leaf distortion. [35]
+ Melochia yellow mosaic virus MelYMV MG461177.1 Mosaic, yellow spots, and leaf curling and deformities. [36]
+ Cotton leaf curl Multan virus CLCuMuV KX656801.1 Leaf curling and vein swelling. [37]
+ Sida mottle Alagoas virus SiMAV KX896427.1 Severe mosaic with yellow spots, leaf deformities, and blisters. [38]
+
+== page 5 ==
+Biology 2024, 13, 839 5 of 25
+
+ Table 1. Cont.
+
+ Genus Name Abbreviation GenBank Symptoms of Virus-Infected Passion Fruit References
+
+ Geminiviridae,
+ Giant granadilla malformation virus GGMV -- [33]
+ other genus
+
+ Mosaic and yellow spots on leaves; severely curled, raised, and whitened
+ Cucumovirus Cucumber mosaic virus CMV LC654689.1 [39]
+ epidermis of fruit.
+
+ Passion fruit mosaic virus PafMV NC_015552.1 [40]
+ Tobamovirus
+ Maracuja mosaic virus MarMV NC_008716.1 Mosaics or mottling; necrotic spots. [41]
+
+ Leaves mottled, faded green spots; yellow spots on senescent leaves with green
+ Passion fruit green spot virus PfGSV NC_055653 bands of veins; green spots on fruit and older leaves; and, in severe cases, [42]
+ Cilevirus deadly necrotic lesions around the stems.
+ Hibiscus strain of Citrus Leprosis
+ CiLV-C2H KC626783 Green spots on young leaves. [43]
+ Virus C2
+
+ Inconspicuous systemic mosaic; senescent leaves mottled; faded green spots;
+ Carlavirus Passiflora latent virus PLV OK274270.1 systemic faded green necrosis of leaves and mottling of upper leaves; and black [44]
+ annular blotches on the surface of ripe fruit.
+
+ Crinivirus Lettuce chlorosis virus LCV FJ380119.1 Slight yellowing, mosaic, leaf distortion, and yellow spots. [45]
+
+ Passion fruit yellow mosaic virus PFYMV MW393830.1 Mosaic, vein mottling, wilting, and leaflet deformation. [46]
+ Tymovirus Purple passion fruit leaf deformation
+ PpLDV ON542230.1 Leaf curling, leaf distortion, and ruffling. [47]
+ virus
+
+ Nepovirus Tomato ringspot virus ToRSV FJ577800.1 [40]
+
+ Passion fruit vein clearing virus PaVCV -- Reduction in leaf area and fruit size in addition to bright veins on the leaves. [48]
+ Rhabdoviridae Purple granadilla mosaic virus PGMV -- Mildly linear leaves; small, deformed, and woody fruits. [11]
+ Citrus-associated rhabdovirus CiaRV -- Yellow and green spots. [49]
+
+ Wrinkling, mosaic, leaf and fruit deformation, blistering, yellow spots, vein
+ Polerovirus Cucurbit aphid-borne yellows virus CABYV OP909796.1 whitening, purple leaves, yellowing and thickening of old leaves, and [50]
+ reduction in fruit number.
+
+ Roymovirus Passiflora edulis symptomless virus PeSV MT271639.1 [51]
+
+== page 6 ==
+Biology 2024, 13, 839 6 of 25
+
+ 2.1. Potyviruses Infecting Passion Fruit
+ 2.1.1. Proteins Encoded by Potyviruses
+
+ Potyvirus, within the family Potyviridae, is one of the genera with the widest range
+ of viruses infecting passion fruit. It is the largest genus in the family Potyviridae, and its
+ viruses are primarily spread by aphids through a non-persistent mode of transmission. The
+ Potyviridae family includes viruses with ssRNA polyadenylation genomes encapsulated
+ in curved, filamentous particles, and the Potyvirus genome encodes a large polyprotein
+ that, upon proteolytic cleavage, yields 10 mature proteins: P1, HC-Pro, P3, 6K1, CI, 6K2,
+ VPg, NIa, NIb, and CP proteins (Figure 2) [52]. The detailed characteristics of each protein
+ are listed in Table 2 [53,54]. Notably, within this genus, many viruses have an additional
+ short open reading frame, known as PIPO, within the P3 sequence, which is translated
+ by ribosomal frameshifting [55]. The electron microscopy observation of TeMV virus par-
+ ticles in passion fruit sample FJ-13 revealed the linear structure of the virus [56]. These
+ protein structures are also reflected in passion fruit woodiness virus (PWV) [13], Passi-
+ flora virus Y (PaVY) [19], cowpea aphid-borne mosaic virus (CABMV) [14], TeMV [23],
+ Ugandan Passiflora virus (UPV) [21], passion fruit chlorosis virus (PaCV) [24], East Asian
+ Passiflora distortion virus (EAPDV) [27], and passion fruit severe mosaic-associated virus
+ (PFMoAV) [26] isolated from passion fruit.
+
+ Figure 2. The genome structure of TeMV [52].
+
+ Table 2. Types of proteins encoded by the Potyvirus genome.
+
+ Name Protein Description Action Mechanism Related Research
+
+ The first (N-terminal) mature protein of all
+ P1 can enhance the activity of HC-Pro in
+ monopartite viruses, which is highly
+ the genus Potyvirus, interfering with host
+ polymorphic and the most variable and least
+ P1-Protease Serine protease defence mechanisms and inducing the
+ conserved region in the genome, plays a role
+ production of HSP70 heat shock
+ in influencing intercellular virus spread and
+ proteins [57].
+ determining host range.
+
+ HC-Pro can inhibit host plant gene
+ silencing by binding to double-stranded
+ RNA (dsRNAs) and suppressing Dicer
+ Rich in cysteine protease KLSC and PTK MOBS in HC-Pro and DAG
+ Helper component- processing and the accumulation of
+ motifs, it is essential for aphid MOBS in CP can promote aphid
+ proteinase, HC-Pro 21-nucleotide short interfering RNA
+ transmission transmission of SMV [58].
+ (siRNA) [59]. HC-Pro also plays a
+ significant role in reducing photosynthetic
+ rates after PVY infection in plants [60].
+
+ CI protein is involved in viral replication
+ CI protein possesses ATP through its helicase domain and C-terminal
+ binding and RNA helicase region. The N-terminal sequence is Likely involved in intercellular movement
+ Cylindrical activities, as well as NTPase associated with intercellular movement. It through the formation of cone structures
+ inclusion, CI activity, and is also a may assist in virus genome replication by on plasmodesmata (PD) and interaction
+ component of the viral binding to RNA through its helicase domain with the capsid protein (CP) [61].
+ replication complex and C-terminal region, thereby unwinding
+ RNA double strands.
+
+== page 7 ==
+Biology 2024, 13, 839 7 of 25
+
+ Table 2. Cont.
+
+ Name Protein Description Action Mechanism Related Research
+
+ P3N-PIPO localises to plasmodesmata
+ Transcriptional slippage at a
+ (PD), interacts with the CI protein, and
+ single-nucleotide insertion
+ Regulates viral replication, movement, and facilitates intercellular movement of the
+ P3-Protease site within the P3 cistron
+ pathogenesis. virus in susceptible hosts [62]. P3 is a
+ generates an additional
+ determinant of virulence in soybean
+ peptide, P3N-PIPO
+ mosaic virus (SMV) [63].
+
+ Located at the periphery of
+ infected cells, rich in
+ 6K1 may be involved in intercellular 6K1 inhibits JA-dependent defence and
+ 6K1 hydrophobic amino acids,
+ movement [58,64]. suppresses aphid reproduction [65].
+ and associated with
+ membrane binding
+
+ It plays a crucial role in the
+ translation or replication of VPg exists in various precursor forms, such
+ positive-strand RNA viruses, as 6K2-VPg-NIa-Pro, which is recruited into VPg interacts with the eukaryotic
+ serving as an intrinsically the viral replication complex; VPg-Pro-Pol translation initiation factor 4E (eIF4E),
+ VPg
+ disordered protein, a serves as a primer for replication; VPg playing a crucial role in virus RNA
+ characteristic that endows it covalently binds to the 5′ end of RNA, replication [66,68].
+ with the ability to bind to serving as a determinant of virulence [66,67].
+ multiple proteins
+
+ NIb is also crucial for the formation of the
+ viral replication complexes (VRCs) and is
+ involved in multiple virus-host
+ interactions. For example, NIb acts as an
+ An RNA-dependent RNA Recruited into the Viral Replication Complex inhibitor of host defence responses [69]
+ Nuclear inclusion
+ polymerase responsible for (VRC) through interaction with the VPg and engages in an arms-race-like
+ b-protease, NIb
+ replicating the viral genome domain of 6K2-VPg-Pro. antagonism with NPR1 (Nonexpresser of
+ Pathogenesis-Related Genes 1, which is a
+ major regulatory factor in salicylic
+ acid-mediated plant local and systemic
+ acquired resistance) [70].
+
+ NIa often exists in stable intermediate
+ A cysteine protease with forms, such as the previously mentioned
+ The small ribonucleic acid virus 3C protease
+ trypsin-like activity 6K2-VPg-NIa-Pro [67,71]. NIa also
+ Nuclear Inclusion can cleave hundreds of host proteins to
+ associated with the small participates in RNA replication,
+ a-protease, NIa-Pro facilitate viral infection [71], and NIb is
+ ribonucleic acid virus 3C interacting with viral RNA-dependent
+ released by the NIa protease [69].
+ proteinase RNA polymerase (RdRp) and viral RNA
+ to stimulate viral RNA replication [71].
+
+ CP (Coat Protein) has a conserved DAG
+ motif near the N-terminus of the protein,
+ which is involved in the interaction between
+ The main structural protein of CP and HCPro, associated with aphid Usually plays a role in the production and
+ Coat protein, CP
+ the virion transmission [72]. The coat protein is also spread of symptoms [54].
+ involved in virus replication, movement,
+ symptom expression, RNA encapsidation,
+ and other processes [23,72].
+
+ 2.1.2. Potyvirus Species Infecting Passion Fruit
+
+ There are 15 Potyvirus species that infect passion fruit, including the major ones such
+ as PWV, CABMV, TeMV, and East Asian Passiflora virus (EAPV) (Table 1). The following
+ genome sequence information is known about the virus strains extracted from passion
+ fruit plants.
+ The full genetic profile of PWV-Gld-1, discovered in Australia, is 9681 nucleotides
+ long (excluding the poly(A) tail) and contains two open reading frames (ORFs). This virus
+ is a remarkable example of the polymorphic nature of passion fruit Potyviruses [13]. The
+ full genome sequence of PaVY, isolated from China, is approximately 9681 nt in length,
+ not including the poly(A) tail, encompassing a substantial ORF of 9252 nt and encoding a
+ polyprotein with a total of 3084 amino acids (aa), with untranslated regions at the 5′ and
+ 3′ ends, measuring 169 nt and 257 nt [19]. The sequence length of CABMV from Brazilian
+ passion fruit is ranges from approximately 9800 to 9930 nt, including two untranslated
+ regions but excluding the poly(A) tail [14]. Bean yellow mosaic virus (BYMV), which can
+
+== page 8 ==
+Biology 2024, 13, 839 8 of 25
+
+ infect a broad spectrum of hosts including legumes and lilies, also affects passion fruit. The
+ ability of the PAC-1 strain to infect passion fruit highlights the adaptability of Potyviruses to
+ different hosts. Research suggests that the genetic determinants of BYMV symptoms are
+ located in the N-terminal portion of the CP, a highly variable region among potyviruses,
+ while the 3′ non-coding region (3′-NCR) is critical for host specificity [22,73].
+ TeMV was first discovered in Vietnam and later found in Thailand, Indonesia, and
+ China. In 2018, the complete RNA genome of TeMV (MG944249) was sequenced in China,
+ comprising 10,049 nt (excluding the poly(A) tail) and encoding a polyprotein of 3173 aa
+ (Figure 2) [23]. UPV-KH7-1, which is up to 9670 nt in length, shares 99.36% homology
+ with UPV isolate UGM-19a (FJ896000) and has a total length of 1718 bp [21]. PaCV has
+ been found in France, Germany, and Israel and was initially identified in 2004 in Florida,
+ USA, where it affected passion fruit plants with chlorosis. The International Committee on
+ Taxonomy of Viruses (ICTV) recognised PaCV as a distinct species of the genus Potyvirus
+ in 2008. The complete genome of PaCV spans 9672 bp (excluding the poly(A) tail), and
+ sequence alignment shows the highest similarity to Bean common mosaic necrosis virus
+ (BCMNV) (NC_004047.1) [24]. The soybean mosaic virus (SMV) genome consists of about
+ 9.6 kb of single-stranded, positive-sense, polyadenylated RNA [57].
+ In recent years, new forms of Potyvirus infecting passion fruit have been discovered
+ worldwide, such as EAPDV and PFMoAV. EAPDV, isolated in Japan from 2013 to 2015,
+ consists of 9973 nt and is distantly related to EAPV [27]. In 2019, a new Potyvirus virus
+ was discovered infecting passion fruit in Fujian, China, and named passion fruit severe
+ mosaic-associated virus (PFMoAV). Its complete genome sequence is 9974 nt in length
+ (gene ID: MK449340) [25], and it was found to be possibly related to “passion fruit Vietnam
+ potyvirus”, PVNV-DakNong, from Vietnam. A report in 2021 confirmed this discovery, find-
+ ing that a strain isolated locally in Vietnam (named PaMoV) was identical to PFMoAV [26].
+ The polyprotein-coding regions of the two viruses exhibit 89% nt and 91% aa consistency,
+ and there is a 99% match in both the nt and aa sequences of their CPs [26].
+
+ 2.2. Begomoviruses Infecting Passion Fruit
+
+ The family Geminiviridae features a cluster of icosahedral twin plant DNA viruses
+ with circular single-stranded DNA (ssDNA). The criteria for their differentiation include
+ the range of hosts they can infect, the vectors responsible for their transmission, and
+ the organisation of their genomic sequences; on this basis, they can be classified into
+ 14 genera [74,75]. Begomovirus, a member of the Geminiviridae, is primarily transmitted by
+ the whitefly (Bemisia tabaci) [76]. It is also the genus that infects Passiflora.
+
+ 2.2.1. Begomovirus Genome and Encoded Proteins
+
+ Begomovirus can be further subdivided into monopartite (containing DNA-A) and
+ bipartite (containing DNA-A and DNA-B) types [77]. The monopartite Begomoviruses,
+ which include the DNA-A component, are found infecting passion fruit, with the DNA-A
+ playing a crucial role in viral replication, transcriptional activation, and encapsidation.
+ For instance, passion fruit severe leaf distortion virus (PSLDV) contains five open reading
+ frames (ORFs) within its DNA-A, which is one less than the typical number found in
+ Begomoviruses [34]. In contrast, Euphorbia leaf curl virus (EuLCV), which also infects
+ passion fruit, encodes seven ORFs within its DNA-A [33]. These ORFs are responsible for
+ the production of various proteins that facilitate infection and pathogenicity (Table 3).
+
+== page 9 ==
+Biology 2024, 13, 839 9 of 25
+
+ Table 3. Begomovirus protein species encoded by the genome.
+
+ Name Protein Description Action Mechanism and Related Research
+
+ As the CP protein, it is also involved in the intracellular transport
+ AV1/CP/V1 Coat protein
+ of viral DNA and transmission by insects.
+
+ AV2 is a potent suppressor of Post-Transcriptional Gene Silencing
+ Movement proteins, not present in the
+ AV2/MP/V2 (PTGS) and Transcriptional Gene Silencing (TGS), mediating the
+ bipartite Begomoviruses [77]
+ nuclear export of CP [78,79].
+
+ AC1 is crucial for replication and may play a key role in the
+ AC1/Rep/C1 Replication initiator protein
+ recruitment and assembly of the viral replication mechanisms.
+
+ AC2 is a pathogenic factor that suppresses host defences and is
+ AC2/TrAP/C2 Transcription activator protein also a gene silencing suppressor, interfering with the
+ ubiquitination pathway and jasmonic acid signalling [80].
+ DNA-A
+ C3 can enhance viral replication, increasing the amount of virus
+ AC3/Ren/C3 Replication enhancer protein
+ accumulated in the host [79].
+
+ C4 is a determinant of symptoms and one of the main means of
+ plant defence, with the amino acid sequence of this protein
+ showing the greatest variability. It is involved in the suppression
+ Multifunctional protein, an inhibitor
+ AC4/C4 of RNA silencing (PTGS and TGS) and has the ability to disrupt
+ of RNA silencing.
+ JA (jasmonic acid) signalling [74]. Recent research has found that
+ the C4 protein also participates in regulating the severity of leaf
+ curling during symptom development [81].
+
+ Present in some monopartite viruses, It can suppress transcriptional gene silencing induced by
+ AC5/C5
+ it is a determinant of virulence single-stranded RNA, aiding in viral infection [82–84].
+
+ BV1/NSP Nuclear shuttle protein Involved in the development of symptoms [76].
+
+ BC1/MP Movement protein Involved in viral movement [76].
+ DNA-B
+ Other small ORFs, of
+ Located in the Golgi apparatus, it acts
+ which the largest is It is essential for complete viral infection [78].
+ as an RNA silencing suppressor
+ named V3.
+
+ The genetic diversity of Begomoviruses infecting passion fruit is enhanced by their
+ ability to undergo recombination and pseudo-recombination events. This genetic plasticity
+ can lead to the emergence of new viral strains capable of infecting a wider range of hosts or
+ causing more severe symptoms in passion fruit. For example, recombination events within
+ the Begomovirus population affecting passion fruit have been associated with the emergence
+ of new diseases or the exacerbation of existing ones [85].
+
+ 2.2.2. Begomoviruses Infecting Passion Fruit
+
+ Begomovirus, a member of the family Geminiviridae, is one of the genera that infect
+ passion fruit; members of this genus include passion fruit leaf distortion virus (PLDV) [29],
+ Euphorbia mosaic virus (EuMV) [30], EuLCV, papaya leaf curl Guangdong virus (PaL-
+ CuGdV) [31], tomato yellow leaf curl virus (TYLCV) [86], and 14 others (Table 1). Addition-
+ ally, there are other viruses belonging to the Geminiviridae family that can infect passion
+ fruit, such as giant granadilla malformation virus (GGMV) [33], are also capable of infecting
+ passion fruit.
+ Comparatively, research on Begomovirus infections in passion fruit is sparse, especially
+ when compared to the volume of studies on Potyvirus. The commercial cultivation of
+ passion fruit is currently less affected by the genus Begomovirus, but there is an increasing
+ trend in the severity of the disease as more viruses of this genus are discovered to infect
+ passion fruit. Here, we will list the specific viruses that infect passion fruit and provide
+ information about them. In 2010, a Begomovirus called passion fruit severe leaf distortion
+ virus (PSLDV) was discovered in Brazil that can infect passion fruit. Its DNA-A boasts
+ 5 ORFs corresponding to the CP, replication initiator protein (Rep), transcription activator
+ protein (Trap), replication enhancer protein (Ren), and AC4 genes, while its DNA-B contains
+ two ORFs associated with the movement protein (MP) and nuclear shuttle protein (NSP)
+ genes [34]. Sida mottle Alagoas virus (SiMAV) was discovered to naturally infect passion
+ fruit in 2017 [38]. Passion fruit chlorotic mottle Virus (PCMoV) was discovered in Brazilian
+
+== page 10 ==
+Biology 2024, 13, 839 10 of 25
+
+ passion fruit in 2018, showing a close phylogenetic relationship with both Citrus chlorotic
+ dwarf-associated virus (CCDaV) and Camellia chlorotic dwarf-associated virus (CaCDaV).
+ Due to the large size of the MP they encode (891–921 nt), the genomes of these three viruses
+ are 12–30% larger than those of single-component viruses, and this MP is most closely
+ related to the MP encoded by the DNA-B component of bipartite Begomoviruses. Therefore,
+ Fontenele et al. suggest that the viruses belonging to the PCMoV, CCDaV, and CaCDaV
+ lineages may represent a molecular intermediate in the evolutionary step from monopartite
+ Geminiviruses (~2.7–3 kb) to bipartite Geminiviruses (~5.3 kb) [35].
+ Moreover, a new virus capable of infecting yellow passion fruit was discovered in
+ Colombia in 2016 and named PLDV [29]. In 2017, EuMV was found to naturally infect
+ passion fruit in Florida, USA; this virus has DNA-A (2609 to 2615 nt) and DNA-B (2571 to
+ 2590 nt) [30].
+ There are relatively few reports of Begomoviruses infecting passion fruit in China, with
+ cases of mixed infections with EuLCV and PaLCuGdV in passion fruit found in Taiwan
+ and Fujian [31,33]. In Yunnan Province, China, passion fruit was found to as a new host of
+ Cotton leaf curl Multan virus (CLCuMuV), a single-component Begomovirus with a genome
+ of approximately 2.7 kb and six ORFs [37]. As a monopartite Geminiviruses, EuLCV encodes
+ a total of seven ORFs, including AV1 and AV2 encoded on the viral strand and AC1, AC2,
+ AC3, and AC4 encoded on the complementary strand, and the “special” ORF C5, which is
+ also encoded on the complementary strand [33]. Although Begomoviruses are transmitted
+ by whiteflies, a virus known as Melochia yellow mosaic virus (MelYMV), which naturally
+ infects passion fruit and cannot be transmitted by whiteflies, has also been discovered in
+ Brazil [36].
+
+ 2.3. Viruses of Other Genera Infecting Passion Fruit
+
+ There are 10 other genera and 15 species of viruses that infect Passiflora (Table 1), the
+ most common of which include CMV, PfGSV, and Passiflora latent virus (PLV).
+ CMV is one of the most common viruses infecting passion fruit due to its wide
+ host range and strong transmission capacity [39]. As a typical member of the genus
+ Cucumovirus of the Potyvirus family, CMV is divided into three subgroups, namely, IA, IB,
+ and II [87], with subgroup I predominating in field infections of passion fruit [15]. CMV
+ is an icosahedral, non-enveloped virus, with a triple-component linear positive single-
+ stranded RNA (RNA1, RNA2, RNA3) genome encoding five ORFs, 1a (replicate), 2a, 2b,
+ CP, 3a /MP [88]. RNA1 is responsible for encoding the 1a protein, while RNA2 does the
+ same for the 2a protein. These proteins form the viral replication complex (RC), with 2a
+ containing the RdRp domain and acting as a determinant of symptoms as well [89]. The 2b
+ protein is encoded by the subgenomic RNA4A, which is in turn encoded by the RNA. It is
+ the gene with the most significant variability among the five and has multiple functions as
+ a virulence factor, a suppressor of gene silencing, and a contributor to long-distance viral
+ movement [88,89]. CMV’s CP protein is also encoded by the subgenomic RNA4A [87], and
+ CMV is often accompanied by satellite RNAs [15].
+ Passion fruit mosaic virus (PafMV) and maracuja mosaic virus (MarMV) are among
+ the Tobamoviruses that have been confirmed to infect passion fruit. Viruses of the genus
+ Tobamovirus encode at least four proteins in sequence from the 5′ to the 3′ end: an approxi-
+ mately 130 kDa viral replicase protein containing methyltransferase (MT) and RNA helicase
+ (HEL) domains; a 180 kDa viral replicase protein with an RdRp domain; MP, measuring
+ approximately 30 kDa; and CP, measuring about 17 kDa [90–92]. PafMV and MarMV are
+ closely related, with their genomic RNA containing around 6700 nucleotides, encoding
+ four ORFs. At the amino acid level, the four ORF sequences of PafMV share 78.8% to 81.6%
+ homology with those of MarMV-P [40,41].
+ The hibiscus strain of Citrus leprosis virus C2 (CiLV-C2H), from the genus Cilevirus,
+ was initially found to infect mainly citrus crops such as oranges and was later discovered to
+ infect legumes and passion fruit. In 2022, passion fruit was discovered to be a new host for
+ CiLV-C2H in Hawaii, USA [43]. PfGSV was previously discovered infecting passion fruit
+
+== page 11 ==
+Biology 2024, 13, 839 11 of 25
+
+ in Brazil in 1997 [42]. The PfGSV genome consists of RNA1 and RNA2 molecules. RNA1
+ contains two ORFs encoding RdRp and P29 (putative capsid protein). RNA2 contains five
+ ORFs encoding P15, P13/P11, P61, p24, and MP, respectively [93].
+ Passiflora latent virus (PLV), from the genus Carlavirus, infection of passion fruit has
+ been observed in countries such as Germany, Australia, and the United States, and has
+ recently been reported in Korea and China [94–96]. The PLV genome found in passion fruit
+ is 8386 nt in length (excluding the poly(A) tail), containing six ORFs with features typical
+ of the Carlavirus genus [44,96].
+ In recent years, Lettuce chlorosis virus (LCV) of Crinivirus has also been reported
+ to naturally infect passion fruit, which is found only in the phloem of plants. LCV has
+ a bipartite positive-sense single-stranded RNA genome and is transmitted by whiteflies.
+ Symptoms include mild leaf yellowing, leaf mosaic, leaf deformation, and yellow spots [45].
+ In 2018, Passion fruit symptomless virus (PeSV), belonging to the genus Roymovirus,
+ was isolated from passion fruit plants in Israel. Its genome is 9928 nt long and is most
+ closely related to Rose yellow mosaic virus (RoYMV) [51]. In 2022, a high-throughput
+ sequencing (HTS) survey in Colombia discovered a new virus infecting passion fruit, purple
+ passion fruit leaf distortion virus (PpLDV) of the genus Tymovirus in the family Tymoviridae
+ with a genome of approximately 6.1 kb in length, closely related to the Perilla mosaic virus
+ (PnMV) [47]. Citrus-associated rhabdovirus (CiaRV) was isolated from passion fruit in
+ China, and the P3 protein of CiaRV shares a common origin with the movement protein of
+ Begomovirus, although it belongs to the genus Rhabdovirus [49].
+ Viruses such as Tomato ringspot virus (ToRSV), Passion fruit vein clearing virus
+ (PaVCV), Purple granadilla mosaic virus (PGMV), and PaYMV have been reported to pose
+ less of a risk to passion fruit than viruses such as PVY and CMV, meanwhile having a
+ relatively minor impact on the passion fruit industry. This might be due to several reasons:
+ the Colombian strain of PaYMV and PaVCV may only be transmitted by mechanical means
+ or by grafting [46,48], or they may have a very narrow host range, as is true of PGMV, which
+ only infects Passiflora species [11]; or due to low transmission rates and limited vector
+ ranges, such as the Brazilian strain of PaYMV and PGMV experimentally transmitted by
+ Diabrotica speciosa [48,97]; and ToRSV naturally transmitted by Xiphinema americanum [11].
+ Of course, this does not exclude the possibility that there is a lack of large-scale targeted
+ screening.
+
+ 2.4. Evolutionary Relationships of Taxa
+
+ Figure 3 shows the phylogenetic relationships of the viruses found in passion fruit.
+ All data used in this study were obtained from the NCBI GenBank database (https:
+ //www.ncbi.nlm.nih.gov, accessed on 1 May 2024), as indicated in Table 1 by the se-
+ rial numbers, and the sequence analysed was the CP sequence of the virus. The NCBI
+ database and the cited literature contained 39 different species of viruses. The relationship
+ of different strains of Potyvirus and Begomovirus are explained by this tree. Phylogenetic rela-
+ tionships were established using the Neighbour-Joining method [98]. The resulting optimal
+ tree is illustrated, with branch support values derived from 1000 bootstrap replicates [99].
+ Phylogenetic distances were determined using the Maximum Composite Likelihood ap-
+ proach [100], which measures the variation in nucleotide substitutions at each site. In this
+ study, a dataset of 28 nucleotide sequences was analysed, including all codon positions
+ along with non-coding segments. Prior to analysis, ambiguous sites were removed using
+ the pairwise deletion technique, resulting in a final dataset with 1135 aligned positions. Evo-
+ lutionary analysis was performed utilising the MEGA 11 software (www.megasoftware.net,
+ accessed on 1 May 2024) [101].
+
+== page 12 ==
+Biology 2024, 13, 839 12 of 25
+
+ Figure 3. Phylogenetic tree of viruses infecting Passiflora based on nucleotide sequences of the coat
+ protein (CP) gene.
+
+ 2.5. Viruses Infecting Passion Fruit Around the World
+
+ Brazil is one of the largest producers of yellow passion fruit in the world, where
+ CABMV (previously thought to be PWV) is the most widespread and influential virus [102].
+ Begomovirus viruses have also been detected across Brazilian states, such as PCMoV [35],
+ PLLMV [28], PSLDV [34], MelYMV [36], etc., showing a worsening trend [50]. Addition-
+ ally, PfGSV is widely distributed in Brazil and causes severe damage [42]. In Colombia
+ (Antioquia), the most prevalent viruses infecting purple passion fruit are SMV, PFYMV,
+ CMV, and PpLDV [47]. New viruses spreading in Colombia, such as PfGSV [103] and
+ PLDV [29], have also been found. In Australia, PWV is prevalent [13]. In Vietnam, PWD
+ is primarily caused by PaMoV, followed by EAPV; co-infections with PaMoV and EAPV
+ are common, whereas TeMV infection is rare [26]. In the United States, viruses such as
+ PaCV [24], EuMV [29], PLV [94], and CiLV-C2H [43] have been detected in passion fruit
+ mainly in Florida and Hawaii. In Europe, PaCV and PLV viruses have been reported in
+ France and Germany [24,94].
+ In China, the predominant viruses vary by region. In Guangxi, 385 samples suspected
+ of viral disease were tested, revealing TeMV, EAPV, and CMV, with severe co-infection
+ phenomena [55]. In Guizhou, the main viruses detected were EAPV, PLV, and TeMV, with
+ detection rates of 63.65%, 34.7%, and 1.59%, respectively [104]. In Guangdong, CMV and
+ PaMV were detected [17]. In Fujian, analysis and identification of suspect diseased samples
+ revealed five viruses infecting passion fruit: CMV, TeMV, EAPV, PaLCuGdV, and PLV [49].
+
+== page 13 ==
+Biology 2024, 13, 839 13 of 25
+
+ In Yunnan, four viruses (CMV, TeMV, SMV, and PaLCuGdV) were reported to infect passion
+ fruit for the first time [105]. In parts of Hainan, six viruses were detected in 176 samples
+ tested: CMV, CABYV, EAPV, TeMV, PWV, PaMV, and TYLCV [86].
+ In the future, with advances in genomics and bioinformatics, it is expected that more
+ new viruses that infect passion fruit will be identified. To date, scientists have identified
+ approximately more than 40 viruses that infect passion fruit. Some of these viruses, such
+ as PWV, EAPV, and TeMV, were confirmed early on and are widely distributed in passion
+ fruit-growing areas around the world. In addition, some viruses that originally infected
+ other crops, such as CABMV and CMV, have also become widely distributed in passion
+ fruit-growing areas through various transmission routes. There are also viruses, such as
+ BYMV and ToRSV, that have a relatively small range of spread but affect the healthy growth
+ of passion fruit in various ways and are detrimental to the development of the passion
+ fruit. The structural characteristics of different viruses will help us to understand the
+ properties of different viruses and prepare theoretically for the next steps in virus prevention
+ and control.
+
+ 3. Modes of Transmission of Passion Fruit Viral Diseases
+
+ Understanding the modes of transmission of passion fruit viruses is essential for
+ disease management. The main modes of transmission of various passion fruit viruses
+ are by aphids, whiteflies, mites, and other insect vectors that suck plant sap; by grafting
+ and cutting of infected plants; and by mechanical damage caused by pruning and other
+ agricultural practices [64,106]. Viruses such as PWV (Potyvirus) are primarily transmitted
+ via non-persistent methods by aphids such as Myzus persicae. Aphids can transmit PWV
+ to passion fruit within minutes of acquiring the virus and lose this ability after moulting,
+ which occurs within a short period of time. This mode of transmission is characterised
+ by the rapid spread of the virus without the need for viral replication within the insect,
+ which is typical of PWV in passion fruit [11]. On the other hand, viruses such as PfGSV
+ (Begomovirus) are transmitted by the whitefly vector Bemisia tabaci in a circulatory, persistent
+ manner. The virus circulates within the whitefly and can be transmitted throughout its
+ life stages, from larvae to adult. The Begomovirus CP protein is critical for facilitating
+ intracellular transport of viral DNA, which contributes to efficient transmission [33].
+ The ability of a virus to replicate within an insect vector differentiates persistent
+ transmission into propagative and non-propagative types. For example, tomato yellow leaf
+ curl virus (TYLCV) can replicate within its whitefly vector, resulting in high transmission
+ efficiency. Studies, such as that by Rosen et al., show that a single whitefly can effectively
+ transmit the virus after an acquisition access period as short as 24 h, with transmission
+ efficiency reaching 100% with a small number of whiteflies [107]. Transmission efficiency
+ can be influenced by several factors, including the biology and behaviour of the vector.
+ Research has shown that artificially feeding whiteflies with anti-HSP70 antibodies can
+ enhance TYLCV transmission, suggesting a role for HSP70 in suppressing begomovirus
+ transmission [107].
+ Some passion fruit viruses, such as Citrus leprosis virus C2 (CiLV-C2H), are transmit-
+ ted by the short-palpus mite, Brevipalpus phoenicis. This method of circulatory transmission
+ differs from that of whiteflies and aphids, as the virus moves within the body of the mite
+ and is transmitted to the plant [92]. The transmission of viruses such as passion fruit mosaic
+ virus (PfMV) by whiteflies is an example of non-persistent transmission, where the virus
+ does not replicate within the insect and is mechanically transmitted to the plant [11].
+ Understanding the mechanisms by which the virus spreads is essential for developing
+ effective control measures, which may include controlling insect vector populations or
+ breeding virus-resistant plant varieties to reduce the risk of transmission. In addition, a
+ better understanding of the interaction between viruses and insect vectors may lead to the
+ discovery of new control methods, such as by blocking the process of virus replication or
+ transmission in insects, thereby reducing the damage that the virus causes to plants.
+
+== page 14 ==
+Biology 2024, 13, 839 14 of 25
+
+ 4. Biological Characteristics of Viral Diseases Affecting Passion Fruit
+
+ Virus infections are a significant threat to the health and productivity of passion fruit
+ plants. In the leaves, passion fruit virus can cause symptoms such as deformation, wrin-
+ kling, mottling, distortion, mosaic, and apical necrosis in affected plants, with older leaves
+ usually showing more obvious symptoms [11,12,23,24,44,108]; some of the symptoms are
+ shown in Figure 4. In the fruit, virus can cause mottling, discolouration, reduced fruit
+ diameter, less fruit flesh, lignification of the fruit, and the appearance of black ring-like
+ spots on the skin after ripening [11,23,24,44,96]. The most detrimental effects of these viral
+ infections are the stunted growth and reduced vigour they cause in the host plants. For
+ instance, PWV can cause severe lignification and stunting in infected plants, leading to
+ significant losses in yield and fruit quality.
+
+ Figure 4. Symptoms of TeMV virus infection in passion fruit. (A) Healthy passion fruit leaves.
+ (B–E) Leaf symptoms after infection with TeMV. (F) Fruit after infection with TeMV.
+
+ Symptoms in passion fruit plants are quite variable, depending on the virus and
+ plant variety. Passion fruit ringspot virus (PFRSV) often causes wrinkling, mottling, and
+ distortion of leaves, with more pronounced symptoms on older leaves [12]. In contrast,
+ EAPV typically causes faded green spots and a mosaic pattern, with fruits from infected
+ plants showing prominent indentations [23].
+ TeMV and PWV are known to cause severe wrinkling and abnormal stomatal struc-
+ tures when observed under a Scanning Electron Microscope (SEM), indicating their impact
+ on leaf physiology [109]. Certain viruses, such as Watermelon mosaic virus (WMV), show a
+ preference for certain cultivars, primarily infecting purple passion fruit and causing severe
+ wrinkling [24].
+ Viruses have a significant impact on fruit quality. For example, infection with TeMV
+ significantly reduces the total fat, total acid, and vitamin C content of passion fruit, thereby
+ affecting the nutritional value and marketability of the fruit [57,110].
+ In some cases, the symptoms are more pronounced on the fruit than on the leaves.
+ PfGSV can cause green spots on the fruits and older leaves and, in severe cases, necrotic
+ lesions around the stems, eventually leading to plant death [42]. It is also important to
+ note that some viruses, such as PFRSV, can cause severe mosaic and deformities on young
+ leaves without causing obvious symptoms on the fruit [11]. This emphasis the need for
+ careful monitoring of both leaves and fruit for early detection of viral infections.
+
+== page 15 ==
+Biology 2024, 13, 839 15 of 25
+
+ Knowledge of these symptoms is essential for early detection of viral infections. In
+ addition, the virus also affects the nutritional value and marketability of the fruit. Therefore,
+ the study of the interactions between viruses and plant varieties is essential for effective
+ management strategies to reduce the impact of viruses on the passion fruit.
+
+ 5. Plant Immune Mechanisms and the Mechanisms of Disease Symptom Development
+
+ Plants, including passion fruit, have evolved a sophisticated array of defence mecha-
+ nisms to combat viral invasion. These include innate immunity, RNA interference, inhi-
+ bition of translation, targeted protein degradation via ubiquitination, regulation of gene
+ expression via DNA methylation, protein elimination via autophagy, and the use of key
+ resistance genes [111]. The plant innate immune system is triggered by pattern recognition
+ receptors (PRRs) that identify pathogen-associated molecular patterns (PAMPs) and initiate
+ a series of responses known as pathogen-triggered immunity (PTI). A more specialised
+ response, effector-triggered immunity (ETI), is activated by intracellular nucleotide-binding
+ leucine-rich repeat receptors (NLRs) that recognise specific pathogen effectors [69].
+ In the context of passion fruit, the interplay between PTI and ETI is critical, with reac-
+ tive oxygen species (ROS) playing a pivotal role in early signalling events linking these two
+ immune responses [112]. The ETI response, which often involves a hypersensitive response
+ (HR), is more robust and longer-lasting than the PTI. This response is activated when host
+ R gene product containing nucleotide-binding sites and leucine-rich repeats (NBS-LRR)
+ recognise viral effectors, leading to localised cell death that limits viral spread [113].
+ Pathogenesis-related proteins (PRs), such as PR1, are involved in the plant’s systemic
+ acquired resistance (SAR) and are part of the salicylic acid (SA)-mediated defence signalling
+ pathway, which includes the non-expressor of PR genes (NPR1), a key regulator in the
+ activation of both PTI and ETI [114,115].
+ The symptoms caused by viral infections in plants are varied and complex. One of the
+ reasons for these symptoms is the plant’s immune response to the virus, in particular the
+ HR and necrotic resistance. When the host R gene product recognises the avirulence factors
+ (Avr) of a pathogen, it triggers necrotic cell death at the infection site, thereby sequestering
+ the virus. This response can lead to changes in levels of defensive hormones, including
+ salicylic acid (SA), jasmonic acid (JA), and nitric oxide (NO), as well as an increase in ROS,
+ which, in turn, activates downstream signalling pathways [111,116].
+ Moreover, symptoms such as mottling, mosaic, and yellowing are direct indications
+ of changes in the plant’s photosynthetic pigments. Viral infections can lead to reduced
+ photosynthesis, changes in chloroplast structure, and morphological abnormalities. After
+ infection with CMV, chlorophyll content decreases significantly, and a large number of
+ genes related to photosynthesis and chloroplast components are downregulated in passion
+ fruit [39,117]. In passion fruit infected with viruses such as PVY, the rate of photosynthesis
+ is a reduced due to the effect on enzymes involved in chlorophyll synthesis. Chloroplasts,
+ being a preferred target for viruses, often show accumulation of virus replication complexes
+ (VRCs) in their membrane structures, which lack silencing mechanisms [118]. In PVY, the
+ CP protein is also localised to the chloroplasts of the plant; for example, the TeMV-CP
+ protein acts on chloroplasts, causing pathological changes and leading to patchy and mosaic
+ symptoms in leaves infected with TeMV [119].
+ The immune mechanisms of plants are diverse, but there are few studies on the
+ immune mechanisms of passion fruit. By studying the plant immune system, we will learn
+ more about how plants use intrinsic immune receptors to recognise the mechanisms by
+ which viruses activate defence responses.
+
+ 6. Methods of Controlling Viral Diseases in Passion Fruit
+ 6.1. Selecting Disease-Resistant Varieties
+
+ As one of the original areas of passion fruit production, Brazil has a rich germplasm
+ resource. In 2021, inoculation experiments with CABMV in 128 genotypes of 12 passion
+ fruit species and three interspecific and intraspecific hybrid types, followed by RT-qPCR
+
+== page 16 ==
+Biology 2024, 13, 839 16 of 25
+
+ verification, indicated that P. pohlii and P. bahiensis may be immune to CABMV. P. cincinnata,
+ P. gibertii, P. miersii, and P. mucronata showed greater resistance than P. edulis, P. alata,
+ Passiflora sp., and hybrids. Varieties that were asymptomatic but carried the virus included
+ P. suberosa, P. malacophylla, and P. setacea [102]. However, most CABMV-resistant species lack
+ commercially viable agronomic traits. Therefore, Sandra C. has opted to use backcrossing
+ to restore the genome of the commercial species (P. edulis) [120]. Freitas and others have
+ also shown that intercrossing or backcrossing virus-resistant wild passion fruit resources
+ with commercial varieties results in resistant strains with commendable fruit quality and
+ yield [121–123]. In addition to hybrid breeding, artificial virus inoculation can be used
+ to evaluate the field resistance of seedling lines and identify resistant varieties. Studies
+ have shown that yellow passion fruit has greater disease resistance than purple passion
+ fruit [124].
+
+ 6.2. Agrobacterium-Mediated Genetic Transformation
+ 6.2.1. Against Viruses
+
+ Using target gene fragments (the virus CP gene [125] and NIb gene [126]) through
+ Agrobacterium-mediated genetic transformation to introduce them into passion fruit plants
+ and make the transgenic plants resistant to the virus is a common and effective method of
+ molecular breeding. Trevisan et al. used the CP gene of the PWV to create transgenic yellow
+ passion fruit plants resistant to the virus, with a genetic transformation efficiency of 0.11%
+ to 0.21% [125]. The CP gene transformation of P. alata with CABMV achieved a genetic
+ efficiency of 0.89% [127]. Silva et al. significantly increased the transformation efficiency in
+ passion fruit somatic embryos (anthers) by ultrasound-assisted Agrobacterium-mediated
+ genetic transformation, with immersion in Agrobacterium suspension for 30 s achieving
+ the highest transformation efficiency of 28.26% [128] New breakthroughs have also been
+ made using seeds as plant material for transformation, where wounds were wrapped with
+ parafilm and plants were kept in the dark for 15 days, achieving a regeneration efficiency
+ of 86% and a transformation efficiency of 29% [129].
+
+ 6.2.2. Against Vector Insects
+
+ Introducing the Tma12 gene, encoding an insecticidal protein, toxic to the white-
+ fly species B. tabaci, from edible fern plants into cotton protected plants from whitefly-
+ transmitted cotton leaf curl virus, while being non-toxic to ladybugs (natural enemies of
+ whiteflies) and rats, indicating minimal ecological impact [130]. Alternatively, the neuro-
+ toxin (Hvt) from spiders that prey on insects and the lectin from onion leaves, expressed
+ in the phloem, resulted in almost 100% mortality of whiteflies and had a similar effect on
+ aphids [131]. Since most hemipteran insects, such as whiteflies and aphids, feed on the
+ nutrient-rich phloem, regulating phloem-localised circulation through methods such as con-
+ trolling phloem proteins (P-proteins) and callose (β-1,3-glucan) to restrict virus movement
+ is an effective strategy. Reducing levels of β-sitosterol (essential for aphid ingestion) to
+ reduce aphid reproduction rates and increasing the accumulation of secondary metabolites
+ in phloem sap to limit aphid feeding and reproduction are other methods [132].
+ Utilising insecticidal proteins to kill insects that feed on plants is one way to block
+ virus transmission by insects. For the plants themselves, increasing jasmonate levels
+ (jasmonic acid, or JA, and methyl jasmonate, or MeJa) to defend against insect feeding
+ could be another breeding approach. The oxylipin pathway in passion fruit, in which
+ the key member PfAOS is derived from AOS-derived jasmonates, is involved in the
+ plant’s defence against pests [133], but studies on this topic are still relatively scarce in
+ passion fruit.
+
+ 6.3. RNAi in Antiviral Applications
+
+ RNA interference (RNAi) has the potential to provide broad protection against a
+ number of genetically engineered viruses. In research conducted by Hameed et al. [134],
+ an expression cassette (Ec1/p5941) incorporating the most invariant nucleotide sequences
+
+== page 17 ==
+Biology 2024, 13, 839 17 of 25
+
+ of the coat protein genes of potato virus X (PVX), potato virus Y (PVY), and potato virus
+ S (PVS) was constructed to elicit expression of short hairpin RNAs in transgenic potato
+ plants and induce RNAi-mediated resistance [134]. This study established a practical RNAi
+ strategy to achieve broad-spectrum resistance against multiple viruses. As passion fruit
+ often suffers severe losses due to simultaneous infection by multiple viruses, we could
+ consider adopting this strategy to achieve broad-spectrum disease resistance.
+ Currently, there are still few studies on RNAi technology breeding in passion fruit
+ (no results found in NCBI or through web searches), but some analyses of microRNAs
+ (miRNAs) involved in RNAi have been performed. Paul et al. identified 28 conserved
+ passion fruit miRNAs, belonging to 17 miRNA families, most of which are 21 nucleotides
+ long [135]. The miR166 family had the largest number of members and most of the
+ identified target proteins, including those involved in developmental, metabolic, and
+ defence/stress response signalling pathways such as SQUAMOSA promoter-binding, class
+ III HD-Zip, NAC, Scarecrow, APETALA2, auxin response factors, MYB, and superoxide
+ dismutase, provide a basis for miRNA research in the breeding of disease-resistant passion
+ fruit [135,136].
+
+ 6.4. Physical Control
+
+ Physical control focuses mainly on prevention. By understanding the modes of virus
+ transmission, the following measures can be taken: (1) Selection of virus-free seedlings is
+ critical in production; it is essential to select robust seedlings that do not carry viruses. In
+ the commercialisation of passion fruit, propagation by cuttings is predominant, accounting
+ for over 90%, but this method of propagation can lead to varietal degeneration and virus
+ transmission. Therefore, the development of virus elimination techniques for passion fruit
+ is essential. The use of cryotherapy by vitrification for 0.8~1.0mm shoot tips of passion
+ fruit has been proven effective, with a virus elimination rate of 100%, and the highest
+ survival and regeneration rates of 83.3% and 60%, respectively [119]. (2) Timely removal of
+ infection sources in the field, such as annual clearing of orchards to remove weeds and dead
+ branches, thus reducing the breeding of pests and diseases. (3) Not planting near crops
+ of different families such as Leguminosae, Cucurbitaceae, Solanaceae, etc. (4) Employing
+ measures such as insect-proof barriers, nets, and traps to control intermediate hosts of the
+ virus. (5) Ensuring that pruning tools are disinfected to prevent mechanical transmission of
+ the virus.
+
+ 6.5. Chemical Control of Viruses
+
+ In the past, various insecticides, such as neonicotinoids, organophosphates, organochlo-
+ rines, carbamates, pyrethroids, abamectin, and spiromesifen, have been used against white-
+ flies and aphids [137,138]. For controlling the Passion fruit green spot virus, acaricides
+ such as hexythiazox and fenpyroximate have proven effective [11]. However, insects are
+ increasingly developing resistance to both traditional and novel compounds. In 2010,
+ whitefly populations from south-eastern China were found to have high levels of resistance
+ to pyrethroids and neonicotinoids (such as imidacloprid and thiamethoxam) [139]. A 2018
+ report indicated that the MED cryptic species of Chinese whitefly has developed resistance
+ to cyantraniliprole [140]. Long-term and excessive use can not only lead to resistance
+ in insects but also potentially harm the environment. It is therefore advisable to select
+ new environmentally friendly insecticides. The PA1b peptide (pea albumin 1, subunit b)
+ extracted from legume seeds has shown potential as a plant-derived insecticide and has
+ been shown to have insecticidal activity against some aphids and is harmless to humans
+ and mammals [141].
+ Furthermore, choosing agents that directly inhibit viruses and using Plant Resistance
+ Inducers (PRIs), also known as Plant Immunity Agents, is also a good approach [137,139].
+ In terms of viral inhibitors, agents such as validamycin·morantel (Jiangxi Heyi Chemical
+ Co., Ltd., Jiujiang, China), morantel hydrochloride (Henan Siyuan Biotechnology Co., Ltd.,
+ Luohe, China), and a 4% solution of xinaomycin, a nucleoside antibiotic (Henan Jiyuan
+
+== page 18 ==
+Biology 2024, 13, 839 18 of 25
+
+ Baiyun Industrial Co., Ltd., Jiyuan, China), were ideal for controlling passion fruit flower
+ mosaic virus [142]. In the case of high disease index, the control effect was still more
+ than 57% after 30 days of application. In addition, 20% Morantel hydrochloride has been
+ shown to be effective against CMV-infected passion fruit by significantly reducing the
+ expression of the CMV CP gene, and upregulation of disease-resistance related genes [117].
+ Polysaccharide PRIs, such as chitosan (CS) and phosphate cross-linked chitosan (PCS),
+ extracted from fungal cell walls and arthropod exoskeletons, inhibit CMV and enhance the
+ expression of defence-related enzymes [143,144].
+ In antiviral research, apart from chitosan and β-glucan, other agents such as amino-
+ oligosaccharide [117], lentinan (LNT), and sulfated lentinan (sLNT) [145], Ningnanmycin [146],
+ dufulin (an α-aminophosphonate), and cytosine peptoid are also being investigated for
+ inducing plant immunity [147]. Ferulic acid derivatives, chalcones, pentadienone, quina-
+ zolinone, ketone, and vanillin derivatives are also explored as antiviral agents [148].
+
+ 6.6. Mild Strain Cross-Protection
+
+ Utilising attenuated strains to inoculate plants can induce specific antibodies in the
+ plants, protecting them from more severe damage caused by the same virus. This method
+ is known as Mild Strain Cross-Protection (MSCP). The key to the production of attenuated
+ strains in the genus Potyvirus is their HC-Pro. Using the four conserved motifs of EAPV-
+ TW HC-Pro, double mutants of EAPV (EAPV I8N397 and I181N397) were constructed that
+ effectively controlled EAPV strains in Taiwan and Vietnam [149]. In the studying of PaMoV
+ virus strains, single or double amino acid mutations were also made in the N-terminal
+ conserved motif of HC-Pro, ultimately finding that the RNA silencing suppression (RSS)
+ of PaMoV-E53I181 was inhibited, providing good protection for passion fruit [150]. In
+ researching attenuated CMV strains, specific amino acid positions of the 2b protein are
+ often mutated. The 2b protein of CMV is a key determinant for attenuating toxicity, a
+ multifunctional protein that suppresses RNA silencing and counteracts salicylic acid (SA)-
+ mediated host basal resistance [151,152]. Wang et al. also generated attenuated TeMV
+ mutants by inducing selective mutations at key positions in the conserved FRNK motif of
+ HC-Pro [153]. These mutants were capable of pervasively infecting the health of passion
+ fruit plants without causing apparent symptoms and effectively prevented subsequent
+ infection by virulent TeMV strains.
+ However, MSCP has its drawbacks. In the last century, pioneering research in Australia
+ using mild strains for cross-protection effectively controlled PWV, but it was reported that
+ as more severe strains emerged, they could overcome the protection of the mild strains
+ and, in combination with CMV infection, lead to synergistic effects causing apical necrosis
+ disease and other problems [11].
+ The results of this research will not only improve the efficiency of disease management
+ in passion fruit but also identify more anti-virus passion fruit species. By inoculating atten-
+ uated strains and the controlling novel pathogens, the impact of the virus on the passion
+ fruit can be reduced, protecting growers’ economic interests and providing consumers with
+ healthier and safer food choices. In addition, as molecular biology technology advances,
+ there may be more gene editing solutions for specific viruses in the future to enhance the
+ natural resistance of passion fruit.
+
+ 7. Conclusions
+
+ In recent years, significant progress has been made in understanding passion fruit
+ viruses, including virus classification, modes of transmission, infection cycles, and preven-
+ tion methods. Scientists have used molecular biology to analyse the genome sequences
+ of viruses such as PaVY, TeMV, and BYMV in the genus Potyvirus, and GGMV, PSLDV,
+ and PLDV in the genus Begomovirus. These studies have revealed the genetic structure
+ of the viruses and the interaction between the viruses and plants. However, prevention
+ remains a challenge due to virus variability and multiple modes of transmission, including
+ insect vectors. Future research will focus on analysing the genetic structure and pathogenic
+
+== page 19 ==
+Biology 2024, 13, 839 19 of 25
+
+ mechanism of the virus; exploring efficient, environmentally friendly control methods
+ such as RNAi technology and nanoparticle delivery; and strengthening interdisciplinary
+ collaboration. Recognising the complexity and long-term nature of prevention, comprehen-
+ sive and multi-level strategies need to be implemented, taking into account environmental
+ sustainability. Although progress has been made, the challenges remain significant and
+ will require continued basic research, exploration of new treatments, interdisciplinary
+ cooperation, and environmental protection for the sustainable development of the passion
+ fruit industry.
+
+ Author Contributions: Conceptualisation, W.W. and Y.X.; methodology, J.W.; software, T.H.; vali-
+ dation, W.X., B.W. and D.H.; formal analysis, Y.T.; investigation, S.Z.; data curation, J.D.; writing—
+ original draft preparation, W.W.; writing—review and editing, F.M.; visualisation, S.Z.; supervision,
+ S.S.; project administration, X.Z.; funding acquisition, X.Z. All authors have read and agreed to the
+ published version of the manuscript.
+
+ Funding: This work was supported by the Hainan Province Science and Technology Special Fund
+ (ZDYF2024XDNY154, ZDYF2024XDNY281), the Central Public-interest Scientific Institution Basal Re-
+ search Fund (No. 1630012024010), and the National Natural Science Foundation of China (32260737).
+
+ Institutional Review Board Statement: Not applicable.
+
+ Informed Consent Statement: Not applicable.
+
+ Data Availability Statement: No new data were created or analyzed in this study.
+
+ Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+
+1. Santos, E.A.; Souza, M.M.; Abreu, P.P.; Da Conceição, L.D.H.C.S.; Araújo, I.S.; Viana, A.P.; De Almeida, A.-A.F.; Freitas, J.C.D.O.
+ Confirmation and characterization of interspecific hybrids of Passiflora L. (Passifloraceae) for ornamental use. Euphytica 2012,
+ 184, 389. [CrossRef]
+2. Xia, Z.; Huang, D.; Zhang, S.; Wang, W.; Ma, F.; Wu, B.; Xu, Y.; Xu, B.; Chen, D.; Zou, M.; et al. Chromosome-scale genome
+ assembly provides insights into the evolution and flavor synthesis of passion fruit (Passiflora edulis Sims). Hortic. Res. 2021, 8, 14.
+ [CrossRef]
+3. Song, S.; Zhang, D.; Ma, F.; Xing, W.; Huang, D.; Wu, B.; Chen, J.; Chen, D.; Xu, B.; Xu, Y. Genome-Wide Identification and
+ Expression Analyses of the Aquaporin Gene Family in Passion Fruit (Passiflora edulis), Revealing PeTIP3-2 to Be Involved in
+ Drought Stress. Int. J. Mol. Sci. 2022, 23, 5720. [CrossRef] [PubMed]
+4. Costa, J.L.; Jesus, O.N.D.; Oliveira, G.A.F.; Oliveira, E.J.D. Effect of selection on genetic variability in yellow passion fruit. Crop
+ Breed. Appl. Biotechnol. 2012, 12, 253–260. [CrossRef]
+5. Li, W.; Li, C.J.; Zhang, S.F.; Huang, B. Research progress on the nutritional quality and functional substances of passionflower and
+ its application. J. China Agric. Univ. 2022, 27, 79–92. [CrossRef]
+6. Shi, B.B.; Yuan, Q.F.; Li, S.P. Research Progress on Nutrition and Functional Components of Passiflora coerulea. Guizhou Agric. Sci.
+ 2019, 47, 95–98.
+7. Fonseca, A.M.A.; Geraldi, M.R.; Junior, M.R.M.; Silvestre, A.J.D.; Rocha, S.M. Purple passion fruit (Passiflora edulis f. edulis): A
+ comprehensive review on the nutritional value, phytochemical profile and associated health effects. Food Res. Int. 2022, 160,
+ 111665. [PubMed]
+8. Kim, M.; Lim, H.S.; Lee, H.H.; Kim, T.H. Role Identification of Passiflora Incarnata Linnaeus: A Mini Review. J. Menopausal Med.
+ 2017, 23, 156–159. [CrossRef]
+9. Chen, G.L. Production status and cultivation management of passionflower in Taiwan. Fujian Fruit 1991, 4, 26–27.
+10. Zhang, C.; Jiang, J.; Chen, S.; Wang, F. Telosma mosaic virus: An emerging plant RNA virus causing production loss in passion
+ fruit across Asia. Plant Pathol. 2023, 73. [CrossRef]
+11. Fischer, I.H.; Rezende, J.A. Diseases of passion flower (Passiflora spp.). Pest Technol. 2008, 2, 1–19.
+12. Luo, J.S.; Zhou, Z.E.; Wang, L.S.; Chen, Z.D.; Wu, Z.J.; Lin, R.Y. Occurrence and Prevention and Control Suggestion of Virus
+ Diseases of Passion Fruit. Southeast Hortic. 2019, 7, 36–40.
+13. Fukumoto, T.; Nakamura, M.; Wylie, S.J.; Chiaki, Y.; Iwai, H. Complete nucleotide sequence of a new isolate of passion fruit
+ woodiness virus from Western Australia. Arch. Virol. 2013, 158, 1821–1824. [CrossRef]
+14. Barros, D.R.; Alfenas-Zerbini, P.; Beserra, J.E., Jr.; Antunes, T.F.; Zerbini, F.M. Comparative analysis of the genomes of two isolates
+ of cowpea aphid-borne mosaic virus (CABMV) obtained from different hosts. Arch. Virol. 2011, 156, 1085–1091. [CrossRef]
+15. Yan, J.W.; Yuan, Q.F.; Peng, Z.J.; Wang, L.J.; Xie, P.; Chen, N.; Ma, Y.H. Research Progress on Viruses of Passionfruit. Chin. J. Trop.
+ Agric. 2018, 38, 85–94.
+16. De Wijs, J.J. A virus causing ringspot of Passiflora edulis in the Ivory Coast. Ann. Appl. Biol. 1974, 77, 33–40. [CrossRef]
+
+== page 20 ==
+Biology 2024, 13, 839 20 of 25
+
+17. Song, R.N.; Hou, Y.X.; Cui, M.D.; Feng, Y.; Han, Q.X.; Rao, X.Q. Detection of virus infecting passion fruit in Guangdong. J.
+ Zhongkai Univ. Agric. Eng. 2020, 33, 11–15. [CrossRef]
+18. Camelo-Garcia, V.M.; Esquivel-Fariña, A.; Ferro, C.G.; Kitajima, E.W.; Rezende, J.A.M. Strongylodon macrobotrys: New host of
+ soybean mosaic virus in Brazil. Plant Dis. 2021, 105, 1573. [CrossRef]
+19. Chen, B.; Wu, D.; Zheng, H.; Li, G.; Cao, Y.; Chen, J.; Yan, F.; Song, X.; Lin, L. Complete genome sequence of Passiflora virus Y
+ infecting passion fruit in China. Arch. Virol. 2021, 166, 1489–1493. [CrossRef]
+20. Iwai, H.; Terahara, R.; Yamashita, Y.; Ueda, S.; Nakamura, M. Complete nucleotide sequence of the genomic RNA of an
+ Amami-O-shima strain of East Asian Passiflora potyvirus. Arch. Virol. 2006, 151, 1457–1460. [CrossRef]
+21. Mbeyagala, E.K.; Maina, S.; Macharia, M.W.; Mukasa, S.B.; Holton, T. Illumina sequencing reveals the first near-complete genome
+ sequence of Ugandan Passiflora virus. Microbiol. Resour. Announc. 2019, 8, e00358-19. [CrossRef]
+22. Kehoe, M.A.; Coutts, B.A.; Buirchell, B.J.; Jones, R.A. Plant virology and next generation sequencing: Experiences with a Potyvirus.
+ PLoS ONE 2014, 9, e104580. [CrossRef] [PubMed]
+23. Yang, K.; Yan, H.; Song, L.; Jin, P.; Miao, W.; Cui, H. Analysis of the complete genome sequence of a potyvirus from passion fruit
+ suggests its taxonomic classification as a member of a new species. Arch. Virol. 2018, 163, 2583–2586. [CrossRef]
+24. Fresnillo, P.; Jover-Gil, S.; Samach, A.; Candela, H. Complete genome sequence of an isolate of Passiflora chlorosis virus from
+ passion fruit (Passiflora edulis Sims). Plants 2022, 11, 1838. [CrossRef] [PubMed]
+25. Xie, L.; Gao, F.; Zheng, S.; Zhang, X.; Zhang, L.; Li, T. Molecular characterization of a new potyvirus infecting passion fruit. Arch.
+ Virol. 2019, 164, 1903–1906. [CrossRef]
+26. Do, D.H.; Chong, Y.H.; Ha, V.C.; Cheng, H.W.; Chen, Y.K.; Bui, T.N.; Nguyen, T.B.; Yeh, S.D. Characterization and Detection of
+ Passiflora Mottle Virus and Two Other Potyviruses Causing Passionfruit Woodiness Disease in Vietnam. Phytopathology 2021, 111,
+ 1675–1685. [CrossRef] [PubMed]
+27. Riska, Y.; Inudo, K.; Nakamura, M.; Fukumoto, T.; Takushi, T.; Fuji, S.-I.; Iwai, H. East Asian Passiflora distortion virus: A novel
+ potyvirus species causing deformation of passion fruits in Japan. J. Gen. Plant Pathol. 2019, 85, 221–231. [CrossRef]
+28. Novaes, Q.S.; Freitas-Astua, J.; Yuki, V.A.; Kitajima, E.W.; Camargo, L.E.A.; Rezende, J.A.M. Partial characterization of a bipartite
+ begomovirus infecting yellow passion flower in Brazil. Plant Pathol. 2003, 52, 648–654. [CrossRef]
+29. Vaca-Vaca, J.C.; Carrasco-Lozano, E.C.; López-López, K. Molecular identification of a new begomovirus infecting yellow passion
+ fruit (Passiflora edulis) in Colombia. Arch. Virol. 2017, 162, 573–576. [CrossRef]
+30. Polston, J.E.; Londoño, M.A.; Cohen, A.L.; Padilla-Rodriguez, M.; Rosario, K.; Breitbart, M. Genome sequence of Euphorbia
+ mosaic virus from passionfruit and Euphorbia heterophylla in Florida. Genome Announc. 2017, 5, e01714-16. [CrossRef]
+31. Cheng, Y.H.; Deng, T.C.; Chen, C.C.; Chiang, C.H.; Chang, C.A. First report of Euphorbia leaf curl virus and Papaya leaf curl
+ Guangdong virus on Passion Fruit in Taiwan. Plant Dis. 2014, 98, 1746. [CrossRef]
+32. Chen, L.J.; Sun, D.L.; Lu, Y.L.; An, Y.X. First report of ramie mosaic virus on passion fruit in Guangdong, southern China. J. Plant
+ Pathol. 2020, 102, 1305. [CrossRef]
+33. Li, J.Y. Pathogenicity Analysis of Papaya Leaf Curl Guangdong Virus and Euphorbia Leaf Curl Virus. Master’s Thesis, Fujian
+ Agriculture and Forestry University, Fuzhou, China, 2022. [CrossRef]
+34. Ferreira, S.S.; Barros, D.R.; De Almeida, M.R.; Zerbini, F.M. Characterization of Passionfruit severe leaf distortion virus, a novel
+ begomovirus infecting passionfruit in Brazil, reveals a close relationship with tomato-infecting begomoviruses. Plant Pathol. 2010,
+ 59, 221–230. [CrossRef]
+35. Fontenele, R.S.; Abreu, R.A.; Lamas, N.S.; Alves-Freitas, D.M.T.; Vidal, A.H.; Poppiel, R.R.; Melo, F.L.; Lacorte, C.; Martin, D.P.;
+ Campos, M.A.; et al. Passion fruit chlorotic mottle virus: Molecular characterization of a new divergent geminivirus in Brazil.
+ Viruses 2018, 10, 169. [CrossRef] [PubMed]
+36. Spadotti, D.M.A.; Bello, V.H.; Favara, G.M.; Stangarlin, O.S.; Krause-Sakate, R.; Rezende, A.M. Passiflora edulis: New natural host
+ of Melochia yellow mosaic virus in Brazil. Australas. Plant Dis. 2019, 14, 23. [CrossRef]
+37. Tang, Y.; He, Z.; Zhou, G. Passiflora edulis is a new host of Cotton leaf curl Multan virus-betasatellite complex in China. Can. J.
+ Plant Pathol. 2020, 42, 493–498. [CrossRef]
+38. Mituti, T.; Spadotti, D.M.A.; Narita, N.; Rezende, J.A.M. First report of Sida mottle Alagoas virus infecting Passiflora edulis in
+ Brazil. Plant Dis. 2019, 103, 169. [CrossRef]
+39. Chen, L.; Sun, D.; Zhang, X.; Shao, D.; Lu, Y.; An, Y. Transcriptome analysis of yellow passion fruit in response to cucumber
+ mosaic virus infection. PLoS ONE 2021, 16, e0247127. [CrossRef]
+40. Song, Y.S.; Ryu, K.H. The complete genome sequence and genome structure of passion fruit mosaic virus. Arch. Virol. 2011, 156,
+ 1093–1095. [CrossRef]
+41. Song, Y.S.; Min, B.E.; Hong, J.S.; Rhie, M.J.; Kim, M.J.; Ryu, K.H. Molecular evidence supporting the confirmation of maracuja
+ mosaic virus as a species of the genus Tobamovirus and production of an infectious cDNA transcript. Arch. Virol. 2006, 151,
+ 2337–2348. [CrossRef]
+42. Kitajima, E.W.; Rezende, J.A.; Rodrigues, J.C. Passion fruit green spot virus vectored by Brevipalpus phoenicis (Acari: Tenuipalpidae)
+ on passion fruit in Brazil. Exp. Appl. Acarol. 2003, 30, 225–231. [CrossRef]
+43. Olmedo Velarde, A.; Roy, A.; Larrea-Sarmiento, A.; Wang, X.; Padmanabhan, C.; Nunziata, S.; Nakhla, M.K.; Hu, J.; Melzer, M.
+ First report of the hibiscus strain of citrus leprosis virus C2 infecting passionfruit (Passiflora edulis). Plant Dis. 2022, 106, 2539.
+ [CrossRef] [PubMed]
+
+== page 21 ==
+Biology 2024, 13, 839 21 of 25
+
+44. Spiegel, S.; Zeidan, M.; Sobolev, I.; Beckelman, Y.; Holdengreber, V.; Tam, Y.; Bar Joseph, M.; Lipsker, Z.; Gera, A. The complete
+ nucleotide sequence of Passiflora latent virus and its phylogenetic relationship to other carlaviruses. Arch. Virol. 2007, 152,
+ 181–189. [CrossRef] [PubMed]
+45. Vidal, A.H.; Lacorte, C.; Sanches, M.M.; Alves-Freitas, D.M.T.; Abreu, E.F.M.; Pinheiro-Lima, B.; Rosa, R.C.C.; Jesus, O.N.;
+ Campos, M.A.; Felix, G.P.; et al. Occurrence of lettuce chlorosis virus in Passiflora spp. in Brazil. J. Plant Pathol. 2021, 103, 443–447.
+ [CrossRef]
+46. Crestani, O.A.; Kitajima, E.W.; Lin, M.T.; Marinho, V.L. Passion fruit yellow mosaic virus, a new tymovirus found in Brazil.
+ Phytopathology 1986, 76, 951–955. [CrossRef]
+47. Cardona, D.; Restrepo, A.; Higuita, M.; Gallo, Y.; Marin, M.; Gutiérrez, P. Natural infection of purple passion fruit (Passiflora edulis
+ f. edulis) by a novel member of the family Tymoviridae in Colombia. Acta Virol. 2022, 66, 254–262. [CrossRef]
+48. Pares, R.D.; Martin, A.B.; Morrison, W. Rhabdovirus-like particles in passion fruit. Australas. Plant Pathol. 1983, 12, 51–52.
+ [CrossRef]
+49. Zhang, S.; Huang, A.; Zhou, X.; Li, Z.; Dietzgen, R.G.; Zhou, C.; Cao, M. Natural Defect of a Plant Rhabdovirus Glycoprotein
+ Gene: A Case Study of Virus-Plant Coevolution. Phytopathology 2021, 111, 227–236. [CrossRef]
+50. Vidal, A.H.; Lacorte, C.; Sanches, M.M.; Alves-Freitas, D.M.T.; Abreu, E.F.M.; Pinheiro-Lima, B.; Rosa, R.C.C.; Jesus, O.N.; Campos,
+ M.A.; Felix, G.P.; et al. Characterization of Cucurbit Aphid-Borne Yellows Virus (CABYV) from Passion Fruit in Brazil: Evidence
+ of a Complex of Species within CABYV Isolates. Viruses 2023, 15, 410. [CrossRef] [PubMed]
+51. Jover-Gil, S.; Beeri, A.; Fresnillo, P.; Samach, A.; Candela, H. Complete genome sequence of a novel virus, classifiable within the
+ Potyviridae family, which infects passion fruit (Passiflora edulis). Arch. Virol. 2018, 163, 3191–3194. [CrossRef]
+52. Gu, P.P. Biological Characteristics of TeMV and Omics Analysis of Passiflora edulis Infected by TeMV. Master’s Thesis, Gannan
+ Normal University, Ganzhou, China, 2023. Available online: https://d.wanfangdata.com.cn/thesis/D03261157 (accessed on 1
+ March 2024).
+53. Adams, M.J.; Antoniw, J.F.; Fauquet, C.M. Molecular criteria for genus and species discrimination within the family Potyviridae.
+ Arch. Virol. 2005, 150, 459–479. [CrossRef]
+54. Adams, M.J.; Antoniw, J.F.; Beaudoin, F. Overview and analysis of the polyprotein cleavage sites in the family Potyviridae. Mol.
+ Plant Pathol. 2005, 6, 471–487. [CrossRef] [PubMed]
+55. Xie, L.; Gao, F.; Shen, J.; Zhang, X.; Zheng, S.; Zhang, L.; Li, T. Molecular characterization of two recombinant isolates of telosma
+ mosaic virus infecting Passiflora edulis from Fujian Province in China. PeerJ 2020, 8, e8576. [CrossRef] [PubMed]
+56. Xie, L.; Zhang, X.; Zheng, S.; Zhang, L.; Li, T. Molecular Identification and Specific Detection of Telosma mosaic virus Infecting
+ Passion Fruit. Scientia Agricultura Sinica. 2017, 50, 4725–4734.
+57. Rohozková, J.; Navrátil, M. P1 peptidase—A mysterious protein of family Potyviridae. J. Biosci. 2011, 36, 189–200. [CrossRef]
+ [PubMed]
+58. Hajimorad, M.R.; Domier, L.L.; Tolin, S.A.; Whitham, S.A.; Saghai Maroof, M.A. Soybean mosaic virus: A successful potyvirus
+ with a wide distribution but restricted natural host range. Mol. Plant Pathol. 2018, 19, 1563–1579. [CrossRef]
+59. Fukuzawa, N.; Itchoda, N.; Ishihara, T.; Goto, K.; Masuta, C.; Matsumura, T. HC-Pro, a potyvirus RNA silencing suppressor,
+ cancels cycling of Cucumber mosaic virus in Nicotiana benthamiana plants. Virus Genes 2010, 40, 440–446. [CrossRef]
+60. Tu, Y.; Jin, Y.; Ma, D.; Li, H.; Zhang, Z.; Dong, J.; Wang, T. Interaction between PVY HC-Pro and the NtCF1β-subunit reduces the
+ amount of chloroplast ATP synthase in virus-infected tobacco. Sci. Rep. 2015, 5, 15605. [CrossRef]
+61. Deng, P.; Wu, Z.; Wang, A. The multifunctional protein CI of potyviruses plays interlinked and distinct roles in viral genome
+ replication and intercellular movement. Virol. J. 2015, 12, 141. [CrossRef]
+62. Geng, C.; Cong, Q.Q.; Li, X.D.; Mou, A.L.; Gao, R.; Liu, J.L.; Tian, Y.P. Developmentally regulated plasma membrane protein of
+ Nicotiana benthamiana contributes to potyvirus movement and transports to plasmodesmata via the early secretory pathway and
+ the actomyosin system. Plant Physiol. 2015, 167, 394–410. [CrossRef]
+63. Luan, H.; Shine, M.B.; Cui, X.; Chen, X.; Ma, N.; Kachroo, P.; Zhi, H.; Kachroo, A. The Potyviral P3 Protein Targets Eukaryotic
+ Elongation Factor 1A to Promote the Unfolded Protein Response and Viral Pathogenesis. Plant Physiol. 2016, 172, 221–234.
+ [CrossRef]
+64. Zhang, L.; Ren, T.L.; Liu, Y.; Sun, P.P.; Ma, J.; Narisu, L.I.Z.N. Research progress of melon virus. China Fruits 2023, 4, 24–30.
+ [CrossRef]
+65. Bera, S.; Arena, G.D.; Ray, S.; Flannigan, S.; Casteel, C.L. The Potyviral Protein 6K1 Reduces Plant Proteases Activity during
+ Turnip mosaic virus Infection. Viruses 2022, 14, 1341. [CrossRef] [PubMed]
+66. Jun, J.; Jean-François, L. The genome-linked protein VPg of plant viruses—a protein with many partners. Curr. Opin. Virol. 2011,
+ 1, 347–354.
+67. Sabharwal, P.; Srinivas, S.; Savithri, H.S. Mapping the domain of interaction of PVBV VPg with NIa-Pro: Role of N-terminal
+ disordered region of VPg in the modulation of structure and function. Virology 2018, 524, 18–31. [CrossRef]
+68. Léonard, S.; Plante, D.; Wittmann, S.; Daigneault, N.; Fortin, M.G.; Laliberté, J.F. Complex formation between potyvirus VPg and
+ translation eukaryotic initiation factor 4E correlates with virus infectivity. J. Virol. 2000, 74, 7730–7737. [CrossRef] [PubMed]
+69. Shen, W.; Shi, Y.; Dai, Z.; Wang, A. The RNA-Dependent RNA Polymerase NIb of Potyviruses Plays Multifunctional, Contrasting
+ Roles during Viral Infection. Viruses 2020, 12, 77. [CrossRef]
+
+== page 22 ==
+Biology 2024, 13, 839 22 of 25
+
+70. Liu, J.; Wu, X.; Fang, Y.; Liu, Y.; Bello, E.O.; Li, Y.; Xiong, R.; Li, Y.; Fu, Z.Q.; Wang, A.; et al. A plant RNA virus inhibits NPR1
+ sumoylation and subverts NPR1-mediated plant immunity. Nat. Commun. 2023, 14, 3580. [CrossRef]
+71. Xiao, H.; Lord, E.; Sanfaçon, H. Proteolytic Processing of Plant Proteins by Potyvirus NIa Proteases. J. Virol. 2022, 96, e0144421.
+ [CrossRef] [PubMed]
+72. Martínez-Turiño, S.; García, J.A. Potyviral coat protein and genomic RNA: A striking partnership leading virion assembly and
+ more. Adv. Virus Res. 2020, 108, 165–211. [CrossRef]
+73. Parrella, G.; Lanave, C. Identification of a new pathotype of Bean yellow mosaic virus (BYMV) infecting blue passion flower and
+ some evolutionary characteristics of BYMV. Arch. Virol. 2009, 154, 1689–1694. [CrossRef]
+74. Kumar, R.; Dasgupta, I. Geminiviral C4/AC4 proteins: An emerging component of the viral arsenal against plant defence.
+ Virology 2023, 579, 156–168. [CrossRef] [PubMed]
+75. Mubin, M.; Ijaz, S.; Nahid, N.; Hassan, M.; Younus, A.; Qazi, J.; Nawaz-Ul-Rehman, M.S. Journey of begomovirus betasatellite
+ molecules: From satellites to indispensable partners. Virus Genes 2020, 56, 16–26. [CrossRef] [PubMed]
+76. Rojas, M.R.; Hagen, C.; Lucas, W.J.; Gilbertson, R.L. Exploiting chinks in the plant’s armor: Evolution and emergence of
+ geminiviruses. Annu. Rev. Phytopathol. 2005, 43, 361–394. [CrossRef]
+77. Breves, S.S.; Silva, F.A.; Euclydes, N.C.; Saia, T.F.F.; Jean-Baptiste, J.; Andrade Neto, E.R.; Fontes, E.P.B. Begomovirus-Host
+ Interactions: Viral Proteins Orchestrating Intra and Intercellular Transport of Viral DNA While Suppressing Host Defense
+ Mechanisms. Viruses 2023, 15, 1593. [CrossRef]
+78. Gong, P.; Tan, H.; Zhao, S.; Li, H.; Liu, H.; Ma, Y.; Zhang, X.; Rong, J.; Fu, X.; Lozano-Durán, R.; et al. Geminiviruses encode
+ additional small proteins with specific subcellular localizations and virulence function. Nat. Commun. 2021, 12, 4278. [CrossRef]
+ [PubMed]
+79. Hanley-Bowdoin, L.; Bejarano, E.R.; Robertson, D.; Mansoor, S. Geminiviruses: Masters at redirecting and reprogramming plant
+ processes. Nat. Rev. Microbiol. 2013, 11, 777–788. [CrossRef]
+80. Lozano-Durán, R.; Rosas-Díaz, T.; Gusmaroli, G.; Luna, A.P.; Taconnat, L.; Deng, X.W.; Bejarano, E.R. Geminiviruses subvert
+ ubiquitination by altering CSN-mediated derubylation of SCF E3 ligase complexes and inhibit jasmonate signaling in Arabidopsis
+ thaliana. Plant Cell 2011, 23, 1014–1032. [CrossRef]
+81. Dai, K.W.; Tsai, Y.T.; Wu, C.Y.; Lai, Y.C.; Lin, N.S.; Hu, C.C. Identification of Crucial Amino Acids in begomovirus C4 Proteins
+ Involved in the Modulation of the Severity of Leaf Curling Symptoms. Viruses 2022, 14, 499. [CrossRef]
+82. Li, P.; Su, F.; Meng, Q.; Yu, H.; Wu, G.; Li, M.; Qing, L. The C5 protein encoded by Ageratum leaf curl Sichuan virus is a virulence
+ factor and contributes to the virus infection. Mol. Plant Pathol. 2021, 22, 1149–1158. [CrossRef]
+83. Wu, H.; Liu, M.; Kang, B.; Liu, L.; Hong, N.; Peng, B.; Gu, Q. AC5 protein encoded by squash leaf curl China virus is an RNA
+ silencing suppressor and a virulence determinant. Front. Microbiol. 2022, 13, 980147. [CrossRef]
+84. Li, F.; Xu, X.; Huang, C.; Gu, Z.; Cao, L.; Hu, T.; Ding, M.; Li, Z.; Zhou, X. The AC5 protein encoded by Mungbean yellow mosaic
+ India virus is a pathogenicity determinant that suppresses RNA silencing-based antiviral defenses. New Phytol. 2015, 208, 555–569.
+ [CrossRef] [PubMed]
+85. Fiallo-Olivé, E.; Navas-Castillo, J. The role of extensive recombination in the evolution of geminiviruses. Curr. Top. Microbiol.
+ Immunol. 2023, 439, 139–166. [CrossRef] [PubMed]
+86. Chen, L.L.; Yang, T.Z.; Cai, R.P.; Lin, X.M.; Deng, N.K.; Che, H.Y.; Lin, Y.T.; Kong, X.Y. Molecular Detection and Identification of
+ Viruses from Passiflora edulis in Hainan. Acta Hortic. Sin. 2022, 49, 1785–1794. [CrossRef]
+87. Qiu, H.Y. Study of the Interaction between the Coat Protein of Cucumber Mosaic Virus and Host Factors. Ph.D. Dissertation,
+ China Agricultural University, Beijing, China, 2015.
+88. Wang, R.L. The Subcellular Distribution of Cucumber Mosaic Virus LS2b Protein, and the Interaction with Endogenous 30S
+ Ribosomal Protein Subunit S11 Affects Viral Replication, Infection and Gene Silencing Suppressor Activity. Ph.D. Dissertation,
+ Northwest A&F University, Xianyang, China, 2017. Available online: https://kns.cnki.net/kcms2/article/abstract?v=SY7
+ jeTtuViJMdSFIXfrztFqAQE3E4j-kUuzmIgDrUYt0I8QvJrzoaImu7dYo0D7kb-Pv2LlOSpBLzNc0sJ4OnuQeEA0JiWv88nv4G-
+ 8brmScJez9kmHIkgQ33yCaB7X79KFlqQYG4ImLe7mG5_V4r4udFLkSqo7IH5BAqgXAdSSquiXpeN9rSFQBuR4g_PAKc7_6
+ -TGe968=&uniplatform=NZKPT&language=CHS (accessed on 1 June 2024).
+89. Lu, J.D. Heterogenous Combination of Cucumovirus Replicases Regulates Virus Genomic and Subgenomic RNA Replication. Mas-
+ ter’s Thesis, Zhejiang Sci-Tech University, Hangzhou, China, 2016. Available online: https://kns.cnki.net/kcms2/article/abstract?
+ v=SY7jeTtuViJlxpSS5zD4mSO2NwWGn0fkBgWE3a6RT-WP7Jc4BkKwSnN5Sdqhc1G3UyVkDJnVPZDkRPGLX2A20y2xxw7
+ CL0kcSuP6AYV-vVDgbX9ioeg7w6cdbByXtNn7tqcIVFeGilwrrI6j2-S16b4NPhPniISP3aB9mmhsSGMQaiaBYMAMBgX_Bb6
+ KNeUCLUuBIKX5FvU=&uniplatform=NZKPT&language=CHS (accessed on 1 May 2024).
+90. Stobbe, A.H.; Melcher, U.; Palmer, M.W.; Roossinck, M.J.; Shen, G. Co-divergence and host-switching in the evolution of
+ tobamoviruses. J. Gen. Virol. 2012, 93, 408–418. [CrossRef]
+91. Conti, G.; Rodriguez, M.C.; Venturuzzi, A.L.; Asurmendi, S. Modulation of host plant immunity by Tobamovirus proteins. Ann.
+ Bot. 2017, 119, 737–747. [CrossRef]
+92. Ishibashi, K.; Ishikawa, M. Replication of Tobamovirus RNA. Annu. Rev. Phytopathol. 2016, 54, 55–78. [CrossRef]
+93. Ramos-González, P.L.; Dos Santos, G.F.; Chabi-Jesus, C.; Harakava, R.; Kitajima, E.W.; Freitas-Astúa, J. Passion Fruit Green Spot
+ Virus Genome Harbors a New Orphan ORF and Highlights the Flexibility of the 5′-End of the RNA2 Segment Across Cileviruses.
+ Front. Microbiol. 2020, 11, 206. [CrossRef]
+
+== page 23 ==
+Biology 2024, 13, 839 23 of 25
+
+94. Cho, I.S.; Yang, C.Y.; Yoon, J.Y.; Kwon, T.R.; Hammond, J.; Lim, H.S. First report of Passiflora latent virus infecting persimmon in
+ Korea. Plant Dis. 2020, 105, 1236. [CrossRef]
+95. Choi, M.K.; Ju, H.J. First report of Passiflora latent virus infecting passion fruit (Passiflora edulis) in South Korea. Plant Dis. 2023,
+ 107, 2893. [CrossRef]
+96. Bao, S.; Ge, F.; Li, X.; Bo, B. First report of Passiflora latent virus in Passion fruit (Passiflora edulis) in China. Plant Dis. 2023,
+ 107, 3326. [CrossRef] [PubMed]
+97. Morales, F.J.; Lozano, I.; Castaño, M.; Arroyave, J.; Velasco, A.C.; Varon, F.J. Partial characterization of a Tymovirus infecting
+ passion fruit in Colombia, South America. J. Phytopathol. 2002, 150, 292–296. [CrossRef]
+98. Saitou, N.; Nei, M. The neighbor-joining method: A new method for reconstructing phylogenetic trees. Mol. Biol. Evol. 1987, 4,
+ 406–425. [CrossRef] [PubMed]
+99. Felsenstein, J. Confidence limits on phylogenies: An approach using the bootstrap. Evolution 1985, 39, 783–791. [CrossRef]
+100. Tamura, K.; Nei, M.; Kumar, S. Prospects for inferring very large phylogenies by using the neighbor-joining method. Proc. Natl.
+ Acad. Sci. USA 2004, 101, 11030–11035. [CrossRef]
+101. Kumar, S.; Stecher, G.; Li, M.; Knyaz, C.; Tamura, K. MEGA X: Molecular Evolutionary Genetics Analysis across computing
+ platforms. Mol. Biol. Evol. 2018, 35, 1547–1549. [CrossRef]
+102. Gonçalves, Z.S.; Jesus, O.N.; Lima, L.K.S.; Corrêa, R.X. Responses of Passiflora spp. to cowpea aphid-borne mosaic virus reveal
+ infection in asymptomatic plants and new species with probable immunity. Arch. Virol. 2021, 166, 2419–2434. [CrossRef]
+103. Roy, A.; Guillermo, L.M.; Nunziata, S.; Padmanabhan, C.; Rivera, Y.; Brlansky, R.H.; Hartung, J. First report of Passion fruit green
+ spot virus in yellow Passion fruit (Passiflora edulis f. flavicarpa) in Casanare, Colombia. Plant Dis. 2023, 107, 2270. [CrossRef]
+104. Ren, Y.Y.; Wang, L.J.; Chen, N.; Yuan, Q.F.; Ma, Y.H. Identification of Viruses Pathogen Infecting Passion Fruit in Guizhou. Guizhou
+ Agric. Sci. 2023, 51, 35–41. [CrossRef]
+105. Liu, Q.H.; Lan, P.X.; Lu, X.; Li, F.; Tan, G.L. Identification of the viruses infecting Passiflora edulis in Yunnan and sequenceanalysis
+ of the cp gene of CMV infecting P. edulis. Acta Phytopathol. Sin. 2022, 52, 1021–1024. [CrossRef]
+106. Xing, B.; Yang, L.; Gulinuer, A.; Ye, G. Research progress on horizontal gene transfer and its functions in insects. Trop. Plants 2023,
+ 2, 3. [CrossRef]
+107. Rosen, R.; Kanakala, S.; Kliot, A.; Pakkianathan, B.C.; Farich, B.A.; Santana-Magal, N.; Elimelech, M.; Kontsedalov, S.; Lebedev,
+ G.; Cilia, M.; et al. Persistent, circulative transmission of begomoviruses by whitefly vectors. Curr. Opin. Virol. 2015, 15, 1–8.
+ [CrossRef] [PubMed]
+108. Munguti, F.; Maina, S.; Nyaboga, E.N.; Kilalo, D.; Kimani, E.; Macharia, M.; Holton, T. Transcriptome Sequencing Reveals a
+ Complete Genome Sequence of Cowpea Aphid-Borne Mosaic Virus from Passion Fruit in Kenya. Microbiol. Resour. Announc.
+ 2019, 10, e01607-18. [CrossRef]
+109. Huang, C.M.; Hu, C.J.; Shi, G.Y.; Luo, H.B.; Cao, H.Q.; Wu, X.J.; Jiang, S.L.; Ye, L.P.; Wei, Y.W. Effects of TeMV and PWV infection
+ on metabolic physiology and tissue microstructure of passion fruit. Acta Phytopathol. Sin. 2023, 53, 22–30.
+110. Chen, S.; Yu, N.; Yang, S.; Zhong, B.; Lan, H. Identification of Telosma mosaic virus infection in Passiflora edulis and its impact on
+ phytochemical contents. Virol. J. 2018, 15, 168. [CrossRef]
+111. Dodds, P.N.; Rathjen, J.P. Plant immunity: Towards an integrated view of plant-pathogen interactions. Nat. Rev. Genet. 2010, 11,
+ 539–548. [CrossRef]
+112. Yuan, M.; Jiang, Z.; Bi, G.; Nomura, K.; Liu, M.; Wang, Y.; Cai, B.; Zhou, J.M.; He, S.Y.; Xin, X.F. Pattern-recognition receptors are
+ required for NLR-mediated plant immunity. Nature 2021, 592, 105–109. [CrossRef]
+113. Mandadi, K.K.; Scholthof, K.B. Plant immune responses against viruses: How does a virus cause disease? Plant Cell 2013, 25,
+ 1489–1505. [CrossRef] [PubMed]
+114. Zhang, W.; Zhao, F.; Jiang, L.; Chen, C.; Wu, L.; Liu, Z. Different pathogen defense strategies in Arabidopsis: More than pathogen
+ recognition. Cells 2018, 7, 252. [CrossRef]
+115. Na, C.; Zhou, J.R.; Rott, P.C.; Li, J.; Fu, H.Y.; Huang, M.T.; Zhang, H.L.; Gao, S.J. ScPR1 plays a positive role in the regulation of
+ resistance to diverse stresses in sugarcane (Saccharum spp.) and Arabidopsis thaliana. Ind. Crops Prod. 2022, 180, 114736.
+116. Sett, S.; Prasad, A.; Prasad, M. Resistance genes on the verge of plant-virus interaction. Trends Plant Sci. 2022, 27, 1242–1252.
+ [CrossRef] [PubMed]
+117. Zhao, Z. The Effect of Cucumber Mosaic Virus (CMV) on Passion Fruit Quality and Research on Control Strategies. Master’s
+ Thesis, Guizhou University, Guiyang, China, 2021. [CrossRef]
+118. Bhattacharyya, D.; Chakraborty, S. Chloroplast: The Trojan horse in plant-virus interaction. Mol. Plant Pathol. 2018, 19, 504–518.
+ [CrossRef] [PubMed]
+119. Jiao, N. Establishment of Passiflora caerulea L. Rapid Propagation System and Research on Detoxification Technology. Master’s
+ Thesis, Fujian Agriculture and Forestry University, Fuzhou, China, 2019. [CrossRef]
+120. Preisigke, S.C.; Viana, A.P.; Santos, E.A.; Santos, P.R.D.; AmbrÓsio, M.; Santos, V.O.D.; Silva, F.A.D. Individual selection of the
+ first backcross generation of passion fruit potentially resistant to the fruit woodiness disease. An. Acad. Bras. Cienc. 2020, 92
+ (Suppl. S1), e20180797. [CrossRef] [PubMed]
+121. Freitas, J.C.O.; Viana, A.P.; Santos, E.A.; Silva, F.H.L.; Paiva, C.L.; Rodrigues, R.; Souza, M.M.; Eiras, M. Genetic basis of the
+ resistance of a passion fruit segregant population to Cowpea aphid-borne mosaic virus (CABMV). Trop. Plant Pathol. 2015, 40,
+ 291–297. [CrossRef]
+
+== page 24 ==
+Biology 2024, 13, 839 24 of 25
+
+122. Santos, E.A.; Viana, A.P.; de Oliveira Freitas, J.C.; Silva, F.H.L.; Rodrigues, R.; Eiras, M. Resistance to Cowpea aphid-borne mosaic
+ virus in species and hybrids of Passiflora: Advances for the control of the passion fruit woodiness disease in Brazil. Eur. J. Plant
+ Pathol. 2015, 143, 85–98. [CrossRef]
+123. Freitas, J.C.O.; Viana, A.P.; Santos, E.A.; Paiva, C.L.; Silva, F.H.L.; Souza, M.M. Sour passion fruit breeding: Strategy applied to
+ individual selection in segregating population of Passiflora resistant to Cowpea aphid-borne mosaic virus (CABMV). Sci. Hortic.
+ 2016, 211, 241–247. [CrossRef]
+124. Zhou, H.L.; Zheng, Y.Y.; Zheng, J.Z.; Zheng, K.B. High-Quality Varieties of Passion Fruit and Supporting Cultivation Techniques.
+ South China Fruits 2015, 44, 121–124. [CrossRef]
+125. Trevisan, F.; Mendes, B.M.J.; Maciel, S.C.; Vieira, M.L.C.; Meletti, L.M.M.; Rezende, J.A.M. Resistance to Passion fruit woodiness
+ virus in transgenic passionflower expressing the virus coat protein gene. Plant Dis. 2006, 90, 1026–1030. [CrossRef]
+126. Alfenas, P.F.; Braz, A.S.; Torres, L.B.; Santana, E.N.; Verônica, A.; Nascimento, S.D.; Carvalho, M.G.; Otoni, W.C.; Zerbini, F. M
+ Transgenic passionfruit expressing RNA derived from Cowpea aphid-borne mosaic virus is resistant to passionfruit woodiness
+ disease. Fitopatol. Bras. 2005, 30, 33–38. [CrossRef]
+127. Correa, M.F.; Pinto, A.P.C.; Rezende, J.A.M. Genetic transformation of sweet passion fruit (Passiflora alata) and reactions of the
+ transgenic plants to Cowpea aphid borne mosaic virus. Eur. J. Plant Pathol. 2015, 143, 813–821. [CrossRef]
+128. Da Silva, M.L.; Pinto, D.L.P.; Passos, A.B.; Marcelino-Guimarães, F.C.; Rossi, A.A.B.; Krause, W.; de Carvalho, I.F.; Batista,
+ D.S.; Rocha, D.I.; Otoni, W.C. Novel and efficient transformation of wild passion fruit (Passiflora cincinnata Mast.) using
+ sonication-assisted Agrobacterium-mediated transformation. In Vitro Cell Dev. Biol. Plant 2021, 57, 380–386. [CrossRef]
+129. Rizwan, H.M.; Yang, Q.; Yousef, A.F.; Zhang, X.; Sharif, Y.; Kaijie, J.; Shi, M.; Li, H.; Munir, N.; Yang, X.; et al. Establishment of a
+ Novel and Efficient Agrobacterium-Mediated in Planta Transformation System for Passion Fruit (Passiflora edulis). Plants 2021, 10,
+ 2459. [CrossRef] [PubMed]
+130. Shukla, A.K.; Upadhyay, S.K.; Mishra, M.; Saurabh, S.; Singh, R.; Singh, H.; Thakur, N.; Rai, P.; Pandey, P.; Hans, A.L.; et al.
+ Expression of an insecticidal fern protein in cotton protects against whitefly. Nat. Biotechnol. 2016, 34, 1046–1051. [CrossRef]
+131. Javaid, S.; Amin, I.; Jander, G.; Mukhtar, Z.; Saeed, N.A.; Mansoor, S. A transgenic approach to control hemipteran insects by
+ expressing insecticidal genes under phloem-specific promoters. Sci. Rep. 2016, 6, 34706. [CrossRef]
+132. Twayana, M.; Girija, A.M.; Mohan, V.; Shah, J. Phloem: At the center of action in plant defense against aphids. J. Plant Physiol.
+ 2022, 273, 153695. [CrossRef]
+133. Siqueira-Júnior, C.L.; Jardim, B.C.; Urményi, T.P.; Vicente, A.C.; Hansen, E.; Otsuki, K.; da Cunha, M.; Madureira, H.C.; de
+ Carvalho, D.R.; Jacinto, T. Wound response in passion fruit (Passiflora f. edulis flavicarpa) plants: Gene characterization of a novel
+ chloroplast-targeted allene oxide synthase up-regulated by mechanical injury and methyl jasmonate. Plant Cell Rep. 2008, 27,
+ 387–397. [CrossRef] [PubMed]
+134. Hameed, A.; Tahir, M.N.; Asad, S.; Bilal, R.; Van Eck, J.; Jander, G.; Mansoor, S. RNAi-Mediated Simultaneous Resistance Against
+ Three RNA Viruses in Potato. Mol. Biotechnol. 2017, 59, 73–83. [CrossRef]
+135. Paul, S.; de la Fuente-Jiménez, J.L.; Manriquez, C.G.; Sharma, A. Identification, characterization and expression analysis of
+ passion fruit (Passiflora edulis) microRNAs. 3 Biotech 2020, 10, 25. [CrossRef]
+136. Zhang, Y.; Xu, Y.; Huang, D.; Xing, W.; Wu, B.; Wei, Q.; Xu, Y.Y.; Zhan, R.L.; Ma, F.N.; Song, S. Research progress on the MYB
+ transcription factors in tropical fruit. Trop. Plants 2022, 1, 5. [CrossRef]
+137. Ghanim, M.; Kontsedalov, S. Gene expression in pyriproxyfen-resistant Bemisia tabaci Q biotype. Pest Manag. Sci. 2007, 63, 776–783.
+ [CrossRef]
+138. Kaleem Ullah, R.M.; Gao, F.; Sikandar, A.; Wu, H. Insights into the Effects of Insecticides on Aphids (Hemiptera: Aphididae):
+ Resistance Mechanisms and Molecular Basis. Int. J. Mol. Sci. 2023, 24, 6750. [CrossRef]
+139. Wang, Z.; Yan, H.; Yang, Y.; Wu, Y. Biotype and insecticide resistance status of the whitefly Bemisia tabaci from China. Pest Manag.
+ Sci. 2010, 66, 1360–1366. [CrossRef] [PubMed]
+140. Wang, R.; Wang, J.D.; Che, W.N.; Luo, C. First report of field resistance to cyantraniliprole, a new anthranilic diamide insecticide,
+ on Bemisia tabaci MED in China. J. Integr. Agric. 2018, 17, 158–163. [CrossRef]
+141. Gressent, F.; Da Silva, P.; Eyraud, V.; Karaki, L.; Royer, C. Pea albumin 1 subunit b (PA1b), a promising bioinsecticide of plant
+ origin. Toxins 2011, 3, 1502–1517. [CrossRef]
+142. Li, Q.Z. Efficacy Analysis of Several Chemical Agents for the Control of Passion Fruit Leaf Spot Virus Disease. South China Agric.
+ 2017, 11, 9–10. [CrossRef]
+143. Rendina, N.; Nuzzaci, M.; Scopa, A.; Cuypers, A.; Sofo, A. Chitosan-elicited defense responses in Cucumber mosaic virus
+ (CMV)-infected tomato plants. J. Plant Physiol. 2019, 234–235, 9–17. [CrossRef]
+144. Gangireddygari, V.S.R.; Chung, B.N.; Cho, I.S.; Yoon, J.Y. Inhibitory effect of chitosan and phosphate cross-linked chitosan against
+ cucumber mosaic virus and pepper mild mottle virus. Plant Pathol. J. 2021, 37, 632–640. [CrossRef]
+145. Wang, J.; Wang, H.Y.; Xia, X.M.; Li, P.P.; Wang, K.Y. Inhibitory effect of sulfated lentinan and lentinan against tobacco mosaic virus
+ (TMV) in tobacco seedlings. Int. J. Biol. Macromol. 2013, 61, 264–269. [CrossRef]
+146. Fan, H.; Yan, X.; Fu, M.; Liu, D.; Awan, A.W.; Chen, P.; Rasheed, S.M.; Gao, L.; Zhang, R. Interactive Effect of Biological Agents
+ Chitosan, Lentinan and Ningnanmycin on Papaya Ringspot Virus Resistance in Papaya (Carica papaya L.). Molecules 2022, 27,
+ 7474. [CrossRef]
+
+== page 25 ==
+Biology 2024, 13, 839 25 of 25
+
+147. Huang, M.; Wu, Z.; Li, J.; Ding, Y.; Chen, S.; Li, X. Plant Protection against Viruses: An Integrated Review of Plant Immunity
+ Agents. Int. J. Mol. Sci. 2023, 24, 4453. [CrossRef]
+148. Chen, J.X.; Luo, X.; Chen, Y.F.; Wang, Y.; Peng, J.; Xing, Z.F. Recent Research Progress: Discovery of Anti-Plant Virus Agents Based
+ on Natural Scaffold. Front. Chem. 2022, 26, 926202. [CrossRef] [PubMed]
+149. Chong, Y.H.; Do, D.H.; Cheng, H.W.; Raja, J.A.J.; Ngo, X.T.; Hwang, S.G.; Yeh, S.D. Generation of attenuated mutants of East
+ Asian Passiflora virus for disease management by cross protection. Mol. Plant Microbe Interact. 2023, 36, 345–358. [CrossRef]
+ [PubMed]
+150. Do, D.H.; Nguyen, T.B.; Ha, V.C.; Raja, J.A.J.; Yeh, S.D. Generation of attenuated Passiflora mottle virus through modification of
+ the helper component-protease for cross protection. Phytopathology 2023, 113, 1605–1614. [CrossRef] [PubMed]
+151. Ziebell, H.; Payne, T.; Berry, J.O.; Walsh, J.A.; Carr, J.P. A cucumber mosaic virus mutant lacking the 2b counter-defence protein
+ gene provides protection against wild-type strains. J. Gen. Virol. 2007, 88, 2862–2871. [PubMed]
+152. Maneechoat, P.; Takeshita, M.; Uenoyama, M.; Nakatsukasa, M.; Kuroda, A.; Furuya, N.; Tsuchiya, K. A single amino acid at
+ N-terminal region of the 2b protein of cucumber mosaic virus strain m1 has a pivotal role in virus attenuation. Virus Res. 2015,
+ 197, 67–74. [CrossRef]
+153. Wang, L.; Shi, W.; Aziz, A.; Wang, X.; Liu, H.; Shen, W.; Cui, H.; Dai, Z. Mutating the arginine residue within the FRNK motif of
+ telosma mosaic virus (TelMV) HC-Pro protein attenuates viral infection and confers effective protection against TelMV in passion
+ fruit (Passiflora edulis). Pest Manag. Sci. 2024, 80, 5256–5265. [CrossRef]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.

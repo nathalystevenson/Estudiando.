@@ -1,0 +1,136 @@
+
+== page 1 ==
+A: Nucleic Acids Metabolism C: Respiration
+
+ C1: complex I NADH Oxido-reductase C4: complex III Group 21 C8: inhibition of complex III A1: RNA polymerase I A2: adenosine # 39 pyrimidinamines,pyrazole-MET1, quinazoline cytochrome bc1(ubiquinone reductase) at Qi site cytochrome bc1 (ubiquinone reductase)
+ # 4: PA-fungicides (PhenylAmides) at Qi and Qo sites (stigmatellin binding mode) -deaminase # 21 QiI fungicides (Quinone inside Inhibitors)
+ # 45 QioSI-fungicide (Quinone inside and # 8: hydroxy FRAC Classification of Fungicides cyano-imidazole sulfamoyl-triazole picolinamide outside inhibitor, stigmatellin binding mode) (2-amino)-pyrimidines
+ Fungal control agents by cross resistance pattern and mode of action 2024 (www.frac.info)
+
+ tolfenpyrad
+ diflumetorim fenazaquin benalaxyl metalaxyl
+ ametoctradin
+ pyrimidinamine pyrazole-5-carboxamide quinazoline florylpicoxamid
+ cyazofamid amisulbrom fenpicoxamid Group 45 B: Cytoskeleton and Motor Proteins C: Respiration Group 39 triazolo-pyrimidylamine
+
+ furalaxyl bupirimate B1: tubulin polymerization B2: tubulin B4: C6: inhibitors of oxidative phosphorylation C2: complex II: succinate-dehydrogenase C5: uncouplers of oxidative C7: ATP transport
+ # 1: MBC fungicides polymerization* cell division # 7 SDHI (Succinate DeHydrogenase Inhibitors) ATP synthase acylalanines Phosphorylation # 29 (proposed) (= Methyl Benzimidazole Carbamates) # 10 N-phenyl carbamates
+ benzimidazoles (unknown site) # 30 organo tins # 38 thiophene- carboxamides benalaxyl-M metalaxyl-M dimethirimol
+ # 20 phenylureas 2,6-dinitro-
+ aniline
+ pyrazole - 4 -
+ meptyl dinocap
+ fluxapyroxad carboxamides
+ ethirimol fuberidazole fluindapyr fentin hydroxide fentin acetate dinitrophenyl
+ thiophanate- crotonates
+ methyl
+ silthiofam Group 38 Group 8 binapacryl fluazinam Group 29 fentin chloride Group 30
+ ofurace oxadixyl benomyl thiabendazole thiophanates diethofencarb furametpyr bixafen sedaxane
+ pencycuron
+ A5: inhibition C3: complex III cytochrome bc1 (ubiquinol oxidase) at Qo site (cyt b gene) methoxy-carbamates thiophanate butyrolactones oxazolidinones Group 4 phenyl-oxo-ethyl
+ # 11 QoI fungicides ( Quinone outside Inhibitors ) of dihydroorotate *negative cross-resistance to B1 phenylurea penflufen thiophene amide carbendazim penthiopyrad isopyrazam inpyrfluxam Group 1 dehydrogenase within A3: DNA / RNA A4: DNA Group 10 Group 20
+ de novo pyrimidine thiazole - pyridinyl – ethyl oximino- # 11A QoI fungicides synthesis (prop.) topoisomerase B3: B5: delocalisation carboxamides - benzamides benzovindiflupyr cyclobutrifluram methoxy- acetamides ( Quinone outside # 32: heteroaromatics biosynthesis enoxastrobin acrylates type II (gyrase) tubulin polymerization of spectrin-like proteins B6: actin/myosin/fimbrin function B7: pyrametostrobin Inhibitors ); # 52: DHODHI-fungicides
+ # 31: carboxylic acids # 22 benzamides and # 43 benzamides # 47 cyanoacrylates # 50 aryl-phenyl-ketones phenyl- Subgroup A tubulin dynamics pyrazine - cyclobutyl benodanil fenaminstrobin thiazole carboxamides isofetamid coumoxystrobin carboxamides pyridineamide modulator isoflucypram picoxystrobin azoxystrobin
+ # 53 pyridazine
+ N-cyclopropyl-N-
+ fluopyram Benzyl-pyrazole- metominostrobin
+ thifluzamide carboxamides flufenoxystrobin orysastrobin hymexazole
+ pyraoxystrobin ipflufenoquin tetrazolinones isoxazoles triclopyricarb
+ fluopimomide phenamacril pyriofenone pyridine - phenyl-
+ phenyl-propanol zoxamide carboxamides pyraziflumid benzamides mepronil dimoxystrobin
+ oxolinic acid pyridinylmethyl aminocyanoacrylates benzoylpyridine
+ (bactericide) toluamide benzamides pyridachlometyl oxycarboxin metyltetraprole
+ kresoxim-methyl famoxadone fluoxastrobin
+ oxathiin -
+ oxazolidine- pyridazine carboxamides pydiflumetofen dihydro-
+ quinofumelin diones
+ octhilinone ethaboxam carboxin oximino- dioxazines
+ dihydroisoquinoline fluopicolide metrafenone N-methoxy-(phenyl- flutolanil acetates mandestrobin fenamidone pyribencarb pyraclostrobin isothiazolones boscalid fenfuram ethyl)-pyrazole-carboxamides trifloxystrobin ethylamino-thiazole
+ Group 22 Group 43 Group 47 benzophenone Group 50 Group 53 Group 7 methoxy-acetamides imidazolinones benzyl-carbamates Group 11 Group 11A furan-carboxamides Group 32 Group 31 Group 52 carboxamide
+
+ D: Amino Acid and Protein Synthesis E: Signal Transduction F: Lipid Synthesis or Transport / Membrane Integrity or Function I: Melanin Synthesis in Cell Wall
+
+ D1: methionine biosynthesis D2: protein synthesis D3: protein synthesis
+ E1: signal transduction (mechanism unknown) E3: osmotic signal transduction F2: phospholipid biosynthesis F3: cell peroxidation (prop.) F4: cell membrane permeability, F9: lipid homeostasis I1: reductase in I2: dehydratase in I3: polyketide (cgs gene) (proposed) (ribosome, termination step) (ribosome, initiation step)
+ #13 azanaphthalenes MAP / histidine kinase (os-1, Daf1) methyltransferase # 14 aromatic hydrocarbons & heteroaromatics fatty acids (prop.) and transfer/storage melanin biosynthesis melanin biosynthesis synthase in # 9 Anilino-Pyrimidines (AP fungicides) # 23 enopyranuronic acid # 24 hexopyranosyl antibiotics
+ # 2 dicarboximides # 6 phosphorothiolates & dithiolanes # 28 carbamates # 49 OSBPI Oxysterol binding # 16.1 Melanin Biosynthesis # 16.2 Melanin Biosynthesis melanin aryloxyquinoline quinazolinone
+ protein homologue inhibition Inhibitors: Reductase (MBI-R) Inhibitors: Dehydratase (MBI-D)
+ biosynthesis
+ aromatic isobenzo- carboxamide # 16.3 Melanin
+ hydrocarbons furanone Biosynthesis
+ Inhibitors: Polyketide
+ phosphorothiolates synthase (MBI-P) pyrimethanil
+ dicloran
+ prothiocarb propamocarb
+ quinoxyfen proquinazid
+ blasticidin-S kasugamycin iprodione fthalide diclocymet
+ cyprodinil mepanipyrim pyrazophos
+ tecnazene quintozene
+ Group 13 pyrrolo- cyclopropane
+ Group 9 Group 23 Group 24 (TCNB) (PCNB) iodocarb oxathiapiprolin quinolione carboxamide Group 28
+ chlozolinate
+ E2: osmotic signal transduction iprobenfos tolprocarb D4: protein synthesis D5: protein synthesis D6: leucyl-tRNA synthetase
+ biphenyl F8: ergosterol F10: interaction with lipid MAP / histidine- kinase (os-2, HOG1) (ribosome, initiation step) (ribosome, elongation step) (LeuRS) fraction of cell membrane, trifluoroethyl- binding # 12 phenylpyrroles (PP- fungicides) vinclozolin # 25 glucopyranosyl antibiotics # 41 tetracycline antibiotics # 54 benzoxaboroles dithiolanes with multiple effects on cell pyroquilon carpropamid carbamate edifenphos tolclofos- # 48 polyene
+ methyl chloroneb membrane integrity
+ # 51 protein fragment triazolobenzo- propionamide
+ procymidone thiazole
+ fluoxapiproline
+
+ Polypeptide
+ Piperidinyl thiazole - isoxazoline ASFBIOF01-02 dimethachlone iso- natamycin oxytetracycline etridiazole streptomycin fenpiclonil fludioxonil prothiolane (bactericide) tavaborole (pimaricin) tricyclazole fenoxanil
+ (bactericide)
+ 1,2,4-thiadiazole
+ Group 12 Group 2 Group 6 Group 14 Group 48 polypeptide Group 51 Group 49 Group 16.1 Group 16.2 Group 16.3 Group 25 Group 41 Group 54
+
+ G: Sterol Biosynthesis in Membranes H: Cell Wall Biosynthesis P: Host Plant Defence Induction M: Chemicals#M6 sulphamideswith Multi-Site Activity
+
+ G1: C14-demethylase in sterol biosynthesis (erg11/cyp51) G2:14-reductase and 87-isomerase H4: chitin synthase H5: cellulose synthase P01: salicylate related P03: salicylate related P05: anthraquinone P07: phosphonates
+ # 3 DMI-fungicides (DeMethylation Inhibitors) (SBI : Class I) in sterol biosynthesis (erg2, erg 24) # 19 Polyoxins # 40 Carboxylic Acid Amides #P01 benzothiodiazole BTH #P03 thiadiazole carboxamide elicitors #P07 phosphonates
+ # 5 Amines(“Morpholines”) (SBI : Class II) (CAA fungicides) Peptidyl Reynoutria #P05 ethyl- Cu S triazoles Pyrimidine
+ sachalinensis plant extract phosphonates piperazines nucleoside copper
+ cinnamic acid preparations Sulphur chlorothalonil anilazine dithianon (Giant Knotweed
+ amides
+ Extract) Group M01 Group M02 Group M05 Group M08 Group M09 piperidines
+ etaconazole
+ epoxiconazole diniconazole isotianil fosetyl-al inorganic inorganic chloronitriles triazines anthraquinones acibenzolar- Group P05 fosetyl-al (electrophiles) (electrophiles) (unspecified mechanism) (unspecified mechanism) (electrophiles) dimethomorph S-methyl Polyoxin
+ fenpropidin Phosphorous imibenconazole azaconazole ipconazole triforine P06: microbial elicitors acid Group M12
+ Group 19 Group P01 #P06 microbial H3PO3
+ flumorph thiocarbamates
+ (electrophiles) hexaconazole piperalin
+ fenbuconazole tebuconazole
+ aldimorph P02: salicylate related Bacillus phosphorous methasulfocarb tiadinil chinomethionat
+ pyrimorph #P02 benzothiazole mycoides Bacterial acid Group P07 dichlofluanid Bacillus spp.
+ spiroketal-amines amobam Group P03 (Isolate J) bitertanol metconazole simeconazolesimeconazole pyridines fenpropimorph Group M10
+ valinamide P08: salicylate related
+ carbamates quinoxalines #P08 isothiazole P04: polysaccharide (electrophiles)
+ fluquinconazole mancozeb ferbam tetraconazole elicitors
+ captan pyrifenox tridemorph mandipropamid Fungal
+ benthiavalicarb Cell walls of Saccharomyces
+ mefentrifluconazole Saccharomyces tolylfluanid spp. morpholines spiroxamine mandelic acid febram zinc thiazole bromuconazole probenazole cerevisiae mancozeb myclobutanil amides Group M06 dodemorph #P04 Strain LAS117 pyrisoxazole Group 5 natural compound sulphamides iprovalicarb valifenalate dichlobentiazox
+ (electrophiles)
+ laminarin propineb fluoroimide flusilazole triadimefon G3:3-keto reductase G4: squalene Group 40 Group P02 Group P04 Group P06 Group P08
+ .
+ pyrimidines in C4-de-methylation epoxidase in sterol captafol Group M11
+ (erg27) biosynthesis (erg1) metiram maneb iminoctadinemixture of maleimides cyproconazole (electrophiles)
+ penconazole # 17 (KRI fungicides # 18 (SBI : Class IV) propineb and other Unknown Mode of Action
+ polyamines KetoReductase BM: Biologicals with Multiple Modes of Action
+ nuarimol •Temporary status; information on mode of action and / or resistance risk is still uncertain
+ Inhibitors) (SBI : Class III)
+ zineb
+ guazatine flutriafol triadimenol BM 01 : plant extract BM 02 : microbial BM 03 : purified
+ hydroxyanilides (strains of living microbes or extract, metabolites) metabolites from folpet fenarimol
+ plant or microbial Group M04 Group M07
+ ziram thiram sources or synthetic difenoconazole Group M03 iminoctadine propiconazole terbinafine Polypeptide phthalimides bis-guanidines Fungal versions of these
+ (lectin) Bacterial Trichoderma spp. metabolites dithiocarbamates & relatives (electrophiles) (electrophiles) (membrane disruptors, detergents)
+ cymoxanil triazoxide diclomezine Fungal Bacillus spp. imazalil
+ Global Resistance Management App Clonostachys
+ Bacterial triticonazole Group 27 tecloftalam Group 35 flusulfamide Group 37 Mode of action of fungicides based on the FRAC spp. Get the FRAC / HRAC / IRAC Posters to Go! Legend: cyflufenamid Erwinia spp. fungicide list (FRAC Code List ©, published at NC : Not Specified fenhexamid pyridazinones benzotriazines www.frac.info/publications ) Phenols, (peptide) cyanoacetamide-oxime Group 34 Group 36 triflumizole Group 06 Sesquiterpenes, Mode of Action Group naftifine benzene-sulfonamides phthalamic acid amino- phenyl acetamides Triterpenoids, Fungal Bacterial cinnamaldehyde The groupings can change when new results
+ become known. Colour coded boxes with same
+ pyrazolinones allylamines Coumarins Coniothyrium Pseudomonas Target Site Fungal group code represent accepted mode of action spp. spp. and Code
+ Hanseniaspora groups or, in cases where resistance is known, pefurazoate Bacterial cross resistance groups. In spite of this general spp.
+ Gluconobacter spp. classification, cases of incomplete or even lacking FRAC Group
+ Terpene Mineral oils, organic cross resistance are known within some groups Name
+ Hydrocarbons, oils, inorganic salts, with some pathogens. Compound
+ oxpoconazole
+ prothioconazole Terpene alcohols Bacterial material of biological (ISO Common Name) Fungal and origin Although details presented herein are accurate to picarbutrazox Streptomyces spp. ferimzone Saccharomyces dodine Terpene our knowledge at the time of publication, neither FRAC Group (#) Fungal triazolinthione imidazoles fenpyrazamine pyributicarb spp. FRAC nor its member companies make any phenols U17 U14 tebufloquin Group (herbicide) Group U12 validamycin Group Talaromyces spp. prochloraz flutianil representation or warranty with regard to the thiocarbamates Chemical or tetrazolyloxime content of this presentation, in particular with guanidines pyrimidinone- biological group Group U13 Group U18 Group U16 regard to its correctness and completeness. hydrazones Group 3 Group 17 Group 18 Group BM01 Group BM02 GroupGroup BM02BM03 cyano- Neither FRAC nor its member companies assume glucopyranosyl 4-quinolyl acetate Group NC any liability for the content of this presentation or its methylene thiazolidine antibiotic
+ © use.FRAC Mode of Action Poster This version was updated in March 2024

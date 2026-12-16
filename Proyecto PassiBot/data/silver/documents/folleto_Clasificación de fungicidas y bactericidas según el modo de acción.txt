@@ -1,0 +1,869 @@
+
+== page 1 ==
+Clasificación de
+ y fungicidas
+bactericidas según
+ el modo de acción
+ Primera edición
+
+== page 3 ==
+INTRODUCCIÓN
+
+Una buena estrategia de prevención de la resistencia es clave para garantizar
+rendimientos y calidad óptimos de los cultivos. Ayuda a mantener la eficacia y
+el número de fungicidas que están disponibles actualmente para los agricultores
+y productores. La resistencia y un mal control de enfermedades en el campo
+podría llevar rápidamente al uso excesivo de algunos fungicidas a medida que
+los usuarios tratan de controlarlas, lo que a su vez provoca un aumento indesea­
+ble de presión en el medioambiente.
+
+FRAC España es un grupo de trabajo para la prevención de resistencia a fungi­
+cidas creado originalmente en 1988, retomando la actividad en 2016 como gru­
+po regional de FRAC Internacional. Está formado por técnicos de las compañías
+miembros y cuenta con la colaboración de asesores científicos independientes.
+
+OBJETIVOS:
+
+»» Ofrecer conocimiento, recomendaciones científicas y difusión de estrategias
+ para un buen manejo de los productos fungicidas y bactericidas, con el obje­
+ tivo de prevenir el desarrollo de resistencias.
+»» Identificar nuevos casos de resistencia en España, así como realizar un segui­
+ miento de los problemas ya existentes.
+»» Coordinación de todas las partes implicadas —Comunidad científica, Autori­
+ dades locales, Autoridades centrales y FRAC España— para diseñar una es­
+ trategia común en la prevención de resistencias a enfermedades de alto ries­
+ go para la agricultura española y mediterránea.
+»» Relación con instituciones internacionales y grupos de trabajo de otros paí­
+ ses, especialmente del área mediterránea.
+
+Más información disponible en www.frac.info/publications
+
+Modos de acción
+
+Los fungicidas inhiben el crecimiento del hongo interfiriendo procesos celulares
+críticos. El modo de acción se refiere al proceso celular específico que inhibe
+cada fungicida en particular. Dentro de cada modo de acción hay sitios de ac­
+ción específicos, que son las enzimas específicas del proceso celular a las que se
+unen los fungicidas.
+
+ 3
+
+== page 4 ==
+El enfoque de la clasificación se basa en el riesgo de resistencia y en los patro­
+nes de resistencia cruzada. El objetivo de la clasificación MdA es asegurarse de
+que los usuarios de fungicidas están al tanto de los grupos de MdA y tienen una
+base sólida sobre la que llevar a cabo un manejo de la resistencia sostenible, a
+través del uso efectivo de mezclas, secuencias y alternancia de fungicidas con
+diferentes modos de acción. Para contribuir a retardar la aparición de resisten­
+cias se recomienda que los agricultores también incluyan otros métodos de
+control en los programas de control de enfermedades fúngicas.
+
+Modos de acción (MdA) incluidos en la clasificación:
+
+A. Metabolismo de ácidos nucleicos. Afectan la síntesis de ácidos nucleicos
+ADN y ARN, reduciendo la producción de enzimas como: la ARN polimerasa I,
+adenosin-deaminasa o la ADN topoisomerasa. Afectan a la división celular.
+
+B. Proteínas motoras y del citoesqueleto. La tubulina (microtúbulos-citoesque­
+leto), es una molécula importante en la formación y segregación de cromoso­
+mas en la división celular; la alteración de esta afecta la mitosis a nivel de la
+metafase.
+
+C. Respiración. Inhibición mitocondrial de la respiración celular. La respiración
+es un complejo proceso oxidativo que conserva la energía liberada por el cata­
+bolismo de las moléculas tales como carbohidratos a través de la producción de
+ATP y de ADP.
+
+D. Síntesis de aminoácidos y proteínas. Inhiben la biosíntesis de la metionina
+(gen cgs) y la secreción de enzimas, involucradas en el traslado de la informa­
+ción contenida en el ARN en la síntesis de una secuencia de aminoácidos.
+
+E. Transducción de señales. Lo forman sustancias que alteran la transducción
+de señales, inhibiendo los mecanismos metabólicos que permiten a la célula
+adaptarse a su entorno. MAP/histidina-quinasa en la transducción de señales
+osmótica (OS-2, HOG1).
+
+F. Transporte o síntesis de lípidos/función o integridad de la membrana. Alte­
+ran la síntesis de los lípidos y la integridad de las membranas celulares. Actúan
+sobre la permeabilidad de la membrana afectando la formación de glicolípidos.
+
+G. Biosíntesis de esterol en las membranas. Inhibidores de enzimas o procesos
+enzimáticos en la biosíntesis del esterol. Los Esteroles están localizados en las
+membranas celulares de algunos hongos (Ascomicetos y Basidiomicetos, y no
+
+4
+
+== page 5 ==
+en Bacterias ni Oomicetos) y le confieren estabilidad y control de la permeabi­
+lidad.
+
+H. Biosíntesis de la pared celular. Impiden la fijación de glucosamina a la quitina
+dentro de las paredes celulares. El glucano es el componente estructural mayo­
+ritario de las paredes celulares fúngicas; la inhibición de este, ocasiona un colap­
+so en la integridad de la pared celular.
+
+P. Inducción de defensas en la planta huésped.
+
+U. Modo de acción desconocido.
+
+NC. No clasificado.
+
+M. Productos químicos con actividad multi-sitio.
+
+BM. Productos biológicos con múltiples modos de acción.
+
+¿Qué es resistencia?
+
+La resistencia fungicida, según FRAC, se refiere a una insensibilidad adquirida y
+heredable de un hongo a un agente antifúngico (o fungicida) específico.
+
+Los casos de resistencia en campo deben ser confirmados por estudios a nivel del
+organismo que muestren una reducción de la sensibilidad del aislado del hongo al
+fungicida específico. El término resistencia en campo debe ser empleado para
+indicar pérdida de control en condiciones de campo, debido a la presencia de una
+alta proporción de cepas resistentes en la población del patógeno en campo.
+
+El desarrollo de la resistencia a fungicidas es un proceso evolutivo. El fungicida
+está ejerciendo presión de selección en la población del patógeno mientras está
+matando la población inicial (o silvestre) pero no a la población alterada (o mu­
+tante). El uso excesivo o mal uso de un modo de acción fungicida puede acele­
+rar significativamente estos cambios en la población.
+
+MdA, sitio de acción y resistencia cruzada
+
+Los fungicidas que actúan en el mismo sitio de acción (p.ej. los que tienen el
+mismo código FRAC en la Lista de Códigos FRAC) en general se considera que
+tienen resistencia cruzada entre ellos. La resistencia cruzada se produce cuando
+surge resistencia a un fungicida que también resulta resistente a otro fungicida.
+
+ 5
+
+== page 6 ==
+Es habitual en aislados fúngicos resistentes portar una mutación genética en el
+sitio de acción. Cuando esto ocurre, la interacción entre el compuesto y ese sitio
+de acción se ve afectada y el compuesto pierde su eficacia fungicida. Puesto
+que todos los compuestos englobados dentro del mismo código FRAC compar­
+ten un mismo MdA, hay un alto riesgo de que la resistencia que ha desarrollado
+confiera automáticamente resistencia cruzada a todos los compuestos del mis­
+mo subgrupo. Ocasionalmente, la resistencia cruzada se puede producir entre
+compuestos que actúen en diferentes sitios de acción, es decir, en caso de mul­
+tiresistencia (MDR - multi-drug resistance).
+
+Uso de mezclas, alternancia o secuencias de diferentes MdA
+
+Todas las estrategias eficaces de manejo de resistencia a fungicidas tienen
+como objetivo minimizar la selección de resistencia a cualquier tipo de fungici­
+da. En la práctica, las mezclas, secuencias o alternancias de compuestos con
+diferentes códigos FRAC pueden proporcionar un manejo de resistencia a fun­
+gicidas eficaz y sostenible para enfermedades fúngicas. Las normas FRAC para
+manejo de resistencia se pueden consultar en www.frac.info.
+
+Se debe considerar que las directrices de FRAC presentan la estrategia de manejo
+de resistencia mínima requerida y es posible que se deba usar una estrategia más
+estricta en determinados casos, para lo cual se recomienda consultar con FRAC
+España (frac@aepla.es), técnicos locales o el fabricante/distribuidor del producto.
+
+Mecanismos de resistencia
+
+»» Alteración bioquímica del sitio de acción
+Es el mecanismo de resistencia más común. Esta modificación es generada por
+un cambio en la secuencia genética codificadora de la enzima o proteína que
+constituye el sitio de acción en el hongo. Los aislados fúngicos resistentes es
+habitual que porten una mutación genética en el sitio de acción. Cuando esto
+ocurre, la interacción entre el compuesto y ese sitio de acción se ve afectada y
+el compuesto pierde su eficacia fungicida.
+
+»» Detoxificación del fungicida
+Las células de los hongos contienen mecanismos metabólicos para desempeñar
+los procesos celulares habituales. Estos mecanismos puede ser capaces de mo­
+dificar el fungicida para que ya no sea perjudicial para la célula. Algunos fungi­
+cidas necesitan ser metabolizados en la célula del hongo para pasar a la forma
+activa. En una célula con el metabolismo alterado el paso de la activación podría
+no suceder y el fungicida no pasaría a la forma activa.
+
+6
+
+== page 7 ==
+»» Sobreexpresión del sitio de acción
+La producción de enzimas adicionales en el sitio de acción (es decir, sobreex­
+presión del sitio de acción) puede aumentar la probabilidad de que una canti­
+dad suficiente del sustrato fúngico sea capaz de unirse a la enzima del sitio
+objetivo, por lo que los procesos celulares como la respiración pueden producir­
+se hasta cierto punto.
+
+»» Exclusión o expulsión desde el sitio de acción
+Las bombas de eflujo existen naturalmente dentro de la célula para excluir o
+expulsar sustancias extrañas o para exportar sustancias endógenas. A pesar de
+estas bombas de eflujo, la mayoría de los fungicidas pueden alcanzar concen­
+traciones eficaces dentro de la célula e inhibir los procesos celulares. Ocasional­
+mente, estos transportadores tienen éxito expulsando suficiente fungicida como
+para que el aislado tenga una sensibilidad reducida.
+
+Si se sabe que dichos mecanismos generan resistencia cruzada entre compues­
+tos con diferentes sitios de acción, el modo de empleo de los fungicidas debe
+modificarse adecuadamente.
+
+ 7
+
+== page 9 ==
+Lista de Códigos
+ FRAC© 2019:
+sustancias activas fungicidas
+ según el modo de acción
+ (incluyendo la numeración de Código FRAC)
+
+== page 10 ==
+INTRODUCCIÓN
+
+En la siguiente tabla se enumeran las sustancias activas fungicidas autorizadas
+en España con uso fitosanitario de acuerdo a su modo de acción y el riesgo de
+resistencia. También se incluyen los bactericidas más importantes. La agrupa­
+ción se basa en el modo de acción bioquímico, pero un factor importante es
+identificar los patrones de resistencia cruzada entre químicos.
+
+Este documento de FRAC España es la adaptación a la situación española de los
+MdA propuestos por FRAC Internacional, incluyendo únicamente los grupos y
+las materias activas registradas de uso actual o futuro en nuestro país.
+
+Los encabezados de la tabla se definen como:
+
+Código MdA
+
+Se emplean letras diferentes (A a I, con números añadidos) para distinguir los
+grupos de fungicidas de acuerdo a su modo de acción (MdA) bioquímico en
+las rutas biosintéticas de patógenos de las plantas. La agrupación se hizo en
+base a los procesos en el metabolismo empezando por la síntesis de ácidos
+nucleicos (A) hasta el metabolismo secundario, por ejemplo, la síntesis de me­
+lanina (I) al final de la lista, seguidos por inductores de defensa en la planta
+huésped (P), nuevas moléculas con un modo de acción desconocido y riesgo
+de resistencia desconocido (U, estado transitorio, hasta disponer de la infor­
+mación sobre el modo de acción y mecanismo de resistencia), y los inhibidores
+químicos multi-sitio (M). Los compuestos fungicidas de origen biológico se
+agrupan de acuerdo con el modo de acción principal dentro de las respectivas
+categorías de rutas. Una categoría recién introducida “Productos biológicos
+con múltiples modos de acción” (BM) se usa para agentes de origen biológico
+que muestran múltiples mecanismos de acción sin evidencia de un modo de
+acción dominante.
+
+Punto de acción y código
+
+Si está disponible, se da el modo de acción bioquímico. En muchos casos no
+se conoce el punto de acción exacto, sin embargo, todavía es posible agrupar
+dentro de una ruta/grupo funcional determinado. También se pueden agrupar
+debido a perfiles de resistencia cruzada dentro de un grupo o en relación con
+otros grupos.
+
+10
+
+== page 11 ==
+Nombre del grupo
+
+Los nombres de los grupos se basan en la relación química de estructuras que son
+aceptados en la literatura (por ejemplo The Pesticide Manual). Se basan en diferen­
+tes fuentes (estructura química, punto de acción, primer representante importante
+del grupo).
+
+Grupo químico
+
+La agrupación se basa en consideraciones químicas. La nomenclatura se basa
+en el nombre de la IUPAC y Chemical Abstract.
+
+Se han eliminado los grupos que no poseen representantes actualmente autori­
+zados en España.
+
+Nombre común
+
+El nombre común aceptado (o propuesto) por BSI/ISO para una materia activa
+individual se espera que aparezca en la etiqueta del producto como definición
+de éste.
+
+(Las sustancias que figuran en gris, cursiva y entre paréntesis) son aquellas pre­
+sentadas para su registro en España pero sin autorización de uso concedida en
+la fecha de edición de este documento.
+
+Código FRAC
+
+Los números y las letras se usan para distinguir los grupos de fungicidas de
+acuerdo con su comportamiento en resistencia cruzada. Este código debería ser
+usado para definir el Número de GRUPO en las etiquetas de los productos. Los
+números se asignaron principalmente según el momento de introducción del
+producto en el mercado. Las letras se refieren a P = inductores de mecanismos
+de defensa en la planta huésped, M = inhibidores químicos multi-sitio, U = modo
+de acción desconocido y riesgo de resistencia desconocido, y BM = biológicos
+con múltiples modos de acción. La reclasificación de compuestos basada en
+nuevas investigaciones puede dar lugar a la expiración de códigos. Esto es más
+probable en la sección U cuando se confirma el modo de acción. Estos códigos
+no son reutilizados para nuevos grupos; se añade una nota para indicar la recla­
+sificación dentro de un nuevo código.
+
+ 11
+
+== page 12 ==
+Comentarios sobre Resistencia
+
+Si se conoce resistencia en campo a uno de los miembros del Grupo, lo más
+probable, aunque no exclusivamente cierto, es que se presente resistencia cru­
+zada a otros miembros del grupo. Cada vez hay más pruebas de que el grado de
+resistencia cruzada puede diferir entre miembros del grupo y especies de pató­
+genos o incluso dentro de cada especie. Para obtener la información más re­
+ciente sobre la resistencia y el estado de resistencia cruzada de un patógeno
+particular/combinación de fungicidas, se aconseja ponerse en contacto con re­
+presentantes locales del FRAC, representantes de los fabricantes de productos
+o técnicos en protección de cultivos. El manejo de la resistencia está condicio­
+nado por el riesgo intrínseco del fungicida, el riesgo del patógeno y el riesgo
+agronómico (véase la lista de riesgo de patógenos del FRAC).
+
+Han sido publicadas listas de clasificación de fungicidas similares por T. Locke
+en nombre del FRAG - UK (Fungicide Resistance, agosto de 2001), y por P. Le­
+roux (Classification des fongicides agricoles et résistance, Phytoma, La Défense
+des Végétaux, No. 554, 43-51, noviembre 2002).
+
+Última actualización: enero 2019 (basado en versión febrero 2018 de FRAC In­
+ternacional)1.
+
+ CÓDIGO Y NOMBRE MdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ benalaxil
+ benalaxil-M
+ fungicidas (=kiralaxil) A1: PA acilalaninas ARN polimerasa I (fenilamidas) metalaxil 4 ácidos metalaxil-M
+
+ hidroxi- A2: hidroxi- bupirimato (2-amino-) (2-amino-) 8 denucleicos adenosin (=mefenoxam)
+ desaminasa pirimidinas pirimidinas Metabolismo
+ A: A3:
+ síntesis de ADN/ heteroaromáticos isoxazoles himexazol 32
+ ARN (propuesto)
+
+1. Aviso legal:
+La lista de códigos FRAC es propiedad del FRAC y está protegido por las leyes de copyright. La lista puede ser
+usada para fines educativos sin permiso del FRAC. El uso comercial de este material puede hacerse únicamente
+con la autorización expresa, previa y por escrito del FRAC. La inclusión en la lista de códigos FRAC se basa en
+una evaluación científica del modo de acción de las materias activas; no proporciona ningún tipo de certificado
+para el uso de un producto o un juicio sobre la eficacia.
+
+12
+
+== page 13 ==
+CÓDIGO Y NOMBREMdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ B1: fungicidas MBC benzimidazoles tiabendazol
+ ensamblaje de la (Metil 1 ß-tubulina en Benzimidazol
+ mitosis Carbamatos) tiofanatos metil tiofanato
+
+ B2:
+ ensamblaje de la N-fenil carbamatosN-fenil dietofencarb 10 ß-tubulina en carbamatos
+ mitosis
+
+ B3: citoesqueleto ensamblaje de la benzamidas toluamidas zoxamida 22 ß-tubulina en del
+y mitosis
+
+ B4:
+ división celular fenilureas fenilureas pencicuron 20 motoras (sitio
+ desconocido)
+
+ B5: Proteínas deslocalización
+ B: de proteínas tipo benzamidas piridinilmetil-benzamidas fluopicolida 43
+ espectrina
+
+ B6: benzofenonas metrafenona
+ función de la aril-fenil-cetonas 50 actina/miosina/
+ fimbrina benzoilpiridinas (piriofenona)
+
+ fenil-benzamidas flutolanil
+
+ fenil-oxi-etil
+ tiofeno amidas (isofetamid)
+
+ piridinil-etil- fluopiram benzamidas
+ SDHI C2: (Inhibidores
+ complejo II: de la Succinato carboxamidasoxatin- carboxina 7 succinato deshidrogenasa) Respiración deshidrogenasa benzovindiflupyr
+ C.
+ bixafen
+ pirazol-4- fluxapyroxad carboxamidas isopirazam
+ pentiopirad
+
+ piridin- boscalida carboxamidas
+
+ 13
+
+== page 14 ==
+CÓDIGO Y NOMBRE MdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ metoxi-acrilatos azoxistrobin
+
+ metoxi- piraclostrobin
+ C3: carbamatos
+ complejo III:
+ citocromo bc1 fungicidas
+ (ubiquinol (Inhibidores QoI oximino-acetatos kresoxim-metiltrifloxistrobin 11
+ oxidasa) externos de la
+ en el sitio Qo Quinona) oxazolidina-dionas famoxadona
+ (gen cit b)
+ dihidro-dioxazinas fluoxastrobin
+
+ imidazolinonas fenamidona
+
+ C4:
+ complejo III: fungicidas QiI ciano-imidazoles ciazofamida
+ citocromo bc1 (Inhibidores
+ (ubiquinona internos de la 21
+ reductasa) en el Quinona) sulfamoil-triazoles amisulbrom
+ sitio Qi Respiración
+ C. C5: crotonatosdinitrofenil meptildinocap desacopladores
+ 29 de la fosforilación 2,6-dinitro- oxidativa anilinas fluazinam
+
+ C7:
+ transporte de ATP carboxamidastiofeno- carboxamidastiofeno- siltiofam 38 (propuesto)
+
+ C8:
+ complejo III: fungicidas QoSI citocromo bc1 (Inhibidores (ubiquinona externos de reductasa) en el la pirimidilaminatriazolo- ametoctradin 45 Quinona, unión sitio Qo, subsitio tipo estigmatelina) de unión de
+ estigmatelina
+
+ de proteínas D1:
+ biosíntesis fungicidas
+ y de metionina (Anilino- síntesis (propuesto) Pirimidinas)AP anilino-pirimidinas mepanipirimpirimetanilciprodinil 9
+ D: (gen cgs) aminoácidos
+
+14
+
+== page 15 ==
+CÓDIGO Y NOMBREMdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ E1: ariloxiquinolinas quinoxifen
+ transducción de
+ señales aza-naftalenos 13 señales (mecanismo quinazolinonas proquinazid de desconocido)
+
+ E2:
+ MAP/Histidina-
+ quinasa en la fungicidas PP fenilpirroles fludioxonil 12 de (fenilpirroles) transducción transducción
+ señales osmótica
+ E: (os-2, HOG1)
+
+ F1: anteriormente dicarboximidas
+
+ fungicidas AH
+ (Hidrocarburos
+ F3: Aromáticos) hidrocarburosaromáticos metil tolclofos peroxidación de la (clorofenoles, 14
+ célula (propuesto) nitroanilinas)
+
+ heteroaromáticos 1,2,4-tiadiazol etridiazol
+
+ F4:
+ permeabilidad
+ de la membrana carbamatos carbamatos propamocarb 28 celular,lípidos/ membrana ácidos grasos
+dela (propuesto)
+ de
+ F5: anteriormente fungicidas CAAsíntesis
+o Bacillus subtilis
+ F6: syn. B.amylolique- integridad disruptores Bacillus sp. y faciens* cepa
+ o microbianos de microbiano los fungicidas QST 713 44 las membranas (Bacillus sp.) lipopéptidostransporte celulares del producidos B.F:función patógeno amyloliquefaciens
+ cepa D747
+
+ Extracto de
+ Melaleuca
+ hidrocarburos alternifolia (arbol
+ F7: terpénicos, del té) disrupción de la extracto vegetal alcoholes 46 membrana celular terpénicos y Aceites vegetales (propuesto) fenoles terpénicos (mezclas):
+ Eugenol, geraniol
+ y timol
+
+ 15
+
+== page 16 ==
+CÓDIGO Y NOMBRE MdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+ imidazoles proclorazimazalil
+
+ bromuconazol
+ ciproconazol
+ difenoconazol
+ epoxiconazol
+ fenbuconazol fungicidas G1: DMI flutriafol demetilasa de la en (Inhibidores ipconazol la biosíntesis de demetilación) 3 triazoles metconazol esteroles miclobutanil (erg11/cip51) (SBI: Clase I) penconazol membranas C14-
+ propiconazol
+ las tebuconazol
+ en tetraconazol
+ triadimenol
+ triticonazol esterol
+ triazolintionas protioconazol
+ de
+ G2:
+ Δ14-reductasa morfolinas fenpropimorf
+ y aminas
+ Δ8gΔ7- (“morfolinas”) biosíntesis piperidinas fenpropidin 5
+ G: isomerasa
+ en la biosíntesis (SBI: Clase II)
+ de esteroles spiroketal-aminas spiroxamina (erg24, erg2)
+
+ fungicidas KRI hidroxianilidas fenhexamida G3: de la (Inhibidores 3-ceto reductasa, ceto Reductasa) 17 desmetilación C4
+ amino- fenpirazamina (erg27) pirazolinona (SBI: Clase III)
+
+ la amidas del ácido dimetomorf cinámico
+
+ fungicidas CAA decelular H5: del 40 celulosa sintasa (Amidas Ácido carbamatosvalinamida bentiavalicarbiprovalicarbvalifenalato Carboxílico) biosíntesispared
+ H: amidas del ácido mandipropamida mandélico
+
+ P1:
+ dela asociado
+ en salicilato huésped al benzo-tiadiazolBTH benzo-tiadiazolBTH acibenzolar-S-metil P 01 inducción P4: P:defensasplanta polisacáridos compuesto natural polisacáridos laminarin P 04
+ elicitores
+
+16
+
+== page 17 ==
+CÓDIGO Y NOMBRE MdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ dela etil fosfonatos fosetil-Al
+ en
+ P 07 huésped P7: fosfonatos ácido fosforoso fosfonatos (33) y sus sales inducción (fosfonato P:defensasplanta potásico)
+
+ U cianoacetamida- cianoacetamida- España) desconocido oxima oxima cimoxanilo 27 fungicidasen númerosde
+ (los
+ anteriormente fosfonatos (código 33), reclasificado a P07 en 2018 derivanregistrados
+ lista laestán desconocidoenno desconocido fenil-acetamida fenil-acetamidas ciflufenamid U 06
+ acción queo deaparecen
+ no disrupción de la
+ membrana celular guanidinas guanidinas dodina U 12 Modo que (propuesto) reclasificados
+
+ aceites minerales,
+ no aceites orgánicos,
+ NC: desconocido diversos diversos materialsales inorgánicas,de origen NC clasificado biológico(1)
+
+(1): las distintas sustancias están especificadas en la lista de nombres comunes de fungicidas.
+
+ 17
+
+== page 18 ==
+CÓDIGO Y NOMBRE MdA PUNTO DE GRUPO GRUPO QUÍMICO NOMBRECOMÚN CódigoFRAC ACCIÓN
+
+ (electrófilos) inorgánico inorgánico (diferentescobre(2)sales) M 01
+
+ inorgánico inorgánico azufre(2) M 02 (electrófilos)
+ con mancozeb ditiocarbamatos ditiocarbamatos metiram y relacionados M 03 y relacionados tiram (electrófilos) ziram actividad de químicosmulti-sitio contacto ftalimidas captan multi-sitio ftalimidas M 04 (electrófilos) folpet
+ Productosactividad cloronitrilos
+ (ftalonitrilos) cloronitrilos clortalonil M 05 M: (mecanismo (ftalonitrilos)
+ inespecífico)
+
+ quinonas
+ (antraquinonas) quinonas ditianona M 09 (antraquinonas) (electrófilos)
+
+ Trichoderma
+ asperellum
+ con Cepas: ICC012,
+ T25, T34 acción
+ Trichoderma de Competencia, Trichoderma spp. atroviride micoparasitismo, Microbiano biológicos y los metabolitos Cepas: antibiosis, enzimas (Trichoderma T11, SC1 BM 02 fungicidas líticas y resistencia spp.) modos producidos Trichoderma inducida gamsii Productos Cepa: ICC080 múltiples Trichoderma BM:
+ harzianum rifai
+ Cepa: T22
+
+(2): las distintas sustancias están especificadas en la lista de nombres comunes de fungicidas.
+*Se mantiene en inglés la denominación de los grupos para facilitar las búsquedas bibliográficas.
+** Las sustancias activas autorizadas como fungicidas en España pero que todavía no han sido clasificadas por
+el FRAC no se incluyen en la presente lista de códigos FRAC pero sí figuran en la lista de nombres comunes de
+fungicidas.
+***(Las sustancias que figuran en gris, cursiva y entre paréntesis) son aquellas presentadas para su registro en
+España pero sin autorización de uso concedida en la fecha de edición de este documento.
+
+18
+
+== page 19 ==
+Lista de nombres
+comunes de fungicidas
+ FRAC España 2019
+ (incluyendo la numeración de Código FRAC)
+
+== page 20 ==
+Los nombre comunes, código MdA, código FRAC y nombre de Grupo Químico
+incluidos en esta lista son los mismos que los empleados en la “Lista de códi­
+gos FRAC” asociada y la “Lista de organismos patógenos de plantas resisten­
+tes a agentes de control de enfermedades”.
+
+ Nombre común Código MdA CódigoFRAC Grupo químico
+
+ 8-hidroxiquinoleina NC
+
+ Aceite de clavo NC: desconocido NC diversos
+
+ Aceite de naranja NC: desconocido NC diversos
+
+ Acibenzolar-S-metil P1: benzo-tiadiazol BTH P01 benzo-tiadiazol BTH
+
+ Ácido fosforoso y sales P7: fosfonatos P07
+
+ Ametoctradin C8: QoSI 45 triazolo-pirimidilaminas
+
+ Amisulbrom C4: QiI 21 sulfamoil-triazoles
+
+ Ampelomyces quisqualis NC Cepa: M10
+
+ Aureobasidium pullulans
+ Cepas: DSM 14940 y 14941 NC
+
+ Azoxistrobin C3: QoI 11 metoxi-acrilatos
+
+ Azufre Multi-sitio M02 inorgánico
+
+ Bacillus subtilis disruptores microbianos de
+ (syn. B. amyloliquefaciens) F6: microbiano 44 las membranas celulares del
+ Cepa: QST713=AQ7133 patógeno
+
+ microbianos de Bacillus amyloliquefaciens F6: microbiano 44 lasdisruptoresmembranas celulares del Cepa: D747 patógeno
+
+ Benalaxil A1: fenilamidas 4 acilalaninas
+
+ Benalaxil-M
+ (kiralaxil) A1: fenilamidas 4 acilalaninas
+
+ Bentiavalicarb H5: fungicidas CAA 40 valinamida carbamatos
+
+ Benzovindiflupyr C2: SDHI 7 pirazol-4-carboxamidas
+
+ Bixafen C2: SDHI 7 pirazol-4-carboxamidas
+
+ Boscalida C2: SDHI 7 piridin-carboxamidas
+
+ Bromuconazol G1: DMI (SBI clase I) 3 triazoles
+
+20
+
+== page 21 ==
+Nombre común Código MdA CódigoFRAC Grupo químico
+Bupirimato A2: hidroxi-(2-amino)pirimidinas 8 hidroxi-(2-amino) pirimidinas
+
+Captan Multi-sitio: ftalimidas M04 ftalimidas
+
+Carbonato de hidrógeno NC: desconocido NC diversosde potasio
+
+Carboxina C2: SDHI 7 oxatin-carboxamidas
+
+Ciazofamida C4: QiI 21 ciano-imidazoles
+
+Ciflufenamid Desconocido: fenil-acetamida U06 fenil-acetamidas
+Cimoxanilo Desconocido:oximacianoacetamida- 27 cianoacetamida-oximas
+
+Ciproconazol G1: DMI (SBI clase I) 3 triazoles
+
+Ciprodinil D1: AP fungicidas 9 anilino-pirimidinas
+Clortalonil Multi-sitio:(ftalonitrilos)cloronitrilos M05 cloronitrilos (ftalonitrilos)
+
+Cobre, compuestos de:
+Hidróxido cúprico
+Oxicloruro de cobre Multi-sitio: inorgánico M01 inorgánicoÓxido cuproso
+Sulfato cuprocálcico
+Sulfato tribásico de cobre
+
+Coniothyrium minitans
+Cepa CON/M/91-08 (DSM NC
+9660)
+
+COS-OGA NC
+
+Dazomet NC
+
+Dietofencarb B2: N-fenil carbamatos 10 N-fenil carbamatos
+
+Difenoconazol G1: DMI (SBI clase I) 3 triazoles
+
+Dimetomorf H5: fungicidas CAA 40 amidas del ácido cinámico
+Ditianona Multi-sitio:(antraquinona)quinona M09 quinonas (antraquinonas)
+
+Dodina U12: desconocido U12 guanidinas
+
+Epoxiconazol G1: DMI (SBI clase I) 3 triazoles
+Etridiazol heteroaromáticosF3: fungicidas 14 1,2,4-tiadiazoles
+Eugenol F7: extractode la vegetal,membranadisrupción 46 hidrocarburos,fenoles terpénicosalcoholes y
+
+ 21
+
+== page 22 ==
+Nombre común Código MdA CódigoFRAC Grupo químico
+
+ Extracto de Melaleuca F7: extracto vegetal,
+ alternifolia (arbol del té) de la membrana disrupción 46 hidrocarburos,fenoles terpénicosalcoholes y
+
+ Famoxadona C3: QoI 11 oxazolidina-dionas
+
+ Fenamidona C3: QoI 11 imidazolinonas
+
+ Fenbuconazol G1: DMI (SBI clase I) 3 triazoles
+
+ Fenhexamida G3: KRI (SBI clase III) 17 hidroxianilidas
+
+ Fenpirazamina G3: KRI (SBI clase III) 17 amino-pirazolinonas
+ Fenpropidin G2: aminas(SBI Clase(morfolinas)II) 5 piperidinas
+ Fenpropimorf G2: aminas(SBI Clase(morfolinas)II) 5 morfolinas
+
+ Fluazinam C5 29 2-6-dinitro-anilinas
+
+ Fludioxonil E2: fungicidas PP 12 fenilpirroles
+
+ Fluopicolida B5: benzamidas 43 piridinilmetil-benzamidas
+
+ Fluopyram C2: SDHI 7 piridinil-etil-benzamidas
+
+ Fluoxastrobin C3: QoI 11 dihidro-dioxazinas
+
+ Flutolanil C2: SDHI 7 fenil-benzamidas
+
+ Flutriafol G1: DMI (SBI clase I) 3 triazoles
+
+ Fluxapyroxad C2: SDHI 7 pirazol-4- carboxamidas
+
+ Folpet Multi-sitio: ftalimida M04 ftalimidas
+
+ Fosetil-Al P7: fosfonatos P07 etil fosfonatos
+
+ Fosfonato potásico P7: fosfonatos P07
+ Geraniol F7: extractode la vegetal,membranadisrupción 46 hidrocarburos,fenoles terpénicosalcoholes y
+
+ Gliocadium catenulatum NC Cepa: J1446
+
+ Himexazol A3: heteroaromáticos 32 isoxazoles
+
+ Imazalil G1: DMI (SBI clase I) 3 imidazoles
+
+ Ipconazol G1: DMI (SBI clase I) 3 triazoles
+
+ Iprovalicarb H5: fungicidas CAA 40 valinamida carbamatos
+
+ (Isofetamid) C2: SDHI 7 fenil-oxi-etil tiofeno amidas
+
+22
+
+== page 23 ==
+Nombre común Código MdA CódigoFRAC Grupo químico
+
+Isopirazam C2: SDHI 7 pirazol-4- carboxamidas
+
+Kresoxim-metil C3: QoI 11 oximino-acetatos
+
+Laminarin P4: compuesto natural P04 polisacáridos
+Mancozeb Multi-sitio:relacionadosditiocarbamatos y M03 ditiocarbamatosrelacionados y
+
+Mandipropamida H5: fungicidas CAA 40 amidas del ácido mandélico
+
+Mepanipirim D1: fungicidas AP 9 anilino-pirimidinas
+
+Meptildinocap C5 29 dinitrofenil crotonatos
+
+Metalaxil A1: fenilamidas 4 acilalaninas
+
+Metalaxil-M
+(= Mefenoxam) A1: fenilamidas 4 acilalaninas
+
+Metam NC
+
+Metconazol G1: DMI (SBI clase I) 3 triazoles
+
+Metil tiofanato B1: MBC 1 tiofanatos
+
+Metil tolclofos F3: fungicidas AH 14 hidrocarburos aromáticos
+Metiram Multi-sitio:relacionadosditiocarbamatos y M03 ditiocarbamatosrelacionados y
+
+Metrafenona B6: aril-fenil-cetonas 50 benzofenonas
+
+Miclobutanil G1: DMI (SBI clase I) 3 triazoles
+
+Ortofenilfenol/2-fenilfenol NC
+
+Pencicuron B4: fenilureas 20 fenilureas
+
+Penconazol G1: DMI (SBI clase I) 3 triazoles
+
+Pentiopirad C2: SDHI 7 pirazol-4- carboxamidas
+
+Piraclostrobin C3: QoI 11 metoxi-carbamatos
+
+Pirimetanil D1: fungicidas AP 9 anilino-pirimidinas
+
+(Piriofenona) B6: aril-fenil-cetonas 50 benzoilpiridinas
+
+Polisulfuro de calcio Multisitio M02 inorgánico
+
+Procloraz G1: DMI (SBI clase I) 3 imidazoles
+
+Propamocarb F4: carbamatos 28 carbamatos
+
+Propiconazol G1: DMI (SBI clase I) 3 triazoles
+
+ 23
+
+== page 24 ==
+Nombre común Código MdA CódigoFRAC Grupo químico
+
+ Proquinazid E1: aza-naftalenos 13 quinazolinonas
+
+ Protioconazol G1: DMI (SBI clase I) 3 triazolintionas
+
+ Pseudomonas chlororaphis NC Cepa: MA 342
+
+ Pseudomonas sp NC Cepa: DSMZ 13134
+
+ Quinoxifen E1: aza-naftalenos 13 ariloxiquinolinas
+
+ (Saccharomyces cerevisiae NC Cepa LAS02)
+
+ Siltiofam C7: tiofeno carboxamidas 38 tiofeno carboxamidas
+ Spiroxamina G2: aminasSBI Clase(morfolinas)II 5 spiroketal-aminas
+
+ Tebuconazol G1: DMI (SBI clase I) 3 triazoles
+
+ Tetraconazol G1: DMI (SBI clase I) 3 triazoles
+
+ Tiabendazol B1: MBC 1 benzimidazoles
+ Timol F7: extractode la vegetal,membranadisrupción 46 hidrocarburos,fenoles terpénicosalcoholes y
+ Tiram Multi-sitio:relacionadosditiocarbamatos y M03 ditiocarbamatosrelacionados y
+
+ Triadimenol G1: DMI (SBI clase I) 3 triazoles
+
+ spp. y los Trichoderma asperellum BM: Productos biológicos con BM 02 metabolitosTrichoderma fungicidas Cepas: ICC012, T25, T34 múltiples modos de acción producidos
+
+ spp. y los Trichoderma atroviride BM: Productos biológicos con BM 02 metabolitosTrichoderma fungicidas Cepas: T11, SC1 múltiples modos de acción producidos
+
+ spp. y los Trichoderma gamsii BM: Productos biológicos con BM 02 metabolitosTrichoderma fungicidas Cepa: ICC080 múltiples modos de acción producidos
+
+ spp. y los Trichoderma harzianum rifai BM: Productos biológicos con BM 02 metabolitosTrichoderma fungicidas Cepa: T-22 múltiples modos de acción producidos
+
+ Trifloxistrobin C3: QoI 11 oximino-acetatos
+
+ Triticonazol G1: DMI (SBI clase I) 3 triazoles
+
+ Valifenalato H5: fungicidas CAA 40 valinamida carbamatos
+
+24
+
+== page 25 ==
+Nombre común Código MdA CódigoFRAC Grupo químico
+
+ Virus del mosaico del
+ pepino NC
+ Cepa: CH2, aislado 1906
+ Ziram Multi-sitio:relacionadosditiocarbamatos y M03 ditiocarbamatosrelacionados y
+
+ Zoxamida B3: benzamidas 22 toluamidas
+
+Autorizadas en MAPA pero no figuran específicamente en listado FRAC, no clasificadas.
+
+ 25
+
+== page 26 ==
+Fotos de la portada cedidas por:
+
+ 1 2
+
+ 3 4 5
+
+ 6 7 8
+
+1. Botrytis cinerea en fresa, SIPCAM IBERIA
+2. Monilinia spp. en melocotón, Oscar Agustí, ASCENZA
+3. Botrytis cinerea en tomate, Elena Izquierdo, KENOGARD
+4. Sphaerotheca fuliginea, Alejandro Pérez García, Universidad de Málaga
+5. Uncinula necator, SIPCAM IBERIA
+6. Plasmopara viticola, Begoña Martín, ADAMA
+7. Oidio en frutales de hueso, SIPCAM IBERIA
+8. Phytophtora infestans, SIPCAM IBERIA
+
+== page 27 ==
+Para más información contacte con la página web de FRAC internacional:
+ www.frac.info/
+
+ o por correo electrónico con FRAC España:
+ frac@aepla.es
+
+ Colaboradores:

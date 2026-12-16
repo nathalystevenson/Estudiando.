@@ -1,0 +1,124 @@
+{
+  "layer": "silver",
+  "generated_at": "2026-12-02T15:18:15.635161+00:00",
+  "bronze_generated_at": "2026-12-02T15:16:01.224035+00:00",
+  "documents_processed": 14,
+  "total_pages_extracted": 2161,
+  "total_words": 833372,
+  "pages_with_tables": 1439,
+  "pages_file": "C:\\Users\\Nat\\Downloads\\Proyecto_MIE 1\\Proyecto_MIE\\Proyecto PassiBot\\data\\silver\\pages.jsonl",
+  "documents": [
+    {
+      "doc_id": "316f18ddba68",
+      "source": "750422174-Agrios-Plant-Pathology.pdf",
+      "status": "processed",
+      "pages_extracted": 855,
+      "total_words": 447785,
+      "pages_with_tables": 818
+    },
+    {
+      "doc_id": "591aa02513c2",
+      "source": "Cultivo_poscosecha_y_comercializacion_de.pdf",
+      "status": "processed",
+      "pages_extracted": 347,
+      "total_words": 104178,
+      "pages_with_tables": 57
+    },
+    {
+      "doc_id": "04a5fb77665b",
+      "source": "Ecofisiologa_de_las_especies_pasiflorceas_cultivadas_en_Colombia.pdf",
+      "status": "processed",
+      "pages_extracted": 23,
+      "total_words": 8168,
+      "pages_with_tables": 0
+    },
+    {
+      "doc_id": "0185c123172f",
+      "source": "ENFERMEDADES EN GRANADILLA.pdf",
+      "status": "processed",
+      "pages_extracted": 23,
+      "total_words": 6667,
+      "pages_with_tables": 3
+    },
+    {
+      "doc_id": "1ced54d421ff",
+      "source": "folleto_Clasificación de fungicidas y bactericidas según el modo de acción.pdf",
+      "status": "processed",
+      "pages_extracted": 25,
+      "total_words": 4468,
+      "pages_with_tables": 14
+    },
+    {
+      "doc_id": "9f344fde85ba",
+      "source": "frac-code-list-2025.pdf",
+      "status": "processed",
+      "pages_extracted": 18,
+      "total_words": 4064,
+      "pages_with_tables": 15
+    },
+    {
+      "doc_id": "2c7b04fb0e2d",
+      "source": "frac-moa-poster-2024.pdf",
+      "status": "processed",
+      "pages_extracted": 1,
+      "total_words": 1561,
+      "pages_with_tables": 1
+    },
+    {
+      "doc_id": "1831ee2d0d07",
+      "source": "GuiatecnicagulupaMADR-UJTL.pdf",
+      "status": "processed",
+      "pages_extracted": 68,
+      "total_words": 27561,
+      "pages_with_tables": 61
+    },
+    {
+      "doc_id": "7e0f2e16e351",
+      "source": "Identification of Fungal Pathogens to Control Postharvest.pdf",
+      "status": "processed",
+      "pages_extracted": 23,
+      "total_words": 11085,
+      "pages_with_tables": 11
+    },
+    {
+      "doc_id": "464f62f2d13a",
+      "source": "list-of-first-confirmed-cases-of-plant-pathogenic-organisms-resistant-to-disease-control-agents_05_2020.pdf",
+      "status": "processed",
+      "pages_extracted": 76,
+      "total_words": 20683,
+      "pages_with_tables": 45
+    },
+    {
+      "doc_id": "d9eedd812539",
+      "source": "Lista de Especies de Passifloraceae de Colombia.pdf",
+      "status": "processed",
+      "pages_extracted": 17,
+      "total_words": 7306,
+      "pages_with_tables": 16
+    },
+    {
+      "doc_id": "f8310861c638",
+      "source": "Progress on Viruses of Passiflora edulis.pdf",
+      "status": "processed",
+      "pages_extracted": 25,
+      "total_words": 15063,
+      "pages_with_tables": 11
+    },
+    {
+      "doc_id": "2af7e8a4344e",
+      "source": "The WHO Recommended Classification.pdf",
+      "status": "processed",
+      "pages_extracted": 93,
+      "total_words": 28947,
+      "pages_with_tables": 75
+    },
+    {
+      "doc_id": "8eec65e0cdc0",
+      "source": "Zonas_aptas_pasifloras.pdf",
+      "status": "processed",
+      "pages_extracted": 567,
+      "total_words": 145836,
+      "pages_with_tables": 312
+    }
+  ]
+}

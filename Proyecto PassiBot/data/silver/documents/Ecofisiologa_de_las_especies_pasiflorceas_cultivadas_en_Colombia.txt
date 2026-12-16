@@ -1,0 +1,903 @@
+
+== page 1 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+Ecofisiología de las especies pasifloráceas cultivadas en Colombia
+Ecophysiology of Passifloraceae species cultivated in Colombia
+
+Gerhard Fischer1, Fánor Casierra-Posada2 y Wilson Piedrahíta3
+
+Resumen
+
+ Las pasifloráceas crecen tanto en los climas tropicales cálidos como en los
+fríos (latitud 0 hasta 35º), y las en zonas subtropicales dentro de un rango
+determinado. En Colombia, las pasifloráceas cultivadas requieren diferentes
+rangos de temperatura para su óptimo crecimiento, desarrollo y producción: el
+maracuyá entre 24 y 28ºC, la granadilla entre 16 y 24ºC, la gulupa entre 15 y
+20ºC y la curuba entre 13 y 16ºC. Temperaturas más altas deshidratan el líquido
+estigmático, imposibilitando la fecundación de las flores. En gulupa se encontró
+el rango óptimo para la polinización entre 25 y 30ºC. La alta radiación solar
+aumenta el potencial de rendimiento, la coloración y los grados Brix del fruto,
+pero induce el riesgo de “golpe de sol”. En Colombia, las altitudes recomendadas
+para su cultivo son: 0-1.300 msnm en maracuyá, 1.400-2.200 msnm en gulupa,
+1.500-2.200 msnm en granadilla y 1.800-3.200 msnm en curuba. Debido a la
+permanente fructificación de estas especies, la precipitación debe alcanzar valores
+entre 1.500 y 2.500 mm año-1 y debe estar bien distribuida, exigiendo el valor del
+límite superior del rango en zonas más bajas; sin embargo, durante el período de
+
+ 1 Profesor asociado, Facultad de Agronomía, Universidad Nacional de Colombia, Bogotá.
+e-mail: gfischer@unal.edu.co
+
+ 2 Profesor asociado, Facultad de Ciencias Agropecuarias, Universidad Pedagógica y Tecnológica
+de Colombia, Tunja. e-mail: fanor.casierra@uptc.edu.co
+
+ 3 Profesor asociado, Facultad de Agronomía, Universidad Nacional de Colombia, Bogotá.
+e-mail: wdpiedahitac@unal.edu.co
+
+ Miranda, D., G. Fischer, C. Carranza, S. Magnitskiy, F. Casierra-Posada, W. Piedrahíta y L.E. Flórez (eds.).
+ 2009. Cultivo, poscosecha y comercialización de las pasifloráceas en Colombia: maracuyá, granadilla, gulupa
+ y curuba. Sociedad Colombiana de Ciencias Hortícolas, Bogotá.
+
+== page 2 ==
+floración, la lluvia debe ser mínima, dado que el polen humedecido se revienta y
+pierde su funcionalidad. La sequía afecta negativamente la iniciación floral, pero
+una humedad relativa del 80% favorece la viabilidad del polen, la receptividad de
+los pistilos para la polinización y la fecundación. La tolerancia al viento es poca
+porque deseca prematuramente el estigma, dificultando la fecundación. Las pasifloráceas prosperan bien en suelos sueltos (francos a franco-arenosos), profundos
+y ricos en materia orgánica, bien drenados y con pH, en general, entre 5,5 y 7,5.
+
+Palabras clave: temperatura, radiación solar, altitud, precipitación, viento, suelo.
+
+Abstract
+
+Passifloraceae species grow both in the tropical warm climates as well as in the
+cold ones (latitudes 0-35), and, in subtropical zones, inside a certain climate
+range. In Colombia, the cultivated Passifloraceae require different ranges of
+temperature for optimal growth, development and production: between 24
+and 28ºC for yellow passion fruit, between 16 and 24°C for sweet granadilla,
+between 15 and 20ºC for purple passion fruit, and between 13 and 16ºC for
+banana passion fruit. Higher temperatures dehydrate the stigmatic liquid, disabling the fertilization of flowers. In purple passion fruit, the optimum range
+for pollination was found between 25 and 30ºC. High solar radiation increases
+the yield potential, coloration and Brix grades of fruits, but induces the risk
+of sun burn. In Colombia, the recommended altitudes for these cultures are:
+0-1,300 m a.s.l. for yellow passion fruit, 1,400-2,200 m a.s.l. for purple passion
+fruit, 1,500-2,200 m a.s.l. for sweet granadilla, and 1,800-3,200 m a.s.l. for
+banana passion fruit. Due to the permanent fructification of these species,
+precipitation must reach values between 1,500 and 2,500 mm year-1 and be well
+distributed, with a demand of the highest value at the lowest altitudinal sites.
+Nevertheless, during the period of flowering, the rain fall must be minimal,
+since the dampened pollen bursts and loses its functionality. The drought affects
+negatively floral initiation, but 80% relative moisture favors to pollen viability,
+receptivity of pistils for pollination and fertilization. The tolerance to wind is
+low because wind desiccates prematurely the stigma, making the fertilization
+difficult. Passifloraceae crops prosper well in soils with good porosity (loam to
+loam-sands), deep and rich in organic matter, well drained and with pH values,
+in general, between 5,5 and 7,5.
+
+Keywords: temperature, solar radiation, altitude, precipitation, wind, soil.
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 3 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+Introducción
+
+ La amplia gama de microclimas existente en Colombia favorece la presencia
+de una gran diversidad de especies vegetales útiles, entre ellas, diferentes frutales de enorme potencial, como las pasifloráceas, tanto para consumo interno
+como para la exportación. Uno de los factores limitantes más serios para el
+desarrollo de renglones promisorios en los mercados de países productores es
+la carencia de conocimiento en el área de la ecofisiología, debido a la falta de
+investigación estructurada en esta materia. Aunque se considera que el potencial
+de rendimiento y calidad de los cultivares frutícolas depende, en primer lugar,
+de su composición genética (Whiley y Searle, 1996). El medio ambiente tiene
+un efecto marcado en la expresión del genotipo y por ello, la provisión de un
+ambiente que ofrezca un mínimo de estrés es una condición indispensable para
+lograr altos rendimientos y mejor calidad de fruto.
+
+ Las frutas de la pasión se originaron en los bordes de los bosques húmedos
+de los valles bajos tropicales, donde las temperaturas medias se encuentran
+entre 20 y 30ºC, con alta humedad relativa y precipitaciones igualmente
+altas, bien distribuidas (Winks et al., 1988). Sin embargo, como ocurre en
+otros cultivos, este ambiente no parece ser el óptimo para un crecimiento y
+una producción favorable. En la actualidad, las pasifloráceas comerciales están
+distribuidas en los trópicos a diferentes altitudes, y en zonas subtropicales
+con temperaturas calientes o frescas, dependiendo de las exigencias de cada
+especie (Menzel y Simpson, 1994).
+
+ Aunque en Colombia existe alguna información referente a las exigencias
+agroecológicas de las especies pasifloras comerciales consideradas aptas para su
+crecimiento, desarrollo, producción y calidad, se presenta cierta confusión en la
+literatura internacional. Así, mientras Morley-Bunker (1999) recomienda como
+zonas aptas para el cultivo de las pasifloráceas regiones que no son frías, con
+sol directo y protegidas de vientos fuertes y fríos. Por su lado, McCain (1993)
+clasifica a las pasifloráceas dentro de los frutales con potencial para las zonas
+frías subtropicales. Probablemente, debido al uso del término “passion fruit”,
+refiriéndose en muchos casos a la gulupa (purple passionfruit, Passiflora edulis
+Sims.), y también en algunos a la granadilla (P. ligularis Juss.) o a la maracuyá
+(P. edulis f. flavicarpa), surgen diferencias en las recomendaciones agroecológicas.
+En estos casos, siempre hay que tener en cuenta la zona climática y geográfica
+donde el autor ha obtenido sus experiencias y conocer la especie y variedad.
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 4 ==
+Las pasifloráceas comestibles crecen dentro de un rango climático en la regiones tropicales cálidas y frías, es decir entre latitud 0 hasta 35º, siendo posible
+su cultivo en los trópicos ecuatoriales entre el nivel del mar hasta 3.200 msnm.
+Las variaciones en las condiciones climáticas, en muchos casos, son responsables de la respuesta en la producción de pasifloráceas en diferentes localidades
+y épocas del año (Menzel y Simpson, 1994). Los mismos autores afirman que
+varios investigadores han demostrado que la producción de las pasifloráceas
+está confinada a ciertas épocas del año, con cambios en la fructificación debidos
+a variaciones en la temperatura, el fotoperiodo, la irradiancia o la precipitación,
+siendo en muchos estudios, estos factores correlacionados entre si.
+
+ Todas las pasifloráceas requieren de una humedad moderada, pero difieren
+en su tolerancia a las temperaturas frescas (National Research Concil, 1989)
+y tienen en común que solamente pueden cultivarse comercialmente en sitios
+libres de heladas (Lüdders, 2003).
+
+ El presente trabajo pretende revisar la información científica relacionada
+con los diferentes factores ecofisiológicos de las pasifloras: la temperatura, la
+luz, la altitud, el agua, el estrés por sequía, la humedad relativa, el viento, el
+suelo, la humedad relativa, el viento y el suelo.
+
+Temperatura
+
+ Las regiones productoras de pasifloráceas cerca al ecuador presentan condiciones isotérmicas y la temperatura media depende de la altitud, además en el
+transcurso del año se presentan pocos cambios en la radiación. La temperatura
+afecta de manera indirecta el comportamiento de los agentes polinizadores.
+Temperaturas entre 20-25°C fomentan el vuelo de las abejas aumentando el
+número de flores polinizadas, aspecto de vital importancia en las pasifloráceas.
+
+ En zonas con veranos calientes, la duración de la vida útil del cultivo se
+disminuye; adicionalmente, se ha reportado una alta sensibilidad de las plantas
+a las heladas con daños severos cuando la temperatura se reduce hasta -2ºC. Por
+tanto, en regiones frías, se recomienda la siembra en laderas, con plantaciones
+espaciadas para una buena circulación del viento (Morley-Bunker, 1999).
+
+ La granadilla se comporta muy bien a temperaturas que oscilan entre 14 y
+24ºC con un óptimo entre 16 y 18ºC; las temperaturas superiores aumentan
+en forma significativa el consumo de agua y fertilizantes, por otro lado, las
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 5 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+temperaturas inferiores al óptimo conllevan a una mayor duración de la planta
+pero con crecimiento lento y baja producción (Castro, 2001).
+
+ En cultivos de granadilla, temperaturas mayores a 20°C, de una parte, ocasionan un mayor estrés hídrico, aumentando considerablemente las necesidades
+de agua y de fertilizante, y de otra, acortan la duración del ciclo de vida del
+cultivo (Castro, 2001); de igual forma la aparición y severidad de la enfermedad denominada Secadera, causada por Nectria haematococca Berk. & Br., es
+más grave en franjas altimétricas inferiores a 1.600 m y temperaturas promedio
+superiores a 20°C (Castro, 2001). Las temperaturas inferiores a 18°C ofrecen
+condiciones para una mayor durabilidad de la planta, pero con crecimiento
+lento y baja producción. Temperaturas menores a 10-12°C disminuyen la fecundación e incrementan el aborto de flores, que puede alcanzar un 90 a 95%
+y además, ocasionan cuarteamiento de los frutos jóvenes (Rivera et al., 2008).
+En general, estos autores afirman que la granadilla se ve afectada en zonas con
+temperaturas muy bajas (con presencia de heladas), con vientos fuertes o con
+riesgo de granizo y por ello no son recomendables, debido a que bajo estas
+condiciones se producen caída de flores y daños en los frutos.
+
+ El desorden fisiológico del cuarteamiento del fruto desarrollado de la granadilla se relaciona mucho con las oscilaciones de temperatura demasiado
+fuertes entre el día y la noche (Castro, 2001; Rivera et al., 2008). También
+Bernal (1994) se refiere al rajado que presenta un agrietamiento que rodea
+todo el fruto haciéndolo extremadamente duro y no comerciable. Este autor
+expresa que no existe un criterio claro acerca de las causas de este fenómeno,
+aparentemente causado por cambios bruscos de temperatura cuando suceden
+lluvias repentinas en días soleados, o probablemente se debe a algún síntoma
+de deficiencia (figura 1).
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 6 ==
+FIGURA 1. Rajado del fruto en una planta de granadilla en un huerto en San Raimundo (Cundinamarca), que tiene como posibles agentes causales la susceptibilidad
+varietal, cambios bruscos en la temperatura y en la humedad del suelo y las deficiencias
+nutricionales (Ca, B), ver Fischer (2005a).
+
+ Para las condiciones de Colombia, Jiménez (2006) reporta que las temperaturas óptimas para el cultivo de la gulupa están en el rango de 15 a 20°C. Sin
+embargo, las plantas maduras de gulupa pueden tolerar una helada ligera, pero
+sufren daños con temperaturas de 1 a 2ºC bajo cero (Beal y Farlow, 1984, cit.
+en Nakasone y Paull, 1998).
+
+ En este cultivo, temperaturas bajas, alrededor de 15°C en el día y 10°C en
+la noche reducen el crecimiento vegetativo y por ende la producción, pero
+las temperaturas altas cercanas a 30°C en el día y 25°C en la noche, pueden
+disminuir la producción de flores (Nakasone y Paull, 1998). Sin embargo, en
+el híbrido gulupa x maracuyá, Meinke y Karnatz (1990) encontraron que la
+producción de hojas, flores y frutos fue mayor a una temperatura constante
+de 25ºC que a 18ºC. También, Menzel y Simpson (1994) encontraron que la
+fotosíntesis en hojas individuales de gulupa es óptima cuando la temperatura
+del aire oscila entre 22 y 33ºC.
+
+ Utsunomiya (1992) transfirió plantas de gulupa antes de la floración a
+cámaras de crecimiento, observando que aquellas expuestas a 30/25ºC (día/
+noche) abrieron antes sus flores y el período de floración fue más corto que
+en las mantenidas a 20/15ºC; sin embargo, en este rango de temperatura alta
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 7 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+hubo poco cuajamiento de frutos, encontrándose ovarios pequeños con menos óvulos. Por otro lado, el peso de frutos fue más alto a 20/15ºC, debido al
+incremento del grosor de la cáscara. Ambos rangos de temperatura tuvieron
+poca influencia sobre la cantidad de jugo, pero sí sobre su composición; fue así,
+como a 20/15ºC, se acumuló más sacarosa en el fruto, mientras que a 30/15ºC
+se aumentó el contenido de monosacáridos (glucosa y fructosa).
+
+ En Viamão, Brasil (30ºS) una temperatura mínima de 14 a 22ºC y una
+máxima entre 21 y 30ºC fueron importantes para garantizar un cuajamiento
+adecuado de la gulupa (Manica et al., 1985). En Nambour, Australia, una temperatura de 14ºC en la época fría fue suficiente para el crecimiento de hojas
+de gulupa, mientras la floración y el cuajamiento se redujeron mucho a esta
+temperatura (Menzel y Simpson, 1994).
+
+ Ishihata et al. (1989) observaron en Japón que el desarrollo de la yema floral
+fue inhibido en épocas veraniegas cuando la temperatura media superaba los
+25ºC, por lo cual concluyeron que el rango óptimo de temperatura para la floración estaba entre 13 y 25ºC. Otros resultados fueron reportados por Menzel
+et al. (1987), en los cuales se encontró que temperaturas altas (30/25ºC día/
+noche) en el híbrido gulupa x maracuyá ‘Purple Gold’ causaron una mayor
+proporción de hojas, pero un menor porcentaje de raíces relacionado con el
+peso seco total de la planta, mientras este calor, en general, disminuyó el crecimiento y la floración, comparado con 25/20ºC.
+
+ En gulupa, el crecimiento del tallo fue mayor a una temperatura de 33/28ºC
+(día/noche) debido al crecimiento de ramas laterales, pero en este rango de
+temperatura el rendimiento de frutos fue más bajo comparado con el obtenido
+a 23/18ºC el cual fue más alto, debido al mayor número y peso individual de
+los frutos (Utsunomiya, 1992).
+
+ En pasifloráceas, en general, la temperatura afecta la polinización. En gulupa,
+Ishihata et al. (1989) observaron que el rango entre 25 y 30ºC fue óptimo para la
+polinización, mientras las temperaturas de 15 a 35ºC casi la anularon (figura 2).
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 8 ==
+FIGURA 2. Efecto de la temperatura sobre la germinación del polen de la gulupa (tomado de Menzel y Simpson, 1994).
+
+ A 18ºC Meinke y Karnatz (1990) encontraron menos semillas y frutos más
+pequeños comparados con aquellos producidos a 24ºC, lo cual, se sugiere que
+fue debido a un reflejo de la reducida germinación del polen a la menor temperatura, no obstante el porcentaje de las flores cuajadas en frutos fue similar. En
+Australia, Menzel y Simpson (1994) reportaron un bajo cuajamiento de frutos
+en días cálidos y secos con temperaturas máximas que sobrepasaban los 36ºC.
+
+ La acidez del fruto se puede ver afectada por la relación de temperatura
+diurna/nocturna. Así, para encontrar frutos con menor acidez en el híbrido
+gulupa x maracuyá ‘Summer Queen’ durante épocas de poca luz (invierno) y
+bajo invernadero en Japón, Yonemoto et al. (2006) compararon las temperaturas
+diurnas/nocturnas de 30/30ºC, 30/25ºC, 30/20ºC y 24/17ºC, y encontraron que
+la combinación óptima era 30/25ºC con la mayor relación azúcares/acidez (6,8),
+mientras una relación 24/17ºC mostró el mayor peso del fruto (93,5 g) y acidez
+titulable (3,99%), resultando en una relación azúcares/ácidos muy baja (4,7).
+
+ Varios estudios se refieren a la temperatura del suelo para el cultivo de la
+gulupa o sus híbridos. Menzel y Simpson (1994) concluyen que temperaturas
+bajas del suelo afectan la floración y rangos entre 20 y 30ºC la favorecen. Siendo necesario, para la floración de gulupa, la presencia de temperaturas del aire
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 9 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+relativamente altas, para el caso, se requiere de una moderada temperatura del
+aire (20-25ºC/15ºC día/noche). Simon y Karnatz (1983) constataron que una
+temperatura elevada del suelo, entre 23 y 28ºC, puede llegar a compensar una
+menor floración. Ensayos con el híbrido gulupa x maracuyá ‘E-23’ demostraron
+que para el crecimiento óptimo del tallo, nudos, hojas y flores una temperatura
+edáfica de 24ºC es favorable, pero, para las raíces la de 38ºC superó la de 24ºC
+(Menzel y Simpson, 1994).
+
+ El maracuyá puede crecer y desarrollarse en climas cálidos, tropicales y
+subtropicales. En climas templados su crecimiento es normal pero se retarda
+el inicio de la producción. El crecimiento óptimo ocurre entre 24 y 28ºC. En
+regiones con temperaturas promedio por encima de este rango, el crecimiento
+vegetativo de la planta es acelerado, pero disminuye su producción debido a
+que altas temperaturas deshidratan el líquido estigmático, imposibilitando la
+fecundación de las flores (Chacón, 1995). Para el cultivo del maracuyá, Didier
+(2001) recomienda zonas con temperaturas superiores a 6ºC.
+
+ En curuba, la temperatura promedio de desarrollo se encuentra entre los
+13 y 16ºC, siendo las temperaturas más bajas perjudiciales por la presencia de
+heladas (Campos, 2001). Por otra parte, el National Research Council (1989)
+menciona líneas de Passiflora mollissima que pueden aguantar temperaturas de
+-5ºC por poco tiempo.
+
+ En resumen, la temperatura del aire afecta tanto la polinización como el
+cuajamiento de los frutos de las pasifloráceas de tal forma que aunque el rango
+óptimo de temperatura difiere con la variedad, es un factor clave en la selección
+del sitio de siembra. Así, para maracuyá, las temperaturas óptimas se encuentran
+entre 24 y 28ºC, para granadilla entre 16 y 24ºC, para gulupa entre 15 y 20ºC
+y para curuba entre 13 y 16ºC.
+
+Luz
+
+ La duración, intensidad y calidad de la luz están dentro de los factores climáticos más importantes que determinan la calidad del fruto. La radiación solar,
+por su función en la fotosíntesis, además de influir sobre el tamaño y calidad
+de los frutos, es importante en la coloración y en el contenido de los sólidos
+solubles (índice refractométrico) que presenta el fruto en su madurez (Fischer,
+2000a). La luminosidad influye sobre el desarrollo de las pasifloráceas, princi-
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 10 ==
+palmente por la superficie del dosel expuesta, interviene en procesos como la
+diferenciación de primordios florales, la floración y la coloración del fruto, por
+la formación de azúcares y pigmentos, dado que es indispensable para la síntesis
+de antocianinas (Rivera et al., 2008).
+
+ De acuerdo con Didier (2001) la suficiente intensidad solar normalmente
+no es un problema en países tropicales, siempre y cuando, la longitud del día
+sea suficiente para estas especies que necesitan entre 10 y 11 horas luz por día,
+mientras la formación de flores se inhibe con menos de 8 horas luz por día.
+
+ Las pasifloráceas son susceptibles a cambios en la radiación solar. El potencial
+del rendimiento disminuye en la medida que la irradiancia (radiación solar por
+área y tiempo) se encuentra por debajo de la plena radiación, incluso durante
+periodos cortos como una semana o un mes. Este fenómeno tratan de explicarlo
+Menzel y Simpson (1994) mediante la interacción entre la temperatura y la
+radiación, que afecta drásticamente la floración, en el caso de presentarse altas
+temperaturas durante épocas de baja radiación.
+
+ Los golpes de sol son quemaduras en los frutos por exposición directa a los
+rayos solares y se ven favorecidos por podas severas que exponen los frutos a la
+radiación solar directa. Se manifiestan como manchas de color marrón oscuro,
+ubicadas en la parte expuesta, que a su vez se constituyen en fuentes de entrada
+a patógenos al fruto. Se controlan preventivamente evitando podas severas
+cuando los frutos estén próximos a la cosecha; adicionalmente deben removerse
+los frutos afectados para reducir fuentes de inóculo dentro del cultivo.
+
+ Todas las frutas pasifloráceas son muy susceptibles al golpe del sol, aún
+cuando ya se hayan desprendido de la planta. Por ejemplo en Nueva Zelanda,
+Sale (1987) reportó que se deben recoger los frutos maduros que han caído
+al suelo, dos a tres veces por día para evitar el golpe del sol. Sin embargo,
+cuando esta ocurriendo poco brillo solar es suficiente recogerlos dos a tres
+veces por semana. Adicionalmente, se debe tomar en consideración que estas
+quemaduras en frutos caídos no ocurren cuando se utiliza el emparrado como
+sistema de tutorado.
+
+ La granadilla requiere buenas condiciones de luminosidad para aumentar
+su tasa fotosintética por ello en zonas con alta nubosidad, los frutos toman una
+coloración parda; por ello las zonas con un promedio de 8 horas de brillo solar
+por día son las más adecuadas para su cultivo (Castro, 2001).
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 11 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+ En gulupa, los cambios en la radiación solar influyen sobre la productividad,
+y los días nublados reducen el crecimiento, el número de botones florales y la
+apertura de las flores. Menzel et al. (1986) observaron rendimientos bajos en
+gulupa en épocas siguientes a una baja radiación solar. En el híbrido gulupa
+x maracuyá ‘E-23’, al comparar una irradiancia baja (2,1 ó 6,3 MJ m-2 día-1)
+con valores de 10,5; 14,6 ó 20,9 MJ m-2 día-1, los valores altos aumentaron el
+crecimiento longitudinal de las ramas pero redujeron el área foliar, el peso
+seco y el número de las yemas florales de las plantas (Menzel et al., 1986). Esta
+respuesta a una menor irradiancia puede ser una explicación a la abscisión de
+flores reportada. El incremento en la densidad de plantas que conlleva a un
+sombreamiento entre las ramas, probablemente, también reduce el rendimiento
+de plantas individuales, sin embargo la producción por hectárea puede incrementarse hasta un cierto nivel (Menzel y Simpson, 1994); sin embargo, A.
+Casas (comunicación personal, 2006) afirma que el exceso de radiación solar
+causa daños en el fruto y en el desarrollo de la planta.
+
+ En el maracuyá, Watson y Bowers (1965, cit. por Menzel y Simpson, 1994)
+sugirieron que reacciona fotoperiódicamente, porque en días cortos de 8 horas
+no se produjeron flores, como sí ocurrió en Hawai (21ºN) donde hubo flores
+bajo una longitud natural de 11 horas o menos. Menzel y Simpson (1994) atribuyen estos resultados a una falta de inducción floral debido a una insuficiente
+radiación solar o temperatura.
+
+Altitud
+
+ Los diferentes regímenes de temperatura para el crecimiento de las pasifloráceas se pueden elegir teniendo en cuenta la altitud, siendo la temperatura el
+factor más afectado por la elevación. En Colombia, hay una reducción promedio
+de 0,6ºC por cada 100 m de incremento en la altitud. Como consecuencia, a
+medida que aumenta la altitud, la tasa de crecimiento de la planta disminuye, se incrementa la radiación, especialmente la ultravioleta, el crecimiento
+longitudinal del tallo se ve afectado, y los frutos están más propensos al golpe
+de sol. Por la reducción en la presión parcial de gases con el incremento de la
+elevación, las plantas tienden a aumentar el número de estomas para compensar,
+especialmente, el menor contenido de CO2 (Fischer, 2000b).
+ Con referencia a los rendimientos de las pasifloráceas en las zonas altas, la
+temperatura y la irradiancia parecen tener un efecto importante sobre la fluc-
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 12 ==
+tuación temporal de la producción, sin embargo, en huertos sin riego, el déficit
+hídrico también puede se un factor determinante (Menzel y Simpson, 1994).
+
+ La granadilla prospera bien en clima frío moderado con altitudes entre
+1.600 y 2.200 msnm, con un óptimo de 1.800 msnm (Bernal, 1994). Altitudes
+menores a 1.500 msnm reducen la viabilidad del polen. En sitios inferiores
+a 1.700 msnm, es mayor la incidencia de los insectos plaga, se disminuye el
+tamaño de los frutos, obteniéndose un porcentaje superior a 50% de frutas de
+segunda calidad, lo que reduce significativamente la rentabilidad del cultivo.
+En plantaciones de granadilla, establecidas a altitudes superiores a 2.500 m, si
+bien es cierto, se presentan frutos más grandes y el ciclo de producción es más
+largo, también existe una mayor incidencia de enfermedades fungosas causadas
+por patógenos como Nectría y Botrytis. Adicionalmente, a esta altitud también
+se disminuye la población de agentes polinizadores naturales (Castro, 2001).
+
+ El National Research Council (1989) reporta que la granadilla crece bien
+en altitudes medias; sin embargo, no soporta temperaturas inferiores a -1ºC.
+En Ecuador, se cultiva entre 2.200 y 2.700 msnm, pero en Bolivia y Colombia
+a partir de 800 msnm.
+
+ En el caso de gulupa, la producción comercial en Colombia se encuentra
+entre 1.400 y 2.200 msnm; la producción en altitudes mayores inicia a los 12
+a 18 meses y el tamaño de la fruta se reduce (H. Guevara y J. Luna, comunicación personal, 2006). De otra parte, en altitudes de 1.200 a 1.500 msnm la
+vida útil del cultivo es de 8 años, mientras que a 800 msnm las plantaciones
+son económicamente viables sólo durante 3 a 4 años (Nakasone y Paull, 1998).
+
+ El maracuyá amarillo es la pasiflorácea “más tropical en su requerimiento”,
+en Colombia se cultiva comercialmente desde el nivel del mar hasta los 1.300
+msnm. Es muy importante resaltar el buen comportamiento del cultivo en la
+zona marginal de la franja cafetera, o sea, por debajo de los 1.350 msnm en los
+departamentos de Caldas, Quindío y Risaralda (Chacón, 1995).
+
+ Campos (2001) destaca la buena adaptación de la curuba en zonas tropicales y subtropicales; en el caso de Colombia se produce comercialmente en
+altitudes que fluctúan entre 1.800 y 3.200 msnm, mientras Angulo y Fischer
+(1999) limitan la zona de buen crecimiento entre 2.000 y 3.000 msnm para
+esta especie. Se logra una mejor adaptación de la curuba a condiciones más
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 13 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+frescas que para P. edulis, y puede crecer hasta a 3.400 msnm, p.e. en Cuzco
+(Perú), además, por corto tiempo, tolera temperaturas de hasta -5ºC (National
+Research Council, 1989).
+
+Agua
+
+ El suministro adecuado de agua, es fundamental para el buen desarrollo de
+los frutales, especialmente después de la plantación y durante la época de floración, por tanto, el cuajamiento y el llenado del fruto presentan limitaciones
+en plantaciones instaladas en zonas sin riego, con altos niveles de evapotranspiración, y en climas fríos, por la disminución de la precipitación con la altitud
+(Fischer, 2005b). Las funciones fisiológicas del agua, de acuerdo con Kramer
+y Boyer (1995), se pueden resumir en cuatro puntos: es el elemento esencial
+del protoplasma (80 a 90% del peso fresco), es disolvente, reactivo, y además,
+mantiene la turgencia de la planta.
+
+ En las especies pasifloráceas, donde se presenta floración y fructificación
+durante todo el año, la precipitación debe estar distribuida en todos los meses
+del año y se convierte en un factor crítico en aquellos sitios donde no hay
+facilidad para el suministro de riego adicional. Cuando falta el agua en alguna de las fases críticas, como en la brotación de yemas florales, fecundación,
+cuajamiento y llenado, los frutos se quedan pequeños o se caen. El estado de
+mayor demanda de agua por el fruto es durante su llenado. En la maduración
+se requiere en menor proporción (Fischer, 2000a).
+
+ Un suministro equilibrado de agua asegura un contenido adecuado de
+carbohidratos y ácidos en el fruto al momento de la madurez y una menor
+velocidad de degradación durante las fases de poscosecha, mientras durante el
+período de floración, la lluvia debe ser mínima, por cuanto el polen mojado, se
+revienta y pierde su funcionalidad. También en los climas húmedos y lluviosos
+se puede presentar ablandamiento del exocarpo del fruto (Rivera et al., 2008).
+Además, la lluvia abundante disminuye la actividad de insectos reduciendo la
+polinización (Nakasone y Paull, 1998).
+
+ En general, las pasifloráceas requieren una precipitación bien distribuida cercana a 1.500 mm por año, por ello, no crecen bien en zonas con una temporada
+seca marcada, sin riego suplementario (Didier, 2001). Como límite pluviométrico inferior, Gilmour (1983, cit. en Lüdders, 2003) sugiere para los cultivos
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 14 ==
+de granadilla y gulupa zonas con un mínimo de 900 mm de precipitación
+uniformemente distribuida.
+
+ Para el caso de la granadilla en Colombia, Castro (2001) recomienda una
+adecuada precipitación con cantidades superiores a 1.500 mm al año, bien
+distribuidos, con un requerimiento promedio de 4 mm de agua por planta al
+día. Si no se cuenta con sistema de riego, es importante hacer coincidir la prefloración con el máximo de lluvias para poder obtener mayores rendimientos.
+Bernal (1994) especifica que el rango de la precipitación en granadilla debe
+estar entre 1.500 y 2.500 mm distribuidos durante el todo el año.
+
+ Como se mencionó anteriormente, la lluvia durante la apertura floral puede
+tener efectos perjudiciales sobre cuajamiento de los frutos en pasifloráceas. En
+Japón se encontró que la gulupa durante un clima lluvioso redujo el cuajado
+de frutos a menos del 50% debido al rompimiento al de los granos de polen
+en contacto con el agua (Ishihata et al., 1989); es por ello que los periodos
+extensos de lluvia afectan negativamente el cuajamiento de pasifloráceas y
+se constituyen en un problema en las zonas productoras del país. Adicionalmente, las frutas de la pasión, especialmente la gulupa, son susceptibles a la
+pudrición radical, por lo cual los productores deben evitar el encharcamiento
+de los cultivos.
+
+ El maracuyá ha sido cultivado exitosamente en Hawai con una precipitación de 1.000 a 1.500 mm y con riego adicional durante épocas secas
+(Nakasone y Paull, 1998).
+
+ En el caso de la curuba, los cultivos se pueden establecer en sitios con un
+rango entre 1.000 a 1.500 mm anuales, repartidos uniformemente; por tanto,
+si las condiciones no son favorables, se debe utilizar riego artificial (Campos,
+2001).
+
+Sequía
+
+ En pasifloras, la tolerancia a la sequía es poca, debido a su sistema radical
+fibroso y superficial, que puede resultar en poca inducción floral y en caída
+de frutos, hasta llegar a la defoliación de la planta (Morley-Bunker, 1999).
+El déficit hídrico reduce el crecimiento foliar, la producción de flores, el
+tamaño de los frutos, y en caso de estrés severo, se defolian las ramas y se
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 15 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+induce la caída de frutos (Menzel y Simpson, 1994). En general, una reducida
+producción de las especies pasifloráceas en condiciones de un estrés hídrico,
+se atribuye más a una disminución de botones florales que a una abscisión
+prematura de flores o frutos. Por consiguiente, estas especies no pueden crecer
+en zonas con una temporada seca marcada cuando no hay disponibilidad de
+riego suplementario (Didier, 2001).
+
+ En plantas de granadilla expuestas a estrés hídrico de hasta -70 kPa (medido
+con tensiómetro), disminuyó notablemente el área foliar, el número de hojas por
+planta, el crecimiento longitudinal de ramas y la relación parte aérea/raíz de las
+plantas (Casierra-Posada y Roa, 2007). Esta reacción se atribuyó al incremento
+de la longitud de raíces bajo condiciones de estrés hídrico con miras a una mayor
+posibilidad de toma de agua, y a la reducción de la superficie foliar, con el fin
+de reducir la tasa de transpiración. Adicionalmente, mencionan los autores,
+que el ABA (ácido abscísico) induce la acumulación de iones en las vacuolas
+de las células epidermales de las raíces, los cuales incrementan el potencial
+osmótico citosólico en estas células. Esto provoca una mayor permeabilidad
+de las membranas celulares de la raíz, lo que conduce a una mayor posibilidad
+en la toma de agua por parte de las raíces.
+
+ El valor de la relación raíz: parte aérea se incrementó 22,5% como consecuencia de la exposición de las plantas de Passiflora ligularis al estrés hídrico;
+esta condición también indujo diferencia en cuanto a la asignación de materia
+seca en los diferentes órganos de las plantas. Mientras que en hojas y ramas
+se produjo una reducción de 13,3 y 13,4% en el contenido de materia seca,
+respectivamente, como consecuencia del estrés hídrico, en el tallo y las raíces
+se incrementó su contenido 19 y 16,9%, respectivamente (Casierra-Posada
+y Roa, 2007), lo cual se puede apreciar en la figura 3. El incremento en la
+masa radical puede argumentarse con un aumento en la longitud de las raíces
+inducido por el ABA bajo condiciones de estrés hídrico, lo cual tiene una
+relación directa con el incremento de la acción enzimática de la xiloglucanoendo-transglicosilasa (XET) y con la acumulación de aminoácidos como la
+prolina, de las cuales, la última actúa como osmoprotectante. La enzima XET
+debilita los enlaces entre xiloglucanos y celulosa en las paredes de las células
+posibilitando así su proceso de elongación (Hartung y Gimmler, 1994; Cramer
+et al., 2001; Park et al., 2003).
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 16 ==
+FIGURA 3. Modificación del patrón de acumulación de materia seca en plantas de
+granadilla (Passiflora ligularis Juss.) expuestas a estrés hídrico. Tomado de CasierraPosada y Roa (2007).
+
+ En el híbrido gulupa x maracuyá ‘E23’ Menzel et al. (1986) evaluaron la
+respuesta a diferentes niveles de humedad del suelo irrigando sólo cuando el
+potencial de agua del suelo bajaba a -2,5 kPa (capacidad de campo), -10, -140
+ó -1.500 kPa en un suelo arenoso; estos tratamientos eran equivalentes a riegos
+cada 4-7, 7-8, o 16-18 días. El crecimiento vegetativo fue afectado por el estrés
+hídrico e igualmente la iniciación floral no ocurrió en el tratamiento más severo.
+Sin embargo, parece que el botón floral en desarrollo adquiere cierta resistencia
+a la desecación del suelo, mientras que el tamaño de la flor sí se reduce con la
+severidad del estrés hídrico, pero sin abscisión prematura. Mientras las raíces
+mantienen más tiempo su crecimiento durante un estrés hídrico, las ramas
+laterales se alargan menos y la abscisión de hojas se acelera, comparada con los
+tratamientos control. Por otra parte, cuando los híbridos gulupa x maracuyá se
+someten a estrés hídrico, el potencial hídrico foliar se recupera en el lapso de
+un día después de un riego, mientras que el crecimiento foliar se reinicia 4 días
+después y la fotosíntesis en unos 6 días (Menzel y Simpson, 1994).
+
+ Menzel y Simpson (1994) afirman que a pesar de que en pasifloráceas, el
+nivel mínimo de humedad del suelo no está definido para los diferentes tipos
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 17 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+del suelo, el potencial hídrico del mismo no debe reducirse por debajo de -13 a
+-20 kPa, para una producción de frutos óptima. De manera particular, Staveley
+y Wolstenholme (1990) recomiendan que en gulupa (colocada sobre el portainjerto clonal Passiflora caerulea) el potencial hídrico del suelo no debe exceder
+-20 kPa durante los periodos críticos de diferenciación floral y cuajamiento del
+fruto. Adicionalmente, las plantas expuestas a este tipo de estrés reaccionaron
+incrementando su contenido en carbohidratos no estructurales en la base del tallo.
+
+Humedad relativa (HR)
+
+ En general, la HR del aire influye sobre la temperatura del aire, la presencia
+de vientos, nieblas, lloviznas y, además, disminuye la insolación. La alta HR
+dificulta la transpiración adecuada del frutal, originando una deficiente absorción de los nutrientes que son tomados por flujo en masa; la planta se torna
+sensible al desarrollo de enfermedades y se disminuye la eficacia de las aplicaciones de agroquímicos aplicados en forma de aspersión. Además, en periodos
+de floración dificulta la transferencia de polen y el vuelo de las abejas. Si en
+una zona existen periodos prolongados con HR alta, es aconsejable sembrar las
+plantas a mayor distancia y además garantizar la aireación de la copa, mediante
+el aclareo de ramas (Fischer, 2000c). Por otra parte, una HR muy baja (<40%),
+acompañada de vientos calurosos, pueden originar marchitamiento de flores,
+deshidratación, y cese de la fotosíntesis por el cierre de los estomas; además
+puede suceder la muerte de brotes tiernos.
+
+ Para la mayoría de los frutales, una HR entre 65 y 75% es la más adecuada, sin embargo Morley-Bunker (1999) advierten que una alta HR aumenta
+la susceptibilidad a enfermedades foliares y de frutos en pasifloráceas. En la
+granadilla, Garcés y Saldarriaga (1992) recomiendan una HR alta y uniforme
+alrededor de 85% para favorecer la viabilidad del polen y la receptividad de los
+pistilos, factores importantes para la polinización y fecundación. Por su parte,
+Bernal (1994) recomienda para la granadilla un HR cercana al 75% y Angulo
+(2008) entre 70 y 75%.
+
+Viento
+
+ La tolerancia de las especias pasifloráceas al viento es poca (Morley-Bunker,
+1999). Los vientos suaves tienen efectos benéficos sobre las plantas, como el
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 18 ==
+secado de las hojas y frutos mojados después de una lluvia y el refrescado de las
+hojas en días calurosos; además, aseguran la renovación del CO2 en la zona de
+vegetación. En contraposición, los vientos fuertes imposibilitan el vuelo de los
+agentes polinizadores, causan roturas en los limbos foliares, golpes y cicatrices en
+los frutos que finalmente pueden originar su caída. De otra manera, los vientos
+intensos pueden originar un derrame de las flores, y en casos extremos, derribar
+la espaldera y las plantas.
+
+ Mientras Friedrich y Fischer (2000) afirman que la velocidad del viento de
+1,7 m s-1 (6,12 km h-1) es la óptima para el crecimiento de frutales, Gil-Albert
+(1989) sostiene que para garantizar el vuelo de las abejas, la velocidad del viento
+debe alcanzar un valor máximo de 10 km h-1.
+
+ Los vientos cálidos y secos, en forma prolongada, aumentan la transpiración
+y deshidratación del dosel y exageradamente causan el denominado “asurado”
+o golpe de calor en la copa. Por otra parte, bajo estas condiciones, la pérdida
+de agua en el huerto se incrementa gravemente por evapotranspiración alta,
+lo que genera el desecamiento del suelo e incrementa las necesidades de agua
+de riego. Por lo anterior, en sitios con alta incidencia de viento, se recomienda
+la instalación de una barrera con especies arbóreas.
+
+ En resumen, los vientos excesivos en el cultivo de granadilla afectan en
+forma indirecta el proceso de floración y polinización, por cuanto abejas y
+abejorros, especies polinizadoras se desplazan mejor en ambientes con poco
+viento. También, los vientos fuertes pueden ocasionar daños mecánicos a las
+flores, pudiendo desecar prematuramente el estigma y el estilo, reduciendo el
+desarrollo del tubo polínico y afectando la germinación del polen. En ambientes en calma se obtiene un mejor cuajamiento de los frutos, mientras que los
+vientos secos producen aumento en la tasa de transpiración, desecación de
+los brotes tiernos y disminución de los valores de los índices de crecimiento
+(Rivera et al., 2008).
+
+Suelo
+
+ Las pasifloráceas, por hábito de crecimiento trepador, permiten la conservación del suelo, al evitar su contacto directo con los rayos solares y al reducir
+el impacto erosivo de la lluvia (Castro, 2001).
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 19 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+ Las características físicas del suelo como la pendiente, la profundidad efectiva, el perfil, la textura, la estructura y el drenaje natural influyen directamente
+en el desarrollo de estos cultivos, por ello Rivera et al. (2008) los consideran
+determinantes para su éxito. Por otra parte, según Nakasone y Paull (1988), las
+pasifloráceas pueden tolerar un rango amplio de tipos de suelo, pero son plantas
+altamente susceptibles a un drenaje pobre que favorezca la hipoxia. En cuanto
+a la reacción del suelo, el pH puede oscilar entre 5,5 a 6,8; y finalmente, los
+suelos arcillos y pesados no se consideran adecuados, por lo cual Morley-Bunker
+(1999) menciona los francos arenosos como los más favorables, especialmente,
+por su baja tolerancia al encharcamiento.
+
+ Para granadilla, Castro (2001) recomienda los suelos francos, arcillosos o
+arenosos, con capacidad para retener humedad, aireados, sin riesgo de inundación, con contenidos medios o altos de materia orgánica, y cuyo perfil A sea
+de 30 a 40 cm. Los suelos pesados y sometidos a encharcamiento prolongado
+impiden el crecimiento de las raíces y provocan pudriciones radicales bastante
+nocivas para el cultivo. En cuanto al pH, el rango más favorable se encuentra
+entre 6,0 y 6,5 (Bernal, 1994). Para la determinación de las características deseables del suelo, se recomienda hacer calicatas en sitios representativos de los
+terrenos a cultivar, que permitan conocer las características del perfil y prever
+posibles inconvenientes en el cultivo, tales como encharcamiento, presencia de
+horizontes endurecidos, horizontes limitados, niveles freáticos altos y presencia
+de sales, entre otros.
+
+ Lekeu (2001) destaca que aunque la gulupa crece en diversos tipos de suelo, estos deben acondicionarse en caso de ser compactos o mal drenados, se
+prefieren aquellos con texturas arenosas para el crecimiento y desarrollo del
+sistema radical. En cuanto al pH, es aconsejable que se encuentre entre 6,5 a
+7,5. Mientras Morton (1987) recomienda suelos con altos contenidos de materia
+orgánica y baja presencia de sales, Lekeu (2001) reporta una cierta tolerancia
+a la salinidad de la gulupa.
+
+ El maracuyá requiere suelos ricos en materia orgánica, fértiles, profundos y
+con drenaje suficiente que impida el anegamiento. El valor de pH, debe ubicarse entre 5,5 y 8,0; la producción en suelos a valores de pH altos se explica,
+según Chacón (1995), por su tolerancia a la salinidad. En suelos con drenaje
+limitado, el exceso de humedad favorece el desarrollo de enfermedades radicales, como la pudrición seca del cuello de raíz, causada por el hongo Fusarium
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 20 ==
+sp., la cual puede causar una destrucción total del cultivo; terrenos con textura
+arcillosa obligan a la construcción de drenajes superficiales, que impidan la
+acumulación de aguas lluvias o de riego en el cuello de la raíz. En resumen, los
+suelos de textura franca, con alta capacidad de retención de agua, favorecen
+el cultivo porque suministran a la planta los niveles de humedad que este demanda (Chacón, 1995).
+
+ Estudios realizados en Brasil, usando ocho niveles de conductividad eléctrica
+del agua (CEA), entre 1 y 8 dS m-1, demostraron que el maracuyá es moderadamente tolerante a la salinidad, con respecto al vigor y el desarrollo inicial de
+la planta (Loureiro et al., 2002). Sin embargo, la CEA a partir de 4,43 dS m-1
+mostró efectos nocivos en la germinación de semillas de esta especie.
+
+ Con referencia al relieve del terreno, las pasifloráceas en Colombia se
+establecen tanto en zonas planas como inclinadas. Por ejemplo el cultivo de
+la curuba predomina en zonas altas de ladera, donde se dificulta un poco el
+establecimiento de los diferentes tipos de espaldera; en el caso de cultivos en
+las zonas planas, si bien, es más fácil el manejo, Campos (2001) menciona el
+problema de presencia de heladas y vientos fuertes.
+
+/LWHUDWXUD FLWDGD
+
+Angulo, R. 2008. Granadilla Passiflora ligularis. Bayer CropScience, Bogotá.
+
+Angulo, R. y G. Fischer. 1999. Los frutales de clima frío en Colombia. La curuba. Ven-
+ tana al Campo Andino 2(2), 24-28.
+
+Bernal, J.A. 1994. El cultivo de la granadilla (Passiflora ligularis). pp. 183-196. En:
+ Memorias Curso Regional de Actualización en Frutas Tropicales. C.I. Nataima,
+ Corpoica, Espinal, Colombia.
+
+Campos, T. 2001. La curuba. Su cultivo. Iica, Ed. Guadalupe, Bogotá.
+
+Casierra-Posada, F. y H.A. Roa. 2007. Efecto del déficit hídrico moderado en el suelo
+ sobre el crecimiento y distribución de materia seca en granadilla (Passiflora ligularis
+ Juss.). Rev. UDCA Actual. Divulg. y Cient. 9(2), 169-180.
+
+Castro, L. 2001. Guía básica para el establecimiento y mantenimiento del cultivo de
+ la granadilla. Asociación Hortofrutícola de Colombia (Asohofrucol), Bogotá.
+
+Chacón, C. 1995. Fertilización del maracuyá. pp. 187-192. En: Guerrero, R. (ed.) Fer-
+ tilización de cultivos en clima medio. Monómeros Colombo-Venezolanos, Bogotá.
+
+ (&2),6,2/2*Ë$ '( /$6 (63(&,(6 3$6,)/25È&($6 &8/7,9$'$6 (1 &2/20%,$
+
+== page 21 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+Cramer, G.R., C.L. Schmid y C. Bidart. 2001. Analysis of cell wall hardening and cell wall
+ enzymes of salt-stressed maize (Zea mays) leaves. Aust. J. Plant Physiol. 28, 101-109.
+
+Didier, C. 2001. Growing passion fruit. Tropical Fruits Newsletter 38-39, 24-27.
+
+Fischer, G. 2005a. El problema del rajado del fruto de uchuva y su posible control. pp.
+ 55-82. En: Fischer, G., D. Miranda, W. Piedrahita y J. Romero (eds.). Avances en
+ cultivo, poscosecha y exportación de la uchuva (Physalis peruviana L.) en Colombia.
+ Unibiblos, Universidad Nacional de Colombia, Bogotá.
+
+Fischer, G. 2005b. Aspectos de la fisiología aplicada de los frutales promisorios en cultivo
+ y poscosecha. Rev. Comalfi 32(1), 22-34.
+
+Fischer, G. 2000a. Efecto de las condiciones en precosecha sobre la calidad poscosecha
+ de los frutos. Rev. Comalfi 27(1-2), 39-50.
+
+Fischer, G. 2000b. Ecophysiological aspects of fruit growing in tropical highlands. Acta
+ Hort. 531, 91-98.
+
+Fischer, G. 2000c. Ecofisiología en frutales de clima frío moderado. pp. 51-59. En:
+ Memorias 3er Seminario de Frutales de Clima Frío Moderado. 20-22 de noviembre.
+ Corpoica, Manizales, Colombia.
+
+Friedrich, G. y M. Fischer. 2000. Physiologische Grundlagen des Obstbaues. Verlag
+ Ulmer, Stuttgart, Alemania.
+
+Garcés, J.A. y R.I. Saldarriaga. 1992. El cultivo de la granadilla. Cooperativa Integral
+ de Urrao, Colombia.
+
+Gil-Albert, F. 1989. Tratado de arboricultura frutal. Vol. II. La ecología del árbol frutal.
+ Ed. Mundi-Prensa, Madrid.
+
+Hartung, W. y H. Gimmler. 1994. A stress physiological role of abscisic acid (ABA) in
+ lower plants. Prog. Bot. 55, 157-194.
+
+Ishihata, K., T. Shindo, y S. Iwahori. 1989. Floral bud differentiation and development
+ in purple passionfruit, Passiflora edulis Sims. Bulletin Faculty of Agriculture, Kagso-
+ hima University 39. 103-112.
+
+Jiménez, Y. 2006. El cultivo de la gulupa Passiflora edulis Sims. Trabajo final. Especializa-
+ ción en Horticultura, Facultad de Agronomía, Universidad Nacional de Colombia,
+ Bogotá.
+
+Kramer, P.J. y J.S. Boyer. 1995. Water relations of plants and soil. Academic Press, San
+ Diego, CA.
+
+),6&+(5 &$6,(55$ 326$'$ < 3,('5$+Ë7$
+
+== page 22 ==
+Loureiro, F., H. Gheyi, S. Batista, C. Uyeda y P. Fernandes. 2002. Water salinity and
+ initial development of yellow passion fruit. Scientia Agric. 59(3), 491-497.
+
+Lekeu, J.-P. 2001. Passion fruit. pp. 626-631. En: Raemaekers, R.H. (ed.). Crop pro-
+ duction in tropical Africa. Dgic; Ministry of Foreign Affairs; External Trade and
+ International Cooperation, Bruselas, Bélgica.
+
+Lüdders, P. 2003. Granadilla (Passiflora edulis Sims.) a multiple useful tropical fruit.
+ Erwerbs-Obstbau 45, 186-191.
+
+Manica, I., R. Ritzinger, O.C. Koller, J. Riboldi, R.M. Ramos y A.E.C. Rodrigues. 1985.
+ Efecto de seis espaciamientos de plantío sobre la producción del tercer año del ma-
+ racuyá amarillo (Passiflora edulis f. flavicarpa Deg.) en Viamão, Rio Grande do Sul,
+ Brasil. Fruits 40, 265-270.
+
+McCain, R. 1993. Goldenberry, passionfruit, and white sapote: potential fruits for cool
+ subtropical areas. pp. 479-486. En: Janick, J. y J.E. Simon (eds.). New crops. Wiley,
+ Nueva York, NY.
+
+Meinke, H. y A. Karnatz. 1990. Influence of air and soil temperatures on grafted and
+ self-rooted Passiflora hybrids. Scienta Hort. 43, 237-246.
+
+Menzel, C.M. y D.R. Simpson. 1994. Passionfruit. pp. 225-241. En: Schaffer, B. y P.C.
+ Andersen (eds.). Handbook of environmental physiology of fruit crops. Vol. II:
+ Subtropical and tropical crops. CRC Press, Boca Raton, FL.
+
+Menzel, C.M., D.R. Simpson y A.J. Dowling. 1986. Water relations in passionfruit:
+ effect of moisture stress on growth, flowering and nutrient uptake. Scientia Hort.
+ 29, 239-249.
+
+Menzel, C.M., D.R. Simpson y C.W. Links. 1987. Effect of temperature on growth,
+ flowering and nutrient uptake of three passionfruit cultivars under low irradiance.
+ Scientia Hort. 31, 259-266.
+
+Morley-Bunker, M. 1999. Passionfruit. pp. 252-255. En: Jackson, D.I. y N.E. Looney
+ (eds.). Temperate and subtropical fruit production. 2a ed. Cabi Publishing,
+ Wallingford, UK.
+
+Morton, J.F. 1987. Fruits of warm climates. Julia F. Morton, Miami, FL.
+
+Nakasone, H.Y. y R.E. Paull. 1998. Tropical fruits. CAB International, Wallingford, UK.
+
+National Research Council. 1989. Lost crops of the Incas. National Academy Press,
+ Washington DC. pp. 286-295.
+
+== page 23 ==
+&8/7,92 326&26(&+$ < &20(5&,$/,=$&,Ï1
+ '( /$6 3$6,)/25È&($6 (1 &2/20%,$
+ 0$5$&8<È *5$1$',//$ *8/83$ < &858%$
+
+Park, J.A., S.K. Cho, J.E. Kim, H.S. Cheng, J.P. Hong, B. Hwang, C.B. Hong y W.K.
+ Kim. 2003. Isolation of cDNAs differentially expressed in response to drought stress
+ and characterization of the Ca-LEAL1 gene encoding a new family of atypical LEA-
+ like protein homologue in hot pepper (Capsicum annuum L. cv. Pukang). Plant Sci.
+ 165, 471-481.
+
+Rivera, B., D. Miranda, L.A. Ávila y A.M. Nieto. 2008. Manejo integral del cultivo de
+ la granadilla (Passiflora ligularis Juss.). Ed. Litoas, Manizales, Colombia.
+
+Sale, P.R. 1987. Passionfruit culture. Ministry of Agriculture and Fisheries; Tauranga.
+ En: http://www.hortnet.co.nz/publications/hortfacts/hf708009.htm; consulta: mayo
+ de 2008.
+
+Staveley, G.W. y B.N. Wolstenholme. 1990. Effects of water stress on growth and flowe-
+ ring of Passiflora edulis (Sims.) grafted to P. caerulea L. Acta Hort. 275, 551-558.
+
+Simon, P. y A. Karnatz. 1983. Effect of soil temperature on growth and flower formation
+ of purple passionfruit (Passiflora edulis Sims. var. edulis). Acta Hort. 139, 120-128.
+
+Utsunomiya, N. 1992. Fruit set and fruit growth of purple passion fruit affected by
+ temperature. Acta Hort. 321, 641-647.
+
+Whiley, A.W. y C. Searle. 1996. Ecophysiology of tropical fruit crops and its impact
+ on production systems. pp. 3-14. En: Proc. International Conference on Tropical
+ Fruits. Kuala Lumpur, Malasia.
+
+Winks, C.W., C.M. Menzel y D.R. Simpson. 1988. Passionfruit in Queensland. 2. Botany
+ and cultivars. Queensland Agr. J. 114, 217-224.
+
+Yonemoto, Y., N. Kozai y T. Ogata. 2006. Suitable night temperature conditions for
+ reducing the acidity content in winter-harvested passion fruit. En: http://ss.jircas.affrc.
+ go.jp/english/publication/highlights/2006/2006_24.html; consulta: mayo de 2008.
